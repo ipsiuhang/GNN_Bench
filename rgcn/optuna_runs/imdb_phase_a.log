@@ -1,0 +1,175 @@
+
+  optuna_warn(
+[I 2026-06-12 04:43:09,900] A new study created in Journal with name: imdb
+[imdb] trial    0  done   1/500  state=completed  val     =0.4924  best=0.4924  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    1  done   2/500  state=completed  val     =0.6879  best=0.4924  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    2  done   3/500  state=completed  val     =0.4742  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    3  done   4/500  state=completed  val     =0.4866  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    4  done   5/500  state=completed  val     =0.6731  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    5  done   6/500  state=completed  val     =0.5540  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    6  done   7/500  state=completed  val     =0.4921  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    7  done   8/500  state=completed  val     =0.4927  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    8  done   9/500  state=completed  val     =0.6507  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial    9  done  10/500  state=completed  val     =0.6808  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   10  done  11/500  state=completed  val     =0.6320  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   11  done  12/500  state=completed  val     =0.5846  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   12  done  13/500  state=completed  val     =0.4797  best=0.4742  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   13  done  14/500  state=completed  val     =0.4575  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   14  done  15/500  state=completed  val     =0.4801  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   15  done  16/500  state=completed  val     =0.4622  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   16  done  17/500  state=completed  val     =0.6260  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   17  done  18/500  state=completed  val     =0.6380  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   18  done  19/500  state=completed  val     =0.4870  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   19  done  20/500  state=completed  val     =0.6743  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   20  done  21/500  state=completed  val     =0.6309  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   21  done  22/500  state=completed  val     =0.4892  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   22  done  23/500  state=completed  val     =0.6878  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   23  done  24/500  state=completed  val     =0.5756  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   24  done  25/500  state=completed  val     =0.4659  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   25  done  26/500  state=completed  val     =0.5747  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   26  done  27/500  state=completed  val     =0.4860  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   27  done  28/500  state=completed  val     =0.5713  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   28  done  29/500  state=completed  val     =0.4834  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   29  done  30/500  state=completed  val     =0.5937  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   30  done  31/500  state=completed  val     =0.6602  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   31  done  32/500  state=completed  val     =0.6625  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   32  done  33/500  state=completed  val     =0.5799  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   33  done  34/500  state=completed  val     =0.6406  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   34  done  35/500  state=completed  val     =0.6551  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   35  done  36/500  state=completed  val     =0.6567  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   36  done  37/500  state=completed  val     =0.4927  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   37  done  38/500  state=completed  val     =0.4727  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   38  done  39/500  state=completed  val     =0.5490  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   39  done  40/500  state=completed  val     =0.4707  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   40  done  41/500  state=completed  val     =0.4888  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   41  done  42/500  state=completed  val     =0.5187  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   42  done  43/500  state=completed  val     =0.4694  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   43  done  44/500  state=completed  val     =0.4695  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   44  done  45/500  state=completed  val     =0.5859  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   45  done  46/500  state=completed  val     =0.5659  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   46  done  47/500  state=completed  val     =0.4759  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   47  done  48/500  state=completed  val     =0.5037  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   48  done  49/500  state=completed  val     =0.4803  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   49  done  50/500  state=completed  val     =0.6407  best=0.4575  plateau=  0/50  collisions=0  oom=0
+[imdb] trial   54  done  51/500  state=completed  val     =0.4689  best=0.4575  plateau=  0/50  collisions=4  oom=0
+[imdb] trial   56  done  52/500  state=completed  val     =0.4678  best=0.4575  plateau=  0/50  collisions=5  oom=0
+[imdb] trial   57  done  53/500  state=pruned@4   best_int=0.6378  best=0.4575  plateau=  0/50  collisions=5  oom=0
+[imdb] trial   58  done  54/500  state=pruned@3   best_int=0.6443  best=0.4575  plateau=  0/50  collisions=5  oom=0
+[imdb] trial   59  done  55/500  state=completed  val     =0.4752  best=0.4575  plateau=  0/50  collisions=5  oom=0
+[imdb] trial   60  done  56/500  state=completed  val     =0.4714  best=0.4575  plateau=  0/50  collisions=5  oom=0
+[imdb] trial   62  done  57/500  state=completed  val     =0.4609  best=0.4575  plateau=  0/50  collisions=6  oom=0
+[imdb] trial   64  done  58/500  state=completed  val     =0.4791  best=0.4575  plateau=  0/50  collisions=7  oom=0
+[imdb] trial   65  done  59/500  state=completed  val     =0.4586  best=0.4575  plateau=  0/50  collisions=7  oom=0
+[imdb] trial   67  done  60/500  state=completed  val     =0.4782  best=0.4575  plateau=  0/50  collisions=8  oom=0
+[imdb] trial   68  done  61/500  state=completed  val     =0.4654  best=0.4575  plateau=  0/50  collisions=8  oom=0
+[imdb] trial   70  done  62/500  state=pruned@5   best_int=0.5915  best=0.4575  plateau=  0/50  collisions=9  oom=0
+[imdb] trial   71  done  63/500  state=completed  val     =0.4692  best=0.4575  plateau=  0/50  collisions=9  oom=0
+[imdb] trial   73  done  64/500  state=completed  val     =0.5579  best=0.4575  plateau=  0/50  collisions=10  oom=0
+[imdb] trial   74  done  65/500  state=completed  val     =0.4806  best=0.4575  plateau=  0/50  collisions=10  oom=0
+[imdb] trial   75  done  66/500  state=completed  val     =0.4810  best=0.4575  plateau=  0/50  collisions=10  oom=0
+[imdb] trial   76  done  67/500  state=pruned@3   best_int=0.6168  best=0.4575  plateau=  0/50  collisions=10  oom=0
+[imdb] trial   77  done  68/500  state=completed  val     =0.4608  best=0.4575  plateau=  0/50  collisions=10  oom=0
+[imdb] trial   79  done  69/500  state=completed  val     =0.4792  best=0.4575  plateau=  0/50  collisions=11  oom=0
+[imdb] trial   80  done  70/500  state=pruned@5   best_int=0.5455  best=0.4575  plateau=  0/50  collisions=11  oom=0
+[imdb] trial   81  done  71/500  state=completed  val     =0.4877  best=0.4575  plateau=  0/50  collisions=11  oom=0
+[imdb] trial   82  done  72/500  state=pruned@3   best_int=0.6416  best=0.4575  plateau=  0/50  collisions=11  oom=0
+[imdb] trial   83  done  73/500  state=completed  val     =0.4585  best=0.4575  plateau=  0/50  collisions=11  oom=0
+[imdb] trial   85  done  74/500  state=completed  val     =0.4656  best=0.4575  plateau=  0/50  collisions=12  oom=0
+[imdb] trial   87  done  75/500  state=pruned@3   best_int=0.6655  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   88  done  76/500  state=pruned@3   best_int=0.6583  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   89  done  77/500  state=completed  val     =0.4776  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   90  done  78/500  state=pruned@3   best_int=0.6380  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   91  done  79/500  state=completed  val     =0.4848  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   92  done  80/500  state=completed  val     =0.4750  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   93  done  81/500  state=completed  val     =0.4840  best=0.4575  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   94  done  82/500  state=completed  val     =0.4557  best=0.4557  plateau=  0/50  collisions=13  oom=0
+[imdb] trial   96  done  83/500  state=completed  val     =0.4760  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial   97  done  84/500  state=pruned@5   best_int=0.5041  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial   98  done  85/500  state=completed  val     =0.4734  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial   99  done  86/500  state=completed  val     =0.4730  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  100  done  87/500  state=completed  val     =0.4697  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  101  done  88/500  state=completed  val     =0.4748  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  102  done  89/500  state=completed  val     =0.4861  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  103  done  90/500  state=completed  val     =0.4771  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  104  done  91/500  state=pruned@3   best_int=0.6836  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  105  done  92/500  state=completed  val     =0.4614  best=0.4557  plateau=  0/50  collisions=14  oom=0
+[imdb] trial  107  done  93/500  state=completed  val     =0.4738  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  108  done  94/500  state=pruned@5   best_int=0.4946  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  109  done  95/500  state=completed  val     =0.4767  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  110  done  96/500  state=completed  val     =0.4731  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  111  done  97/500  state=pruned@5   best_int=0.4958  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  112  done  98/500  state=completed  val     =0.4724  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  113  done  99/500  state=completed  val     =0.4757  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  114  done 100/500  state=pruned@5   best_int=0.5539  best=0.4557  plateau=  0/50  collisions=15  oom=0
+[imdb] trial  115  done 101/500  state=completed  val     =0.4628  best=0.4557  plateau=  1/50  collisions=15  oom=0
+[imdb] trial  116  done 102/500  state=completed  val     =0.4794  best=0.4557  plateau=  2/50  collisions=15  oom=0
+[imdb] trial  118  done 103/500  state=completed  val     =0.4574  best=0.4557  plateau=  3/50  collisions=16  oom=0
+[imdb] trial  120  done 104/500  state=completed  val     =0.4657  best=0.4557  plateau=  4/50  collisions=17  oom=0
+[imdb] trial  122  done 105/500  state=completed  val     =0.4574  best=0.4557  plateau=  5/50  collisions=18  oom=0
+[imdb] trial  124  done 106/500  state=pruned@3   best_int=0.5744  best=0.4557  plateau=  5/50  collisions=19  oom=0
+[imdb] trial  125  done 107/500  state=pruned@3   best_int=0.6781  best=0.4557  plateau=  6/50  collisions=19  oom=0
+[imdb] trial  126  done 108/500  state=completed  val     =0.4578  best=0.4557  plateau=  8/50  collisions=19  oom=0
+[imdb] trial  128  done 109/500  state=completed  val     =0.4746  best=0.4557  plateau=  9/50  collisions=20  oom=0
+[imdb] trial  129  done 110/500  state=pruned@3   best_int=0.6855  best=0.4557  plateau=  9/50  collisions=20  oom=0
+[imdb] trial  130  done 111/500  state=completed  val     =0.4621  best=0.4557  plateau= 11/50  collisions=20  oom=0
+[imdb] trial  132  done 112/500  state=pruned@5   best_int=0.4811  best=0.4557  plateau= 11/50  collisions=21  oom=0
+[imdb] trial  133  done 113/500  state=completed  val     =0.4610  best=0.4557  plateau= 13/50  collisions=21  oom=0
+[imdb] trial  135  done 114/500  state=completed  val     =0.4676  best=0.4557  plateau= 14/50  collisions=22  oom=0
+[imdb] trial  136  done 115/500  state=pruned@3   best_int=0.6880  best=0.4557  plateau= 14/50  collisions=22  oom=0
+[imdb] trial  137  done 116/500  state=completed  val     =0.4581  best=0.4557  plateau= 16/50  collisions=22  oom=0
+[imdb] trial  139  done 117/500  state=completed  val     =0.6401  best=0.4557  plateau= 17/50  collisions=23  oom=0
+[imdb] trial  140  done 118/500  state=completed  val     =0.4598  best=0.4557  plateau= 18/50  collisions=23  oom=0
+[imdb] trial  142  done 119/500  state=completed  val     =0.4712  best=0.4557  plateau= 19/50  collisions=24  oom=0
+[imdb] trial  143  done 120/500  state=completed  val     =0.4849  best=0.4557  plateau= 20/50  collisions=24  oom=0
+[imdb] trial  144  done 121/500  state=completed  val     =0.4755  best=0.4557  plateau= 21/50  collisions=24  oom=0
+[imdb] trial  145  done 122/500  state=completed  val     =0.4668  best=0.4557  plateau= 22/50  collisions=24  oom=0
+[imdb] trial  146  done 123/500  state=pruned@5   best_int=0.4898  best=0.4557  plateau= 22/50  collisions=24  oom=0
+[imdb] trial  147  done 124/500  state=completed  val     =0.4685  best=0.4557  plateau= 24/50  collisions=24  oom=0
+[imdb] trial  148  done 125/500  state=completed  val     =0.4726  best=0.4557  plateau= 25/50  collisions=24  oom=0
+[imdb] trial  149  done 126/500  state=pruned@3   best_int=0.5913  best=0.4557  plateau= 25/50  collisions=24  oom=0
+[imdb] trial  150  done 127/500  state=pruned@3   best_int=0.6581  best=0.4557  plateau= 26/50  collisions=24  oom=0
+[imdb] trial  151  done 128/500  state=completed  val     =0.4918  best=0.4557  plateau= 28/50  collisions=24  oom=0
+[imdb] trial  152  done 129/500  state=completed  val     =0.4625  best=0.4557  plateau= 29/50  collisions=24  oom=0
+[imdb] trial  154  done 130/500  state=completed  val     =0.4736  best=0.4557  plateau= 30/50  collisions=25  oom=0
+[imdb] trial  155  done 131/500  state=completed  val     =0.4650  best=0.4557  plateau= 31/50  collisions=25  oom=0
+[imdb] trial  156  done 132/500  state=pruned@5   best_int=0.4905  best=0.4557  plateau= 31/50  collisions=25  oom=0
+[imdb] trial  157  done 133/500  state=completed  val     =0.4698  best=0.4557  plateau= 33/50  collisions=25  oom=0
+[imdb] trial  158  done 134/500  state=pruned@3   best_int=0.5691  best=0.4557  plateau= 33/50  collisions=25  oom=0
+[imdb] trial  159  done 135/500  state=completed  val     =0.4585  best=0.4557  plateau= 35/50  collisions=25  oom=0
+[imdb] trial  161  done 136/500  state=pruned@3   best_int=0.5887  best=0.4557  plateau= 35/50  collisions=26  oom=0
+[imdb] trial  162  done 137/500  state=completed  val     =0.4664  best=0.4557  plateau= 37/50  collisions=26  oom=0
+[imdb] trial  163  done 138/500  state=pruned@5   best_int=0.4787  best=0.4557  plateau= 37/50  collisions=26  oom=0
+[imdb] trial  164  done 139/500  state=completed  val     =0.4721  best=0.4557  plateau= 39/50  collisions=26  oom=0
+[imdb] trial  165  done 140/500  state=pruned@3   best_int=0.6606  best=0.4557  plateau= 39/50  collisions=26  oom=0
+[imdb] trial  166  done 141/500  state=completed  val     =0.4638  best=0.4557  plateau= 41/50  collisions=26  oom=0
+[imdb] trial  167  done 142/500  state=completed  val     =0.4697  best=0.4557  plateau= 42/50  collisions=26  oom=0
+[imdb] trial  168  done 143/500  state=pruned@5   best_int=0.4798  best=0.4557  plateau= 42/50  collisions=26  oom=0
+[imdb] trial  169  done 144/500  state=completed  val     =0.4781  best=0.4557  plateau= 44/50  collisions=26  oom=0
+[imdb] trial  170  done 145/500  state=pruned@5   best_int=0.4870  best=0.4557  plateau= 44/50  collisions=26  oom=0
+[imdb] trial  171  done 146/500  state=completed  val     =0.4577  best=0.4557  plateau= 46/50  collisions=26  oom=0
+[imdb] trial  173  done 147/500  state=completed  val     =0.4658  best=0.4557  plateau= 47/50  collisions=27  oom=0
+[imdb] trial  174  done 148/500  state=completed  val     =0.4724  best=0.4557  plateau= 48/50  collisions=27  oom=0
+[imdb] trial  175  done 149/500  state=completed  val     =0.4646  best=0.4557  plateau= 49/50  collisions=27  oom=0
+[imdb] trial  176  done 150/500  state=completed  val     =0.6372  best=0.4557  plateau= 50/50  collisions=27  oom=0
+{
+  "dataset": "imdb",
+  "n_trials": 150,
+  "n_completed": 121,
+  "n_pruned": 56,
+  "n_failed": 0,
+  "n_collisions": 27,
+  "n_oom": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.4556886702775955,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 256,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "num_bases": 8
+  },
+  "has_nan": false,
+  "direction": "minimize"
+}
+=== END rc=0 elapsed=66.7min ===

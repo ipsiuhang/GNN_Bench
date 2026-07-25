@@ -13,10 +13,11 @@ env/
 # Local lock / scratch / editor junk
 uv.lock
 _model_consistency.*
+_scrub_optuna_paths.py
 **/optuna_runs__*/
 
-# Experiment outputs (Optuna journals, JSONL, Phase-B CSVs, tee logs)
-**/optuna_runs/
+# Keep **/optuna_runs/ in git (results). Scrub local paths before commit.
+# Large/binary caches inside runs can still be ignored if added later.
 
 # Python build / packaging
 build/

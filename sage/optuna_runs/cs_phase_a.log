@@ -1,0 +1,230 @@
+
+  optuna_warn(
+[I 2026-06-09 05:50:33,533] A new study created in Journal with name: cs
+[cs] trial    0  done   1/500  state=completed  val     =0.6767  best=0.6767  plateau=  0/50  collisions=0
+[cs] trial    1  done   2/500  state=completed  val     =0.8733  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    2  done   3/500  state=completed  val     =0.0878  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    3  done   4/500  state=completed  val     =0.7233  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    4  done   5/500  state=completed  val     =0.2489  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    5  done   6/500  state=completed  val     =0.8644  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    6  done   7/500  state=completed  val     =0.6711  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    7  done   8/500  state=completed  val     =0.7867  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    8  done   9/500  state=completed  val     =0.7467  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial    9  done  10/500  state=completed  val     =0.7222  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   10  done  11/500  state=completed  val     =0.8544  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   11  done  12/500  state=completed  val     =0.7678  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   12  done  13/500  state=completed  val     =0.3411  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   13  done  14/500  state=completed  val     =0.3700  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   14  done  15/500  state=completed  val     =0.8600  best=0.8733  plateau=  0/50  collisions=0
+[cs] trial   15  done  16/500  state=completed  val     =0.8889  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   16  done  17/500  state=completed  val     =0.8411  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   17  done  18/500  state=completed  val     =0.8256  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   18  done  19/500  state=completed  val     =0.6444  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   19  done  20/500  state=completed  val     =0.7167  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   20  done  21/500  state=completed  val     =0.1211  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   21  done  22/500  state=completed  val     =0.2244  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   22  done  23/500  state=completed  val     =0.8633  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   23  done  24/500  state=completed  val     =0.7456  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   24  done  25/500  state=completed  val     =0.8511  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   25  done  26/500  state=completed  val     =0.8222  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   26  done  27/500  state=completed  val     =0.6722  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   27  done  28/500  state=completed  val     =0.8678  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   28  done  29/500  state=completed  val     =0.5322  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   29  done  30/500  state=completed  val     =0.8678  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   30  done  31/500  state=completed  val     =0.4756  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   31  done  32/500  state=completed  val     =0.7111  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   32  done  33/500  state=completed  val     =0.8867  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   33  done  34/500  state=completed  val     =0.1422  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   34  done  35/500  state=completed  val     =0.8589  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   35  done  36/500  state=completed  val     =0.0989  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   36  done  37/500  state=completed  val     =0.8456  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   37  done  38/500  state=completed  val     =0.8311  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   38  done  39/500  state=completed  val     =0.8022  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   39  done  40/500  state=completed  val     =0.8156  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   40  done  41/500  state=completed  val     =0.7622  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   41  done  42/500  state=completed  val     =0.8156  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   42  done  43/500  state=completed  val     =0.0667  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   43  done  44/500  state=completed  val     =0.8611  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   44  done  45/500  state=completed  val     =0.8878  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   45  done  46/500  state=completed  val     =0.1778  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   46  done  47/500  state=completed  val     =0.8322  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   47  done  48/500  state=completed  val     =0.8656  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   48  done  49/500  state=completed  val     =0.8056  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   49  done  50/500  state=completed  val     =0.8600  best=0.8889  plateau=  0/50  collisions=0
+[cs] trial   54  done  51/500  state=completed  val     =0.8656  best=0.8889  plateau=  0/50  collisions=4
+[cs] trial   55  done  52/500  state=completed  val     =0.8844  best=0.8889  plateau=  0/50  collisions=4
+[cs] trial   57  done  53/500  state=completed  val     =0.8833  best=0.8889  plateau=  0/50  collisions=5
+[cs] trial   59  done  54/500  state=pruned@3   best_int=0.2233  best=0.8889  plateau=  0/50  collisions=6
+[cs] trial   60  done  55/500  state=completed  val     =0.8889  best=0.8889  plateau=  0/50  collisions=6
+[cs] trial   62  done  56/500  state=completed  val     =0.8867  best=0.8889  plateau=  0/50  collisions=7
+[cs] trial   64  done  57/500  state=completed  val     =0.8167  best=0.8889  plateau=  0/50  collisions=8
+[cs] trial   65  done  58/500  state=pruned@5   best_int=0.8022  best=0.8889  plateau=  0/50  collisions=8
+[cs] trial   66  done  59/500  state=completed  val     =0.8978  best=0.8978  plateau=  0/50  collisions=8
+[cs] trial   68  done  60/500  state=completed  val     =0.8889  best=0.8978  plateau=  0/50  collisions=9
+[cs] trial   70  done  61/500  state=completed  val     =0.8822  best=0.8978  plateau=  0/50  collisions=10
+[cs] trial   71  done  62/500  state=pruned@3   best_int=0.6467  best=0.8978  plateau=  0/50  collisions=10
+[cs] trial   72  done  63/500  state=completed  val     =0.8900  best=0.8978  plateau=  0/50  collisions=10
+[cs] trial   74  done  64/500  state=completed  val     =0.8933  best=0.8978  plateau=  0/50  collisions=11
+[cs] trial   76  done  65/500  state=completed  val     =0.8944  best=0.8978  plateau=  0/50  collisions=12
+[cs] trial   78  done  66/500  state=completed  val     =0.8811  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   79  done  67/500  state=pruned@3   best_int=0.1133  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   80  done  68/500  state=completed  val     =0.8600  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   81  done  69/500  state=pruned@5   best_int=0.7511  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   82  done  70/500  state=pruned@5   best_int=0.7956  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   83  done  71/500  state=completed  val     =0.8967  best=0.8978  plateau=  0/50  collisions=13
+[cs] trial   85  done  72/500  state=pruned@5   best_int=0.7511  best=0.8978  plateau=  0/50  collisions=14
+[cs] trial   86  done  73/500  state=completed  val     =0.9022  best=0.9022  plateau=  0/50  collisions=14
+[cs] trial   88  done  74/500  state=pruned@5   best_int=0.8156  best=0.9022  plateau=  0/50  collisions=15
+[cs] trial   89  done  75/500  state=completed  val     =0.9000  best=0.9022  plateau=  0/50  collisions=15
+[cs] trial   91  done  76/500  state=completed  val     =0.8956  best=0.9022  plateau=  0/50  collisions=16
+[cs] trial   93  done  77/500  state=completed  val     =0.8656  best=0.9022  plateau=  0/50  collisions=17
+[cs] trial   94  done  78/500  state=completed  val     =0.8711  best=0.9022  plateau=  0/50  collisions=17
+[cs] trial   95  done  79/500  state=completed  val     =0.9067  best=0.9067  plateau=  0/50  collisions=17
+[cs] trial   97  done  80/500  state=completed  val     =0.8522  best=0.9067  plateau=  0/50  collisions=18
+[cs] trial   98  done  81/500  state=pruned@5   best_int=0.8400  best=0.9067  plateau=  0/50  collisions=18
+[cs] trial   99  done  82/500  state=pruned@3   best_int=0.5267  best=0.9067  plateau=  0/50  collisions=18
+[cs] trial  100  done  83/500  state=completed  val     =0.8956  best=0.9067  plateau=  0/50  collisions=18
+[cs] trial  102  done  84/500  state=completed  val     =0.8978  best=0.9067  plateau=  0/50  collisions=19
+[cs] trial  104  done  85/500  state=completed  val     =0.8889  best=0.9067  plateau=  0/50  collisions=20
+[cs] trial  105  done  86/500  state=pruned@3   best_int=0.6756  best=0.9067  plateau=  0/50  collisions=20
+[cs] trial  106  done  87/500  state=completed  val     =0.8689  best=0.9067  plateau=  0/50  collisions=20
+[cs] trial  107  done  88/500  state=completed  val     =0.8844  best=0.9067  plateau=  0/50  collisions=20
+[cs] trial  108  done  89/500  state=completed  val     =0.8911  best=0.9067  plateau=  0/50  collisions=20
+[cs] trial  110  done  90/500  state=completed  val     =0.8900  best=0.9067  plateau=  0/50  collisions=21
+[cs] trial  111  done  91/500  state=completed  val     =0.8967  best=0.9067  plateau=  0/50  collisions=21
+[cs] trial  113  done  92/500  state=completed  val     =0.8700  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  114  done  93/500  state=pruned@8   best_int=0.8556  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  115  done  94/500  state=pruned@3   best_int=0.3056  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  116  done  95/500  state=pruned@3   best_int=0.3833  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  117  done  96/500  state=completed  val     =0.8889  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  118  done  97/500  state=completed  val     =0.8833  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  119  done  98/500  state=pruned@3   best_int=0.6511  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  120  done  99/500  state=completed  val     =0.8978  best=0.9067  plateau=  0/50  collisions=22
+[cs] trial  122  done 100/500  state=completed  val     =0.8700  best=0.9067  plateau=  0/50  collisions=23
+[cs] trial  123  done 101/500  state=completed  val     =0.8889  best=0.9067  plateau=  1/50  collisions=23
+[cs] trial  124  done 102/500  state=completed  val     =0.8933  best=0.9067  plateau=  2/50  collisions=23
+[cs] trial  126  done 103/500  state=completed  val     =0.8800  best=0.9067  plateau=  3/50  collisions=24
+[cs] trial  127  done 104/500  state=completed  val     =0.8933  best=0.9067  plateau=  4/50  collisions=24
+[cs] trial  128  done 105/500  state=completed  val     =0.9022  best=0.9067  plateau=  5/50  collisions=24
+[cs] trial  130  done 106/500  state=pruned@3   best_int=0.3833  best=0.9067  plateau=  5/50  collisions=25
+[cs] trial  131  done 107/500  state=completed  val     =0.8978  best=0.9067  plateau=  7/50  collisions=25
+[cs] trial  133  done 108/500  state=completed  val     =0.8633  best=0.9067  plateau=  8/50  collisions=26
+[cs] trial  134  done 109/500  state=completed  val     =0.8889  best=0.9067  plateau=  9/50  collisions=26
+[cs] trial  135  done 110/500  state=completed  val     =0.8956  best=0.9067  plateau= 10/50  collisions=26
+[cs] trial  136  done 111/500  state=pruned@5   best_int=0.8156  best=0.9067  plateau= 10/50  collisions=26
+[cs] trial  138  done 112/500  state=pruned@5   best_int=0.8044  best=0.9067  plateau= 11/50  collisions=27
+[cs] trial  139  done 113/500  state=pruned@5   best_int=0.8556  best=0.9067  plateau= 12/50  collisions=27
+[cs] trial  140  done 114/500  state=completed  val     =0.8667  best=0.9067  plateau= 14/50  collisions=27
+[cs] trial  141  done 115/500  state=completed  val     =0.8978  best=0.9067  plateau= 15/50  collisions=27
+[cs] trial  143  done 116/500  state=completed  val     =0.8789  best=0.9067  plateau= 16/50  collisions=28
+[cs] trial  144  done 117/500  state=pruned@5   best_int=0.8589  best=0.9067  plateau= 16/50  collisions=28
+[cs] trial  145  done 118/500  state=completed  val     =0.8944  best=0.9067  plateau= 18/50  collisions=28
+[cs] trial  146  done 119/500  state=completed  val     =0.8722  best=0.9067  plateau= 19/50  collisions=28
+[cs] trial  147  done 120/500  state=completed  val     =0.8956  best=0.9067  plateau= 20/50  collisions=28
+[cs] trial  148  done 121/500  state=completed  val     =0.9022  best=0.9067  plateau= 21/50  collisions=28
+[cs] trial  150  done 122/500  state=pruned@3   best_int=0.4578  best=0.9067  plateau= 21/50  collisions=29
+[cs] trial  152  done 123/500  state=pruned@3   best_int=0.4556  best=0.9067  plateau= 22/50  collisions=30
+[cs] trial  153  done 124/500  state=completed  val     =0.8667  best=0.9067  plateau= 24/50  collisions=30
+[cs] trial  154  done 125/500  state=completed  val     =0.8689  best=0.9067  plateau= 25/50  collisions=30
+[cs] trial  155  done 126/500  state=completed  val     =0.8989  best=0.9067  plateau= 26/50  collisions=30
+[cs] trial  157  done 127/500  state=completed  val     =0.8989  best=0.9067  plateau= 27/50  collisions=31
+[cs] trial  158  done 128/500  state=pruned@5   best_int=0.8656  best=0.9067  plateau= 27/50  collisions=31
+[cs] trial  160  done 129/500  state=pruned@5   best_int=0.8289  best=0.9067  plateau= 28/50  collisions=32
+[cs] trial  161  done 130/500  state=pruned@5   best_int=0.8600  best=0.9067  plateau= 29/50  collisions=32
+[cs] trial  162  done 131/500  state=completed  val     =0.9078  best=0.9078  plateau=  0/50  collisions=32
+[cs] trial  164  done 132/500  state=pruned@8   best_int=0.8667  best=0.9078  plateau=  0/50  collisions=33
+[cs] trial  165  done 133/500  state=completed  val     =0.8922  best=0.9078  plateau=  2/50  collisions=33
+[cs] trial  166  done 134/500  state=pruned@3   best_int=0.5200  best=0.9078  plateau=  2/50  collisions=33
+[cs] trial  167  done 135/500  state=completed  val     =0.8822  best=0.9078  plateau=  4/50  collisions=33
+[cs] trial  168  done 136/500  state=completed  val     =0.8911  best=0.9078  plateau=  5/50  collisions=33
+[cs] trial  169  done 137/500  state=completed  val     =0.8967  best=0.9078  plateau=  6/50  collisions=33
+[cs] trial  171  done 138/500  state=pruned@3   best_int=0.6444  best=0.9078  plateau=  6/50  collisions=34
+[cs] trial  172  done 139/500  state=completed  val     =0.9067  best=0.9078  plateau=  8/50  collisions=34
+[cs] trial  174  done 140/500  state=completed  val     =0.8856  best=0.9078  plateau=  9/50  collisions=35
+[cs] trial  175  done 141/500  state=completed  val     =0.8789  best=0.9078  plateau= 10/50  collisions=35
+[cs] trial  176  done 142/500  state=completed  val     =0.8767  best=0.9078  plateau= 11/50  collisions=35
+[cs] trial  177  done 143/500  state=completed  val     =0.9000  best=0.9078  plateau= 12/50  collisions=35
+[cs] trial  179  done 144/500  state=pruned@5   best_int=0.8622  best=0.9078  plateau= 12/50  collisions=36
+[cs] trial  180  done 145/500  state=completed  val     =0.9078  best=0.9078  plateau= 14/50  collisions=36
+[cs] trial  182  done 146/500  state=pruned@5   best_int=0.8644  best=0.9078  plateau= 14/50  collisions=37
+[cs] trial  183  done 147/500  state=pruned@8   best_int=0.8689  best=0.9078  plateau= 15/50  collisions=37
+[cs] trial  184  done 148/500  state=completed  val     =0.8978  best=0.9078  plateau= 17/50  collisions=37
+[cs] trial  186  done 149/500  state=pruned@5   best_int=0.8589  best=0.9078  plateau= 17/50  collisions=38
+[cs] trial  187  done 150/500  state=completed  val     =0.9011  best=0.9078  plateau= 19/50  collisions=38
+[cs] trial  189  done 151/500  state=completed  val     =0.8911  best=0.9078  plateau= 20/50  collisions=39
+[cs] trial  190  done 152/500  state=completed  val     =0.8722  best=0.9078  plateau= 21/50  collisions=39
+[cs] trial  191  done 153/500  state=pruned@3   best_int=0.7844  best=0.9078  plateau= 21/50  collisions=39
+[cs] trial  192  done 154/500  state=pruned@5   best_int=0.8522  best=0.9078  plateau= 22/50  collisions=39
+[cs] trial  193  done 155/500  state=pruned@5   best_int=0.8511  best=0.9078  plateau= 23/50  collisions=39
+[cs] trial  194  done 156/500  state=completed  val     =0.9000  best=0.9078  plateau= 25/50  collisions=39
+[cs] trial  196  done 157/500  state=completed  val     =0.9022  best=0.9078  plateau= 26/50  collisions=40
+[cs] trial  198  done 158/500  state=completed  val     =0.8978  best=0.9078  plateau= 27/50  collisions=41
+[cs] trial  199  done 159/500  state=completed  val     =0.8767  best=0.9078  plateau= 28/50  collisions=41
+[cs] trial  200  done 160/500  state=pruned@5   best_int=0.8378  best=0.9078  plateau= 28/50  collisions=41
+[cs] trial  202  done 161/500  state=completed  val     =0.8978  best=0.9078  plateau= 30/50  collisions=42
+[cs] trial  203  done 162/500  state=completed  val     =0.8867  best=0.9078  plateau= 31/50  collisions=42
+[cs] trial  204  done 163/500  state=completed  val     =0.8789  best=0.9078  plateau= 32/50  collisions=42
+[cs] trial  205  done 164/500  state=completed  val     =0.8944  best=0.9078  plateau= 33/50  collisions=42
+[cs] trial  206  done 165/500  state=completed  val     =0.8933  best=0.9078  plateau= 34/50  collisions=42
+[cs] trial  207  done 166/500  state=completed  val     =0.8944  best=0.9078  plateau= 35/50  collisions=42
+[cs] trial  208  done 167/500  state=pruned@3   best_int=0.2778  best=0.9078  plateau= 35/50  collisions=42
+[cs] trial  209  done 168/500  state=completed  val     =0.9000  best=0.9078  plateau= 37/50  collisions=42
+[cs] trial  211  done 169/500  state=pruned@7   best_int=0.8756  best=0.9078  plateau= 37/50  collisions=43
+[cs] trial  212  done 170/500  state=pruned@5   best_int=0.8600  best=0.9078  plateau= 38/50  collisions=43
+[cs] trial  213  done 171/500  state=pruned@5   best_int=0.8556  best=0.9078  plateau= 39/50  collisions=43
+[cs] trial  214  done 172/500  state=pruned@6   best_int=0.8733  best=0.9078  plateau= 40/50  collisions=43
+[cs] trial  215  done 173/500  state=completed  val     =0.8889  best=0.9078  plateau= 42/50  collisions=43
+[cs] trial  216  done 174/500  state=completed  val     =0.8900  best=0.9078  plateau= 43/50  collisions=43
+[cs] trial  217  done 175/500  state=pruned@3   best_int=0.8022  best=0.9078  plateau= 43/50  collisions=43
+[cs] trial  218  done 176/500  state=pruned@6   best_int=0.8733  best=0.9078  plateau= 44/50  collisions=43
+[cs] trial  219  done 177/500  state=pruned@6   best_int=0.8733  best=0.9078  plateau= 45/50  collisions=43
+[cs] trial  220  done 178/500  state=completed  val     =0.8744  best=0.9078  plateau= 47/50  collisions=43
+[cs] trial  222  done 179/500  state=completed  val     =0.8967  best=0.9078  plateau= 48/50  collisions=44
+[cs] trial  223  done 180/500  state=pruned@5   best_int=0.8478  best=0.9078  plateau= 48/50  collisions=44
+[cs] trial  224  done 181/500  state=completed  val     =0.8967  best=0.9078  plateau= 50/50  collisions=44
+{
+  "dataset": "cs",
+  "n_trials": 181,
+  "n_completed": 136,
+  "n_pruned": 89,
+  "n_failed": 0,
+  "n_collisions": 44,
+  "stopped_by": "plateau",
+  "best_value": 0.9077778160572052,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 256,
+    "aggr": "mean",
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=131.5min ===
+
+  optuna_warn(
+[I 2026-06-10 15:37:03,407] Using an existing study with name 'cs' instead of creating a new one.
+[cs] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "cs",
+  "n_trials": 0,
+  "n_completed": 136,
+  "n_pruned": 89,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9077778160572052,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 256,
+    "aggr": "mean",
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===

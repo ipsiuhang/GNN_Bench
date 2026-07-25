@@ -1,0 +1,244 @@
+
+  optuna_warn(
+[I 2026-06-09 15:40:43,730] A new study created in Journal with name: squirrel_filtered
+[squirrel_filtered] trial    0  done   1/500  state=completed  val     =0.3476  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    1  done   2/500  state=completed  val     =0.3475  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    2  done   3/500  state=completed  val     =0.3358  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    3  done   4/500  state=completed  val     =0.3425  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    4  done   5/500  state=completed  val     =0.3325  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    5  done   6/500  state=completed  val     =0.3080  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    6  done   7/500  state=completed  val     =0.3033  best=0.3476  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    7  done   8/500  state=completed  val     =0.3527  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    8  done   9/500  state=completed  val     =0.3282  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial    9  done  10/500  state=completed  val     =0.3477  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   10  done  11/500  state=completed  val     =0.3475  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   11  done  12/500  state=completed  val     =0.3476  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   12  done  13/500  state=completed  val     =0.3376  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   13  done  14/500  state=completed  val     =0.2639  best=0.3527  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   14  done  15/500  state=completed  val     =0.3544  best=0.3544  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   15  done  16/500  state=completed  val     =0.3479  best=0.3544  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   16  done  17/500  state=completed  val     =0.3356  best=0.3544  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   17  done  18/500  state=completed  val     =0.3168  best=0.3544  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   18  done  19/500  state=completed  val     =0.3701  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   19  done  20/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   20  done  21/500  state=completed  val     =0.2174  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   21  done  22/500  state=completed  val     =0.2362  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   22  done  23/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   23  done  24/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   24  done  25/500  state=completed  val     =0.3472  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   25  done  26/500  state=completed  val     =0.3448  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   26  done  27/500  state=completed  val     =0.2998  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   27  done  28/500  state=completed  val     =0.3480  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   28  done  29/500  state=completed  val     =0.3494  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   29  done  30/500  state=completed  val     =0.3214  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   30  done  31/500  state=completed  val     =0.3191  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   31  done  32/500  state=completed  val     =0.3484  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   32  done  33/500  state=completed  val     =0.3223  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   33  done  34/500  state=completed  val     =0.1995  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   34  done  35/500  state=completed  val     =0.3616  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   35  done  36/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   36  done  37/500  state=completed  val     =0.3507  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   37  done  38/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   38  done  39/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   39  done  40/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   40  done  41/500  state=completed  val     =0.3326  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   41  done  42/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   42  done  43/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   43  done  44/500  state=completed  val     =0.3446  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   44  done  45/500  state=completed  val     =0.3327  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   45  done  46/500  state=completed  val     =0.2116  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   46  done  47/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   47  done  48/500  state=completed  val     =0.3006  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   48  done  49/500  state=completed  val     =0.3402  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   49  done  50/500  state=completed  val     =0.3336  best=0.3701  plateau=  0/50  collisions=0
+[squirrel_filtered] trial   55  done  51/500  state=completed  val     =0.3646  best=0.3701  plateau=  0/50  collisions=5
+[squirrel_filtered] trial   57  done  52/500  state=completed  val     =0.3476  best=0.3701  plateau=  0/50  collisions=6
+[squirrel_filtered] trial   59  done  53/500  state=completed  val     =0.3603  best=0.3701  plateau=  0/50  collisions=7
+[squirrel_filtered] trial   61  done  54/500  state=completed  val     =0.3594  best=0.3701  plateau=  0/50  collisions=8
+[squirrel_filtered] trial   63  done  55/500  state=completed  val     =0.3464  best=0.3701  plateau=  0/50  collisions=9
+[squirrel_filtered] trial   64  done  56/500  state=completed  val     =0.3514  best=0.3701  plateau=  0/50  collisions=9
+[squirrel_filtered] trial   65  done  57/500  state=completed  val     =0.3652  best=0.3701  plateau=  0/50  collisions=9
+[squirrel_filtered] trial   67  done  58/500  state=completed  val     =0.3666  best=0.3701  plateau=  0/50  collisions=10
+[squirrel_filtered] trial   69  done  59/500  state=pruned@3   best_int=0.1818  best=0.3701  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   70  done  60/500  state=completed  val     =0.3490  best=0.3701  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   71  done  61/500  state=pruned@9   best_int=0.3468  best=0.3701  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   72  done  62/500  state=completed  val     =0.3536  best=0.3701  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   73  done  63/500  state=completed  val     =0.3435  best=0.3701  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   74  done  64/500  state=completed  val     =0.3707  best=0.3707  plateau=  0/50  collisions=11
+[squirrel_filtered] trial   76  done  65/500  state=pruned@3   best_int=0.2591  best=0.3707  plateau=  0/50  collisions=12
+[squirrel_filtered] trial   77  done  66/500  state=pruned@3   best_int=0.3357  best=0.3707  plateau=  0/50  collisions=12
+[squirrel_filtered] trial   78  done  67/500  state=completed  val     =0.3608  best=0.3707  plateau=  0/50  collisions=12
+[squirrel_filtered] trial   80  done  68/500  state=completed  val     =0.3217  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   81  done  69/500  state=pruned@3   best_int=0.3398  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   82  done  70/500  state=pruned@3   best_int=0.3134  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   83  done  71/500  state=completed  val     =0.3501  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   84  done  72/500  state=pruned@3   best_int=0.3273  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   85  done  73/500  state=pruned@3   best_int=0.3300  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   86  done  74/500  state=pruned@3   best_int=0.2145  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   87  done  75/500  state=completed  val     =0.3446  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   88  done  76/500  state=pruned@3   best_int=0.3343  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   89  done  77/500  state=pruned@3   best_int=0.3287  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   90  done  78/500  state=completed  val     =0.3329  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   91  done  79/500  state=completed  val     =0.3476  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   92  done  80/500  state=completed  val     =0.3476  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   93  done  81/500  state=completed  val     =0.3476  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   94  done  82/500  state=pruned@3   best_int=0.2609  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   95  done  83/500  state=pruned@3   best_int=0.3287  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   96  done  84/500  state=pruned@3   best_int=0.3175  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   97  done  85/500  state=pruned@3   best_int=0.2911  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   98  done  86/500  state=pruned@3   best_int=0.3320  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial   99  done  87/500  state=pruned@3   best_int=0.2465  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial  100  done  88/500  state=completed  val     =0.3470  best=0.3707  plateau=  0/50  collisions=13
+[squirrel_filtered] trial  102  done  89/500  state=completed  val     =0.3485  best=0.3707  plateau=  0/50  collisions=14
+[squirrel_filtered] trial  103  done  90/500  state=completed  val     =0.3554  best=0.3707  plateau=  0/50  collisions=14
+[squirrel_filtered] trial  105  done  91/500  state=completed  val     =0.3401  best=0.3707  plateau=  0/50  collisions=15
+[squirrel_filtered] trial  106  done  92/500  state=pruned@3   best_int=0.3357  best=0.3707  plateau=  0/50  collisions=15
+[squirrel_filtered] trial  107  done  93/500  state=pruned@3   best_int=0.3292  best=0.3707  plateau=  0/50  collisions=15
+[squirrel_filtered] trial  108  done  94/500  state=completed  val     =0.3684  best=0.3707  plateau=  0/50  collisions=15
+[squirrel_filtered] trial  110  done  95/500  state=completed  val     =0.3476  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  111  done  96/500  state=completed  val     =0.3374  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  112  done  97/500  state=completed  val     =0.3494  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  113  done  98/500  state=pruned@3   best_int=0.2029  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  114  done  99/500  state=pruned@9   best_int=0.3482  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  115  done 100/500  state=completed  val     =0.3564  best=0.3707  plateau=  0/50  collisions=16
+[squirrel_filtered] trial  117  done 101/500  state=completed  val     =0.3534  best=0.3707  plateau=  1/50  collisions=17
+[squirrel_filtered] trial  118  done 102/500  state=pruned@3   best_int=0.2897  best=0.3707  plateau=  1/50  collisions=17
+[squirrel_filtered] trial  119  done 103/500  state=pruned@3   best_int=0.2423  best=0.3707  plateau=  2/50  collisions=17
+[squirrel_filtered] trial  120  done 104/500  state=completed  val     =0.3357  best=0.3707  plateau=  4/50  collisions=17
+[squirrel_filtered] trial  121  done 105/500  state=pruned@3   best_int=0.2509  best=0.3707  plateau=  4/50  collisions=17
+[squirrel_filtered] trial  122  done 106/500  state=completed  val     =0.3390  best=0.3707  plateau=  6/50  collisions=17
+[squirrel_filtered] trial  123  done 107/500  state=completed  val     =0.3370  best=0.3707  plateau=  7/50  collisions=17
+[squirrel_filtered] trial  124  done 108/500  state=completed  val     =0.3549  best=0.3707  plateau=  8/50  collisions=17
+[squirrel_filtered] trial  126  done 109/500  state=completed  val     =0.3521  best=0.3707  plateau=  9/50  collisions=18
+[squirrel_filtered] trial  127  done 110/500  state=completed  val     =0.3632  best=0.3707  plateau= 10/50  collisions=18
+[squirrel_filtered] trial  129  done 111/500  state=completed  val     =0.3476  best=0.3707  plateau= 11/50  collisions=19
+[squirrel_filtered] trial  130  done 112/500  state=pruned@3   best_int=0.3398  best=0.3707  plateau= 11/50  collisions=19
+[squirrel_filtered] trial  131  done 113/500  state=completed  val     =0.3468  best=0.3707  plateau= 13/50  collisions=19
+[squirrel_filtered] trial  132  done 114/500  state=completed  val     =0.3437  best=0.3707  plateau= 14/50  collisions=19
+[squirrel_filtered] trial  133  done 115/500  state=completed  val     =0.3476  best=0.3707  plateau= 15/50  collisions=19
+[squirrel_filtered] trial  134  done 116/500  state=completed  val     =0.3353  best=0.3707  plateau= 16/50  collisions=19
+[squirrel_filtered] trial  135  done 117/500  state=completed  val     =0.3476  best=0.3707  plateau= 17/50  collisions=19
+[squirrel_filtered] trial  136  done 118/500  state=completed  val     =0.3476  best=0.3707  plateau= 18/50  collisions=19
+[squirrel_filtered] trial  137  done 119/500  state=completed  val     =0.3478  best=0.3707  plateau= 19/50  collisions=19
+[squirrel_filtered] trial  138  done 120/500  state=pruned@3   best_int=0.3443  best=0.3707  plateau= 19/50  collisions=19
+[squirrel_filtered] trial  139  done 121/500  state=completed  val     =0.3443  best=0.3707  plateau= 21/50  collisions=19
+[squirrel_filtered] trial  140  done 122/500  state=pruned@3   best_int=0.3022  best=0.3707  plateau= 21/50  collisions=19
+[squirrel_filtered] trial  141  done 123/500  state=completed  val     =0.3694  best=0.3707  plateau= 23/50  collisions=19
+[squirrel_filtered] trial  143  done 124/500  state=completed  val     =0.3546  best=0.3707  plateau= 24/50  collisions=20
+[squirrel_filtered] trial  144  done 125/500  state=pruned@3   best_int=0.3294  best=0.3707  plateau= 24/50  collisions=20
+[squirrel_filtered] trial  145  done 126/500  state=completed  val     =0.3727  best=0.3727  plateau=  0/50  collisions=20
+[squirrel_filtered] trial  147  done 127/500  state=completed  val     =0.3546  best=0.3727  plateau=  1/50  collisions=21
+[squirrel_filtered] trial  148  done 128/500  state=completed  val     =0.3634  best=0.3727  plateau=  2/50  collisions=21
+[squirrel_filtered] trial  150  done 129/500  state=completed  val     =0.3610  best=0.3727  plateau=  3/50  collisions=22
+[squirrel_filtered] trial  152  done 130/500  state=pruned@3   best_int=0.3454  best=0.3727  plateau=  3/50  collisions=23
+[squirrel_filtered] trial  153  done 131/500  state=pruned@3   best_int=0.3259  best=0.3727  plateau=  4/50  collisions=23
+[squirrel_filtered] trial  154  done 132/500  state=completed  val     =0.3483  best=0.3727  plateau=  6/50  collisions=23
+[squirrel_filtered] trial  155  done 133/500  state=completed  val     =0.3192  best=0.3727  plateau=  7/50  collisions=23
+[squirrel_filtered] trial  156  done 134/500  state=completed  val     =0.3484  best=0.3727  plateau=  8/50  collisions=23
+[squirrel_filtered] trial  157  done 135/500  state=pruned@3   best_int=0.1891  best=0.3727  plateau=  8/50  collisions=23
+[squirrel_filtered] trial  158  done 136/500  state=completed  val     =0.3679  best=0.3727  plateau= 10/50  collisions=23
+[squirrel_filtered] trial  160  done 137/500  state=completed  val     =0.3480  best=0.3727  plateau= 11/50  collisions=24
+[squirrel_filtered] trial  161  done 138/500  state=completed  val     =0.3491  best=0.3727  plateau= 12/50  collisions=24
+[squirrel_filtered] trial  162  done 139/500  state=completed  val     =0.3481  best=0.3727  plateau= 13/50  collisions=24
+[squirrel_filtered] trial  163  done 140/500  state=pruned@3   best_int=0.2782  best=0.3727  plateau= 13/50  collisions=24
+[squirrel_filtered] trial  164  done 141/500  state=completed  val     =0.3582  best=0.3727  plateau= 15/50  collisions=24
+[squirrel_filtered] trial  166  done 142/500  state=completed  val     =0.3384  best=0.3727  plateau= 16/50  collisions=25
+[squirrel_filtered] trial  167  done 143/500  state=completed  val     =0.3618  best=0.3727  plateau= 17/50  collisions=25
+[squirrel_filtered] trial  169  done 144/500  state=completed  val     =0.3693  best=0.3727  plateau= 18/50  collisions=26
+[squirrel_filtered] trial  171  done 145/500  state=completed  val     =0.3733  best=0.3733  plateau=  0/50  collisions=27
+[squirrel_filtered] trial  173  done 146/500  state=completed  val     =0.3449  best=0.3733  plateau=  1/50  collisions=28
+[squirrel_filtered] trial  174  done 147/500  state=completed  val     =0.3507  best=0.3733  plateau=  2/50  collisions=28
+[squirrel_filtered] trial  175  done 148/500  state=completed  val     =0.3394  best=0.3733  plateau=  3/50  collisions=28
+[squirrel_filtered] trial  176  done 149/500  state=pruned@3   best_int=0.3384  best=0.3733  plateau=  3/50  collisions=28
+[squirrel_filtered] trial  177  done 150/500  state=completed  val     =0.3694  best=0.3733  plateau=  5/50  collisions=28
+[squirrel_filtered] trial  179  done 151/500  state=pruned@3   best_int=0.3058  best=0.3733  plateau=  5/50  collisions=29
+[squirrel_filtered] trial  180  done 152/500  state=pruned@3   best_int=0.3435  best=0.3733  plateau=  6/50  collisions=29
+[squirrel_filtered] trial  181  done 153/500  state=completed  val     =0.3708  best=0.3733  plateau=  8/50  collisions=29
+[squirrel_filtered] trial  183  done 154/500  state=pruned@3   best_int=0.3134  best=0.3733  plateau=  8/50  collisions=30
+[squirrel_filtered] trial  184  done 155/500  state=pruned@3   best_int=0.3343  best=0.3733  plateau=  9/50  collisions=30
+[squirrel_filtered] trial  185  done 156/500  state=completed  val     =0.3280  best=0.3733  plateau= 11/50  collisions=30
+[squirrel_filtered] trial  186  done 157/500  state=pruned@3   best_int=0.3412  best=0.3733  plateau= 11/50  collisions=30
+[squirrel_filtered] trial  187  done 158/500  state=completed  val     =0.3505  best=0.3733  plateau= 13/50  collisions=30
+[squirrel_filtered] trial  188  done 159/500  state=completed  val     =0.3634  best=0.3733  plateau= 14/50  collisions=30
+[squirrel_filtered] trial  190  done 160/500  state=completed  val     =0.3474  best=0.3733  plateau= 15/50  collisions=31
+[squirrel_filtered] trial  191  done 161/500  state=pruned@3   best_int=0.2813  best=0.3733  plateau= 15/50  collisions=31
+[squirrel_filtered] trial  192  done 162/500  state=completed  val     =0.3618  best=0.3733  plateau= 17/50  collisions=31
+[squirrel_filtered] trial  193  done 163/500  state=completed  val     =0.3476  best=0.3733  plateau= 18/50  collisions=31
+[squirrel_filtered] trial  195  done 164/500  state=completed  val     =0.3538  best=0.3733  plateau= 19/50  collisions=32
+[squirrel_filtered] trial  196  done 165/500  state=completed  val     =0.3476  best=0.3733  plateau= 20/50  collisions=32
+[squirrel_filtered] trial  197  done 166/500  state=completed  val     =0.3657  best=0.3733  plateau= 21/50  collisions=32
+[squirrel_filtered] trial  199  done 167/500  state=pruned@3   best_int=0.2465  best=0.3733  plateau= 21/50  collisions=33
+[squirrel_filtered] trial  200  done 168/500  state=pruned@3   best_int=0.2340  best=0.3733  plateau= 22/50  collisions=33
+[squirrel_filtered] trial  201  done 169/500  state=pruned@3   best_int=0.2837  best=0.3733  plateau= 23/50  collisions=33
+[squirrel_filtered] trial  202  done 170/500  state=completed  val     =0.3684  best=0.3733  plateau= 25/50  collisions=33
+[squirrel_filtered] trial  204  done 171/500  state=completed  val     =0.3642  best=0.3733  plateau= 26/50  collisions=34
+[squirrel_filtered] trial  206  done 172/500  state=pruned@3   best_int=0.2855  best=0.3733  plateau= 26/50  collisions=35
+[squirrel_filtered] trial  207  done 173/500  state=completed  val     =0.3426  best=0.3733  plateau= 28/50  collisions=35
+[squirrel_filtered] trial  208  done 174/500  state=completed  val     =0.3458  best=0.3733  plateau= 29/50  collisions=35
+[squirrel_filtered] trial  209  done 175/500  state=completed  val     =0.3383  best=0.3733  plateau= 30/50  collisions=35
+[squirrel_filtered] trial  210  done 176/500  state=completed  val     =0.3641  best=0.3733  plateau= 31/50  collisions=35
+[squirrel_filtered] trial  211  done 177/500  state=pruned@3   best_int=0.3302  best=0.3733  plateau= 31/50  collisions=35
+[squirrel_filtered] trial  212  done 178/500  state=pruned@3   best_int=0.3401  best=0.3733  plateau= 32/50  collisions=35
+[squirrel_filtered] trial  214  done 179/500  state=pruned@3   best_int=0.3440  best=0.3733  plateau= 33/50  collisions=36
+[squirrel_filtered] trial  215  done 180/500  state=completed  val     =0.3406  best=0.3733  plateau= 35/50  collisions=36
+[squirrel_filtered] trial  216  done 181/500  state=completed  val     =0.3476  best=0.3733  plateau= 36/50  collisions=36
+[squirrel_filtered] trial  217  done 182/500  state=pruned@3   best_int=0.1835  best=0.3733  plateau= 36/50  collisions=36
+[squirrel_filtered] trial  218  done 183/500  state=completed  val     =0.3504  best=0.3733  plateau= 38/50  collisions=36
+[squirrel_filtered] trial  219  done 184/500  state=completed  val     =0.3476  best=0.3733  plateau= 39/50  collisions=36
+[squirrel_filtered] trial  220  done 185/500  state=completed  val     =0.3441  best=0.3733  plateau= 40/50  collisions=36
+[squirrel_filtered] trial  221  done 186/500  state=pruned@3   best_int=0.2103  best=0.3733  plateau= 40/50  collisions=36
+[squirrel_filtered] trial  222  done 187/500  state=completed  val     =0.3631  best=0.3733  plateau= 42/50  collisions=36
+[squirrel_filtered] trial  224  done 188/500  state=completed  val     =0.3476  best=0.3733  plateau= 43/50  collisions=37
+[squirrel_filtered] trial  225  done 189/500  state=completed  val     =0.3680  best=0.3733  plateau= 44/50  collisions=37
+[squirrel_filtered] trial  227  done 190/500  state=completed  val     =0.3504  best=0.3733  plateau= 45/50  collisions=38
+[squirrel_filtered] trial  228  done 191/500  state=pruned@3   best_int=0.3050  best=0.3733  plateau= 45/50  collisions=38
+[squirrel_filtered] trial  229  done 192/500  state=pruned@3   best_int=0.2929  best=0.3733  plateau= 46/50  collisions=38
+[squirrel_filtered] trial  230  done 193/500  state=pruned@3   best_int=0.2548  best=0.3733  plateau= 47/50  collisions=38
+[squirrel_filtered] trial  231  done 194/500  state=completed  val     =0.3467  best=0.3733  plateau= 49/50  collisions=38
+[squirrel_filtered] trial  232  done 195/500  state=completed  val     =0.3492  best=0.3733  plateau= 50/50  collisions=38
+{
+  "dataset": "squirrel_filtered",
+  "n_trials": 195,
+  "n_completed": 144,
+  "n_pruned": 89,
+  "n_failed": 0,
+  "n_collisions": 38,
+  "stopped_by": "plateau",
+  "best_value": 0.3732663691043854,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "aggr": "max",
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 1e-05
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=155.3min ===
+
+  optuna_warn(
+[I 2026-06-10 15:37:24,796] Using an existing study with name 'squirrel_filtered' instead of creating a new one.
+[squirrel_filtered] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "squirrel_filtered",
+  "n_trials": 0,
+  "n_completed": 144,
+  "n_pruned": 89,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.3732663691043854,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "aggr": "max",
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 1e-05
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===

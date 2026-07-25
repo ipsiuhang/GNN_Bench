@@ -1,0 +1,168 @@
+{"trial_number": 0, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.01}, "value": 0.20000001043081284, "n_nan_seeds": 0}
+{"trial_number": 1, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 2, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.01}, "value": 0.1550000086426735, "n_nan_seeds": 0}
+{"trial_number": 2, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 1, "dropout": 0.3, "lr": 1e-05, "weight_decay": 0.0001}, "value": 0.203000009059906, "n_nan_seeds": 0}
+{"trial_number": 3, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.01}, "value": 0.20800001174211502, "n_nan_seeds": 0}
+{"trial_number": 4, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 2, "dropout": 0.3, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.16900000721216202, "n_nan_seeds": 0}
+{"trial_number": 5, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6730000376701355, "n_nan_seeds": 0}
+{"trial_number": 6, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 1, "dropout": 0.9, "lr": 0.0001, "weight_decay": 0.0001}, "value": 0.15900000929832458, "n_nan_seeds": 0}
+{"trial_number": 7, "params": {"num_layers": 4, "hidden_dim": 64, "heads": 1, "dropout": 0.5, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6660000085830688, "n_nan_seeds": 0}
+{"trial_number": 8, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.1, "lr": 0.0001, "weight_decay": 0.01}, "value": 0.1810000091791153, "n_nan_seeds": 0}
+{"trial_number": 9, "params": {"num_layers": 3, "hidden_dim": 64, "heads": 4, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6580000519752502, "n_nan_seeds": 0}
+{"trial_number": 10, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 2, "dropout": 0.5, "lr": 1e-05, "weight_decay": 1e-05}, "value": 0.1720000058412552, "n_nan_seeds": 0}
+{"trial_number": 11, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 8, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.01}, "value": 0.23200000822544098, "n_nan_seeds": 0}
+{"trial_number": 12, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.1380000114440918, "n_nan_seeds": 0}
+{"trial_number": 13, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.7, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6710000336170197, "n_nan_seeds": 0}
+{"trial_number": 14, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 4, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.01}, "value": 0.19200000911951065, "n_nan_seeds": 0}
+{"trial_number": 15, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 1e-05, "weight_decay": 0.0001}, "value": 0.20000001043081284, "n_nan_seeds": 0}
+{"trial_number": 16, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 8, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.01}, "value": 0.21500001102685928, "n_nan_seeds": 0}
+{"trial_number": 17, "params": {"num_layers": 3, "hidden_dim": 64, "heads": 4, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.001}, "value": 0.2330000102519989, "n_nan_seeds": 0}
+{"trial_number": 18, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.1, "lr": 0.0001, "weight_decay": 0.001}, "value": 0.49900001287460327, "n_nan_seeds": 0}
+{"trial_number": 19, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.15700000524520874, "n_nan_seeds": 0}
+{"trial_number": 20, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 4, "dropout": 0.1, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6640000343322754, "n_nan_seeds": 0}
+{"trial_number": 21, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 2, "dropout": 0.5, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6780000329017639, "n_nan_seeds": 0}
+{"trial_number": 22, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 1, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.2070000097155571, "n_nan_seeds": 0}
+{"trial_number": 23, "params": {"num_layers": 4, "hidden_dim": 64, "heads": 4, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.01}, "value": 0.20000001043081284, "n_nan_seeds": 0}
+{"trial_number": 24, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 4, "dropout": 0.9, "lr": 0.0001, "weight_decay": 0.01}, "value": 0.1720000058412552, "n_nan_seeds": 0}
+{"trial_number": 25, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 1, "dropout": 0.3, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6820000410079956, "n_nan_seeds": 0}
+{"trial_number": 26, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 2, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.18800000846385956, "n_nan_seeds": 0}
+{"trial_number": 27, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 4, "dropout": 0.1, "lr": 0.0001, "weight_decay": 0.001}, "value": 0.5820000469684601, "n_nan_seeds": 0}
+{"trial_number": 28, "params": {"num_layers": 3, "hidden_dim": 64, "heads": 4, "dropout": 0.3, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.20600000768899918, "n_nan_seeds": 0}
+{"trial_number": 29, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 4, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.01}, "value": 0.23200000822544098, "n_nan_seeds": 0}
+{"trial_number": 30, "params": {"num_layers": 4, "hidden_dim": 64, "heads": 4, "dropout": 0.3, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6240000128746033, "n_nan_seeds": 0}
+{"trial_number": 31, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.01}, "value": 0.19200000911951065, "n_nan_seeds": 0}
+{"trial_number": 32, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 4, "dropout": 0.1, "lr": 0.0001, "weight_decay": 0.01}, "value": 0.1990000084042549, "n_nan_seeds": 0}
+{"trial_number": 33, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 2, "dropout": 0.5, "lr": 1e-05, "weight_decay": 0.0001}, "value": 0.18400000780820847, "n_nan_seeds": 0}
+{"trial_number": 34, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 2, "dropout": 0.9, "lr": 1e-05, "weight_decay": 1e-05}, "value": 0.18800000846385956, "n_nan_seeds": 0}
+{"trial_number": 35, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 1, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.001}, "value": 0.18800000846385956, "n_nan_seeds": 0}
+{"trial_number": 36, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 8, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6620000302791595, "n_nan_seeds": 0}
+{"trial_number": 37, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 4, "dropout": 0.5, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.16700000315904617, "n_nan_seeds": 0}
+{"trial_number": 38, "params": {"num_layers": 2, "hidden_dim": 64, "heads": 2, "dropout": 0.1, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6660000085830688, "n_nan_seeds": 0}
+{"trial_number": 39, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6980000138282776, "n_nan_seeds": 0}
+{"trial_number": 40, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.01}, "value": 0.26500000059604645, "n_nan_seeds": 0}
+{"trial_number": 41, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.01}, "value": 0.2120000123977661, "n_nan_seeds": 0}
+{"trial_number": 42, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 4, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.0001}, "value": 0.2120000123977661, "n_nan_seeds": 0}
+{"trial_number": 43, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.1720000058412552, "n_nan_seeds": 0}
+{"trial_number": 44, "params": {"num_layers": 4, "hidden_dim": 64, "heads": 4, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.01}, "value": 0.18800000846385956, "n_nan_seeds": 0}
+{"trial_number": 45, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.01}, "value": 0.164000004529953, "n_nan_seeds": 0}
+{"trial_number": 46, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.5, "lr": 0.0001, "weight_decay": 0.001}, "value": 0.26600001007318497, "n_nan_seeds": 0}
+{"trial_number": 47, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 1, "dropout": 0.9, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.19200000911951065, "n_nan_seeds": 0}
+{"trial_number": 48, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 4, "dropout": 0.1, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.1380000114440918, "n_nan_seeds": 0}
+{"trial_number": 49, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.1, "lr": 1e-05, "weight_decay": 0.001}, "value": 0.1720000058412552, "n_nan_seeds": 0}
+{"trial_number": 56, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.26100000739097595, "n_nan_seeds": 0}
+{"trial_number": 57, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.9, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.32500001788139343, "n_nan_seeds": 0}
+{"trial_number": 58, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 8, "dropout": 0.3, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6680000126361847, "n_nan_seeds": 0}
+{"trial_number": 59, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6750000417232513, "n_nan_seeds": 0}
+{"trial_number": 60, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.9, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.20000001043081284, "n_nan_seeds": 0}
+{"trial_number": 62, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.5670000314712524, "n_nan_seeds": 0}
+{"trial_number": 63, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.6960000395774841, "n_nan_seeds": 0}
+{"trial_number": 65, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 1, "dropout": 0.3, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6740000247955322, "n_nan_seeds": 0}
+{"trial_number": 67, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6730000376701355, "n_nan_seeds": 0}
+{"trial_number": 68, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 1, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6630000174045563, "n_nan_seeds": 0}
+{"trial_number": 69, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 2, "dropout": 0.3, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6680000424385071, "n_nan_seeds": 0}
+{"trial_number": 70, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6930000185966492, "n_nan_seeds": 0}
+{"trial_number": 71, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6620000302791595, "n_nan_seeds": 0}
+{"trial_number": 72, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6770000457763672, "n_nan_seeds": 0}
+{"trial_number": 74, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.19300001114606857, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 75, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6920000314712524, "n_nan_seeds": 0}
+{"trial_number": 77, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.001}, "value": 0.38600001484155655, "n_nan_seeds": 0}
+{"trial_number": 78, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 79, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6960000395774841, "n_nan_seeds": 0}
+{"trial_number": 81, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 82, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.3, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6690000295639038, "n_nan_seeds": 0}
+{"trial_number": 83, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 2, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6850000321865082, "n_nan_seeds": 0}
+{"trial_number": 84, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 2, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 6, "n_nan_seeds": 0}
+{"trial_number": 85, "params": {"num_layers": 3, "hidden_dim": 64, "heads": 2, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6230000257492065, "n_nan_seeds": 0}
+{"trial_number": 87, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6970000267028809, "n_nan_seeds": 0}
+{"trial_number": 89, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.5, "lr": 1e-05, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 90, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 1, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6830000281333923, "n_nan_seeds": 0}
+{"trial_number": 92, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6510000228881836, "n_nan_seeds": 0}
+{"trial_number": 93, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6920000314712524, "n_nan_seeds": 0}
+{"trial_number": 95, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6930000185966492, "n_nan_seeds": 0}
+{"trial_number": 97, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6860000193119049, "n_nan_seeds": 0}
+{"trial_number": 99, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6760000586509705, "n_nan_seeds": 0}
+{"trial_number": 100, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6960000395774841, "n_nan_seeds": 0}
+{"trial_number": 102, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6450000405311584, "n_nan_seeds": 0}
+{"trial_number": 103, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 4, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6800000071525574, "n_nan_seeds": 0}
+{"trial_number": 104, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6830000281333923, "n_nan_seeds": 0}
+{"trial_number": 105, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.33800002932548523, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 106, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 107, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6880000531673431, "n_nan_seeds": 0}
+{"trial_number": 108, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 110, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.1, "lr": 1e-05, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 111, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.3450000137090683, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 112, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 4, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6610000431537628, "n_nan_seeds": 0}
+{"trial_number": 113, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.695000022649765, "n_nan_seeds": 0}
+{"trial_number": 115, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6440000236034393, "n_nan_seeds": 0}
+{"trial_number": 117, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.3, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6710000336170197, "n_nan_seeds": 0}
+{"trial_number": 118, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 4, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.562000036239624, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 119, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.29600000381469727, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 120, "params": {"num_layers": 3, "hidden_dim": 64, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6530000269412994, "n_nan_seeds": 0}
+{"trial_number": 121, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.9, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6110000312328339, "n_nan_seeds": 0}
+{"trial_number": 122, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.3, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.21400001645088196, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 123, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 2, "dropout": 0.1, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 124, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 125, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6920000314712524, "n_nan_seeds": 0}
+{"trial_number": 127, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.0001, "weight_decay": 1e-05}, "value": null, "pruned": true, "best_intermediate": 0.2540000081062317, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 128, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 1e-05, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 129, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 2, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.5590000152587891, "n_nan_seeds": 0}
+{"trial_number": 130, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 8, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.5560000538825989, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 131, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6920000314712524, "n_nan_seeds": 0}
+{"trial_number": 133, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6910000443458557, "n_nan_seeds": 0}
+{"trial_number": 135, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6860000491142273, "n_nan_seeds": 0}
+{"trial_number": 136, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6990000307559967, "n_nan_seeds": 0}
+{"trial_number": 137, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.26200002431869507, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 139, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 4, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6620000600814819, "n_nan_seeds": 0}
+{"trial_number": 140, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6780000329017639, "n_nan_seeds": 0}
+{"trial_number": 141, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 1, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 142, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.7, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.6900000274181366, "n_nan_seeds": 0}
+{"trial_number": 144, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.001}, "value": 0.7010000348091125, "n_nan_seeds": 0}
+{"trial_number": 146, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 2, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6750000417232513, "n_nan_seeds": 0}
+{"trial_number": 147, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.9, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.667000025510788, "n_nan_seeds": 0}
+{"trial_number": 148, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.9, "lr": 0.001, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.6480000019073486, "pruned_at_step": 7, "n_nan_seeds": 0}
+{"trial_number": 149, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.1, "lr": 0.001, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.6500000357627869, "pruned_at_step": 7, "n_nan_seeds": 0}
+{"trial_number": 150, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 2, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6900000274181366, "n_nan_seeds": 0}
+{"trial_number": 151, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 1, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.6350000202655792, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 152, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 8, "dropout": 0.7, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.656000018119812, "n_nan_seeds": 0}
+{"trial_number": 153, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.3, "lr": 0.0001, "weight_decay": 1e-05}, "value": null, "pruned": true, "best_intermediate": 0.40300002694129944, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 154, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.7, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 155, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 1e-05, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 156, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 1, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6770000457763672, "n_nan_seeds": 0}
+{"trial_number": 157, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.6960000097751617, "n_nan_seeds": 0}
+{"trial_number": 159, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.9, "lr": 0.01, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.2550000175833702, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 160, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 8, "dropout": 0.5, "lr": 0.001, "weight_decay": 1e-05}, "value": null, "pruned": true, "best_intermediate": 0.6300000548362732, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 161, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 2, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 162, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.7, "lr": 1e-05, "weight_decay": 1e-05}, "value": null, "pruned": true, "best_intermediate": 0.2120000123977661, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 163, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 1, "dropout": 0.7, "lr": 0.001, "weight_decay": 1e-05}, "value": 0.581000030040741, "n_nan_seeds": 0}
+{"trial_number": 164, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.001}, "value": 0.690000057220459, "n_nan_seeds": 0}
+{"trial_number": 166, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 0.0001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.2120000123977661, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 167, "params": {"num_layers": 3, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6550000309944153, "n_nan_seeds": 0}
+{"trial_number": 168, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 1, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6610000431537628, "n_nan_seeds": 0}
+{"trial_number": 169, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 2, "dropout": 0.3, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.5240000486373901, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 170, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 2, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.6520000100135803, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 171, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6850000321865082, "n_nan_seeds": 0}
+{"trial_number": 172, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.6570000350475311, "n_nan_seeds": 0}
+{"trial_number": 173, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 1, "dropout": 0.9, "lr": 0.0001, "weight_decay": 1e-05}, "value": null, "pruned": true, "best_intermediate": 0.2120000123977661, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 174, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 4, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6720000505447388, "n_nan_seeds": 0}
+{"trial_number": 175, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.2120000123977661, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 176, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6930000483989716, "n_nan_seeds": 0}
+{"trial_number": 178, "params": {"num_layers": 4, "hidden_dim": 64, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.6220000386238098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 179, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.1, "lr": 0.0001, "weight_decay": 1e-05}, "value": 0.690000057220459, "n_nan_seeds": 0}
+{"trial_number": 180, "params": {"num_layers": 2, "hidden_dim": 256, "heads": 4, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6740000247955322, "n_nan_seeds": 0}
+{"trial_number": 182, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 8, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6940000057220459, "n_nan_seeds": 0}
+{"trial_number": 184, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.0001}, "value": 0.6780000329017639, "n_nan_seeds": 0}
+{"trial_number": 185, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.2639999985694885, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 186, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.18800000846385956, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 187, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 4, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6850000321865082, "n_nan_seeds": 0}
+{"trial_number": 188, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.9, "lr": 0.01, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.5600000023841858, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 189, "params": {"num_layers": 4, "hidden_dim": 512, "heads": 1, "dropout": 0.5, "lr": 0.01, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.484000027179718, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 190, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.3, "lr": 0.0001, "weight_decay": 0.01}, "value": null, "pruned": true, "best_intermediate": 0.2120000123977661, "pruned_at_step": 3, "n_nan_seeds": 0}
+{"trial_number": 191, "params": {"num_layers": 2, "hidden_dim": 512, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.6610000133514404, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 192, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.1, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.6500000357627869, "n_nan_seeds": 0}
+{"trial_number": 193, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 4, "dropout": 0.1, "lr": 0.01, "weight_decay": 1e-05}, "value": 0.656000018119812, "n_nan_seeds": 0}
+{"trial_number": 194, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 2, "dropout": 0.9, "lr": 0.01, "weight_decay": 0.001}, "value": 0.6270000338554382, "n_nan_seeds": 0}
+{"trial_number": 195, "params": {"num_layers": 3, "hidden_dim": 512, "heads": 4, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": 0.6580000221729279, "n_nan_seeds": 0}
+{"trial_number": 196, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 1, "dropout": 0.5, "lr": 0.001, "weight_decay": 0.001}, "value": 0.6980000138282776, "n_nan_seeds": 0}
+{"trial_number": 198, "params": {"num_layers": 1, "hidden_dim": 256, "heads": 8, "dropout": 0.3, "lr": 0.01, "weight_decay": 0.001}, "value": 0.695000022649765, "n_nan_seeds": 0}
+{"trial_number": 200, "params": {"num_layers": 1, "hidden_dim": 64, "heads": 8, "dropout": 0.3, "lr": 1e-05, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.23200000822544098, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 201, "params": {"num_layers": 1, "hidden_dim": 512, "heads": 1, "dropout": 0.5, "lr": 0.0001, "weight_decay": 0.001}, "value": null, "pruned": true, "best_intermediate": 0.30000001192092896, "pruned_at_step": 5, "n_nan_seeds": 0}
+{"trial_number": 202, "params": {"num_layers": 4, "hidden_dim": 256, "heads": 8, "dropout": 0.7, "lr": 0.001, "weight_decay": 0.0001}, "value": null, "pruned": true, "best_intermediate": 0.5400000214576721, "pruned_at_step": 5, "n_nan_seeds": 0}

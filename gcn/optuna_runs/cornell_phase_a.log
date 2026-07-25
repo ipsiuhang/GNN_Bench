@@ -1,0 +1,173 @@
+
+  optuna_warn(
+[I 2026-05-26 16:06:07,011] A new study created in Journal with name: cornell
+[cornell] trial    0  done   1/500  state=completed  val     =0.4746  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    1  done   2/500  state=completed  val     =0.4661  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    2  done   3/500  state=completed  val     =0.4492  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    3  done   4/500  state=completed  val     =0.4407  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    4  done   5/500  state=completed  val     =0.4492  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    5  done   6/500  state=completed  val     =0.4576  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    6  done   7/500  state=completed  val     =0.4746  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    7  done   8/500  state=completed  val     =0.4746  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    8  done   9/500  state=completed  val     =0.4661  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial    9  done  10/500  state=completed  val     =0.4661  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   10  done  11/500  state=completed  val     =0.4407  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   11  done  12/500  state=completed  val     =0.4746  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   12  done  13/500  state=completed  val     =0.4661  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   13  done  14/500  state=completed  val     =0.4322  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   14  done  15/500  state=completed  val     =0.4746  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   15  done  16/500  state=completed  val     =0.4322  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   16  done  17/500  state=completed  val     =0.4661  best=0.4746  plateau=  0/50  collisions=0
+[cornell] trial   17  done  18/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   18  done  19/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   19  done  20/500  state=completed  val     =0.3729  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   20  done  21/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   21  done  22/500  state=completed  val     =0.4492  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   22  done  23/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   23  done  24/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   24  done  25/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   25  done  26/500  state=completed  val     =0.4661  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   26  done  27/500  state=completed  val     =0.4661  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   27  done  28/500  state=completed  val     =0.0847  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   28  done  29/500  state=completed  val     =0.1780  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   29  done  30/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   30  done  31/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   31  done  32/500  state=completed  val     =0.0847  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   32  done  33/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   33  done  34/500  state=completed  val     =0.4661  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   34  done  35/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   35  done  36/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   36  done  37/500  state=completed  val     =0.4661  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   37  done  38/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   38  done  39/500  state=completed  val     =0.4576  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   39  done  40/500  state=completed  val     =0.4831  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   40  done  41/500  state=completed  val     =0.4746  best=0.4831  plateau=  0/50  collisions=0
+[cornell] trial   41  done  42/500  state=completed  val     =0.5085  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   42  done  43/500  state=completed  val     =0.4661  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   43  done  44/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   44  done  45/500  state=completed  val     =0.4407  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   45  done  46/500  state=completed  val     =0.4831  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   46  done  47/500  state=completed  val     =0.4661  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   47  done  48/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   48  done  49/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   49  done  50/500  state=completed  val     =0.4661  best=0.5085  plateau=  0/50  collisions=0
+[cornell] trial   55  done  51/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=5
+[cornell] trial   56  done  52/500  state=completed  val     =0.5000  best=0.5085  plateau=  0/50  collisions=5
+[cornell] trial   58  done  53/500  state=completed  val     =0.5000  best=0.5085  plateau=  0/50  collisions=6
+[cornell] trial   61  done  54/500  state=completed  val     =0.3983  best=0.5085  plateau=  0/50  collisions=8
+[cornell] trial   62  done  55/500  state=completed  val     =0.4915  best=0.5085  plateau=  0/50  collisions=8
+[cornell] trial   64  done  56/500  state=completed  val     =0.4492  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   65  done  57/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   66  done  58/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   67  done  59/500  state=completed  val     =0.4576  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   68  done  60/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   69  done  61/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   70  done  62/500  state=completed  val     =0.4576  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   71  done  63/500  state=completed  val     =0.4831  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   72  done  64/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   73  done  65/500  state=pruned@3   best_int=0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   74  done  66/500  state=completed  val     =0.4576  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   75  done  67/500  state=completed  val     =0.4322  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   76  done  68/500  state=completed  val     =0.4831  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   77  done  69/500  state=completed  val     =0.4746  best=0.5085  plateau=  0/50  collisions=9
+[cornell] trial   78  done  70/500  state=completed  val     =0.5254  best=0.5254  plateau=  0/50  collisions=9
+[cornell] trial   79  done  71/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=9
+[cornell] trial   81  done  72/500  state=completed  val     =0.4492  best=0.5254  plateau=  0/50  collisions=10
+[cornell] trial   82  done  73/500  state=completed  val     =0.5085  best=0.5254  plateau=  0/50  collisions=10
+[cornell] trial   84  done  74/500  state=completed  val     =0.4492  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   85  done  75/500  state=completed  val     =0.4576  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   86  done  76/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   87  done  77/500  state=completed  val     =0.4492  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   88  done  78/500  state=completed  val     =0.4576  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   89  done  79/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   90  done  80/500  state=pruned@3   best_int=0.2034  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   91  done  81/500  state=completed  val     =0.4831  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   92  done  82/500  state=completed  val     =0.4831  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   93  done  83/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   94  done  84/500  state=completed  val     =0.5000  best=0.5254  plateau=  0/50  collisions=11
+[cornell] trial   96  done  85/500  state=completed  val     =0.4576  best=0.5254  plateau=  0/50  collisions=12
+[cornell] trial   97  done  86/500  state=completed  val     =0.5000  best=0.5254  plateau=  0/50  collisions=12
+[cornell] trial   99  done  87/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  100  done  88/500  state=completed  val     =0.4661  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  101  done  89/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  102  done  90/500  state=completed  val     =0.4831  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  103  done  91/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  104  done  92/500  state=pruned@3   best_int=0.2203  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  105  done  93/500  state=completed  val     =0.4661  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  106  done  94/500  state=completed  val     =0.4831  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  107  done  95/500  state=completed  val     =0.5000  best=0.5254  plateau=  0/50  collisions=13
+[cornell] trial  109  done  96/500  state=completed  val     =0.4915  best=0.5254  plateau=  0/50  collisions=14
+[cornell] trial  111  done  97/500  state=completed  val     =0.4492  best=0.5254  plateau=  0/50  collisions=15
+[cornell] trial  112  done  98/500  state=completed  val     =0.4576  best=0.5254  plateau=  0/50  collisions=15
+[cornell] trial  113  done  99/500  state=completed  val     =0.5000  best=0.5254  plateau=  0/50  collisions=15
+[cornell] trial  115  done 100/500  state=completed  val     =0.4746  best=0.5254  plateau=  0/50  collisions=16
+[cornell] trial  116  done 101/500  state=completed  val     =0.4746  best=0.5254  plateau=  1/50  collisions=16
+[cornell] trial  117  done 102/500  state=completed  val     =0.4661  best=0.5254  plateau=  2/50  collisions=16
+[cornell] trial  118  done 103/500  state=completed  val     =0.4831  best=0.5254  plateau=  3/50  collisions=16
+[cornell] trial  119  done 104/500  state=completed  val     =0.4746  best=0.5254  plateau=  4/50  collisions=16
+[cornell] trial  120  done 105/500  state=completed  val     =0.4746  best=0.5254  plateau=  5/50  collisions=16
+[cornell] trial  121  done 106/500  state=pruned@3   best_int=0.4831  best=0.5254  plateau=  5/50  collisions=16
+[cornell] trial  122  done 107/500  state=completed  val     =0.4576  best=0.5254  plateau=  7/50  collisions=16
+[cornell] trial  123  done 108/500  state=completed  val     =0.4831  best=0.5254  plateau=  8/50  collisions=16
+[cornell] trial  124  done 109/500  state=completed  val     =0.4746  best=0.5254  plateau=  9/50  collisions=16
+[cornell] trial  125  done 110/500  state=completed  val     =0.4661  best=0.5254  plateau= 10/50  collisions=16
+[cornell] trial  126  done 111/500  state=completed  val     =0.5000  best=0.5254  plateau= 11/50  collisions=16
+[cornell] trial  128  done 112/500  state=completed  val     =0.4746  best=0.5254  plateau= 12/50  collisions=17
+[cornell] trial  129  done 113/500  state=completed  val     =0.4746  best=0.5254  plateau= 13/50  collisions=17
+[cornell] trial  130  done 114/500  state=completed  val     =0.4831  best=0.5254  plateau= 14/50  collisions=17
+[cornell] trial  131  done 115/500  state=completed  val     =0.4746  best=0.5254  plateau= 15/50  collisions=17
+[cornell] trial  132  done 116/500  state=completed  val     =0.4746  best=0.5254  plateau= 16/50  collisions=17
+[cornell] trial  133  done 117/500  state=completed  val     =0.4831  best=0.5254  plateau= 17/50  collisions=17
+[cornell] trial  135  done 118/500  state=completed  val     =0.4492  best=0.5254  plateau= 18/50  collisions=18
+[cornell] trial  136  done 119/500  state=completed  val     =0.5085  best=0.5254  plateau= 19/50  collisions=18
+[cornell] trial  138  done 120/500  state=completed  val     =0.4661  best=0.5254  plateau= 20/50  collisions=19
+[cornell] trial  139  done 121/500  state=completed  val     =0.5000  best=0.5254  plateau= 21/50  collisions=19
+[cornell] trial  141  done 122/500  state=pruned@3   best_int=0.4831  best=0.5254  plateau= 21/50  collisions=20
+[cornell] trial  142  done 123/500  state=completed  val     =0.4576  best=0.5254  plateau= 23/50  collisions=20
+[cornell] trial  143  done 124/500  state=completed  val     =0.4661  best=0.5254  plateau= 24/50  collisions=20
+[cornell] trial  144  done 125/500  state=completed  val     =0.4661  best=0.5254  plateau= 25/50  collisions=20
+[cornell] trial  145  done 126/500  state=completed  val     =0.4661  best=0.5254  plateau= 26/50  collisions=20
+[cornell] trial  146  done 127/500  state=completed  val     =0.5000  best=0.5254  plateau= 27/50  collisions=20
+[cornell] trial  148  done 128/500  state=completed  val     =0.4746  best=0.5254  plateau= 28/50  collisions=21
+[cornell] trial  149  done 129/500  state=completed  val     =0.4068  best=0.5254  plateau= 29/50  collisions=21
+[cornell] trial  150  done 130/500  state=completed  val     =0.4746  best=0.5254  plateau= 30/50  collisions=21
+[cornell] trial  151  done 131/500  state=completed  val     =0.4831  best=0.5254  plateau= 31/50  collisions=21
+[cornell] trial  152  done 132/500  state=completed  val     =0.4661  best=0.5254  plateau= 32/50  collisions=21
+[cornell] trial  153  done 133/500  state=completed  val     =0.4831  best=0.5254  plateau= 33/50  collisions=21
+[cornell] trial  154  done 134/500  state=completed  val     =0.4915  best=0.5254  plateau= 34/50  collisions=21
+[cornell] trial  156  done 135/500  state=completed  val     =0.4407  best=0.5254  plateau= 35/50  collisions=22
+[cornell] trial  157  done 136/500  state=completed  val     =0.4661  best=0.5254  plateau= 36/50  collisions=22
+[cornell] trial  158  done 137/500  state=completed  val     =0.4576  best=0.5254  plateau= 37/50  collisions=22
+[cornell] trial  159  done 138/500  state=completed  val     =0.4576  best=0.5254  plateau= 38/50  collisions=22
+[cornell] trial  160  done 139/500  state=completed  val     =0.4576  best=0.5254  plateau= 39/50  collisions=22
+[cornell] trial  161  done 140/500  state=completed  val     =0.4915  best=0.5254  plateau= 40/50  collisions=22
+[cornell] trial  163  done 141/500  state=completed  val     =0.4915  best=0.5254  plateau= 41/50  collisions=23
+[cornell] trial  164  done 142/500  state=completed  val     =0.4915  best=0.5254  plateau= 42/50  collisions=23
+[cornell] trial  165  done 143/500  state=completed  val     =0.4746  best=0.5254  plateau= 43/50  collisions=23
+[cornell] trial  166  done 144/500  state=completed  val     =0.4576  best=0.5254  plateau= 44/50  collisions=23
+[cornell] trial  167  done 145/500  state=completed  val     =0.4746  best=0.5254  plateau= 45/50  collisions=23
+[cornell] trial  168  done 146/500  state=completed  val     =0.4831  best=0.5254  plateau= 46/50  collisions=23
+[cornell] trial  169  done 147/500  state=completed  val     =0.4915  best=0.5254  plateau= 47/50  collisions=23
+[cornell] trial  171  done 148/500  state=completed  val     =0.4831  best=0.5254  plateau= 48/50  collisions=24
+[cornell] trial  172  done 149/500  state=completed  val     =0.5000  best=0.5254  plateau= 49/50  collisions=24
+[cornell] trial  174  done 150/500  state=pruned@3   best_int=0.4746  best=0.5254  plateau= 49/50  collisions=25
+{
+  "dataset": "cornell",
+  "n_trials": 150,
+  "n_completed": 144,
+  "n_pruned": 31,
+  "n_failed": 0,
+  "n_collisions": 25,
+  "stopped_by": "plateau",
+  "best_value": 0.5254237353801727,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "dropout": 0.5,
+    "lr": 0.01,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=7.8min ===

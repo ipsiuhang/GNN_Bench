@@ -1,0 +1,199 @@
+
+  optuna_warn(
+[I 2026-06-09 05:20:53,867] A new study created in Journal with name: photo
+[photo] trial    0  done   1/500  state=completed  val     =0.1958  best=0.1958  plateau=  0/50  collisions=0
+[photo] trial    1  done   2/500  state=completed  val     =0.9125  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    2  done   3/500  state=completed  val     =0.1188  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    3  done   4/500  state=completed  val     =0.1292  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    4  done   5/500  state=completed  val     =0.1250  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    5  done   6/500  state=completed  val     =0.8958  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    6  done   7/500  state=completed  val     =0.3188  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    7  done   8/500  state=completed  val     =0.6917  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    8  done   9/500  state=completed  val     =0.2625  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial    9  done  10/500  state=completed  val     =0.4604  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   10  done  11/500  state=completed  val     =0.1688  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   11  done  12/500  state=completed  val     =0.1896  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   12  done  13/500  state=completed  val     =0.1854  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   13  done  14/500  state=completed  val     =0.1750  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   14  done  15/500  state=completed  val     =0.1646  best=0.9125  plateau=  0/50  collisions=0
+[photo] trial   15  done  16/500  state=completed  val     =0.9167  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   16  done  17/500  state=completed  val     =0.5688  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   17  done  18/500  state=completed  val     =0.1729  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   18  done  19/500  state=completed  val     =0.6438  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   19  done  20/500  state=completed  val     =0.1292  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   20  done  21/500  state=completed  val     =0.1208  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   21  done  22/500  state=completed  val     =0.1729  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   22  done  23/500  state=completed  val     =0.1271  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   23  done  24/500  state=completed  val     =0.1271  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   24  done  25/500  state=completed  val     =0.9063  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   25  done  26/500  state=completed  val     =0.7813  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   26  done  27/500  state=completed  val     =0.2208  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   27  done  28/500  state=completed  val     =0.9146  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   28  done  29/500  state=completed  val     =0.1646  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   29  done  30/500  state=completed  val     =0.7583  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   30  done  31/500  state=completed  val     =0.1708  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   31  done  32/500  state=completed  val     =0.1313  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   32  done  33/500  state=completed  val     =0.3479  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   33  done  34/500  state=completed  val     =0.1979  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   34  done  35/500  state=completed  val     =0.1792  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   35  done  36/500  state=completed  val     =0.1250  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   36  done  37/500  state=completed  val     =0.8958  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   37  done  38/500  state=completed  val     =0.1292  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   38  done  39/500  state=completed  val     =0.2229  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   39  done  40/500  state=completed  val     =0.1500  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   40  done  41/500  state=completed  val     =0.8313  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   41  done  42/500  state=completed  val     =0.4042  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   42  done  43/500  state=completed  val     =0.1250  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   43  done  44/500  state=completed  val     =0.8208  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   44  done  45/500  state=completed  val     =0.9125  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   45  done  46/500  state=completed  val     =0.1375  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   46  done  47/500  state=completed  val     =0.8438  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   47  done  48/500  state=completed  val     =0.1667  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   48  done  49/500  state=completed  val     =0.3917  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   49  done  50/500  state=completed  val     =0.8063  best=0.9167  plateau=  0/50  collisions=0
+[photo] trial   55  done  51/500  state=completed  val     =0.9125  best=0.9167  plateau=  0/50  collisions=5
+[photo] trial   57  done  52/500  state=completed  val     =0.9083  best=0.9167  plateau=  0/50  collisions=6
+[photo] trial   59  done  53/500  state=completed  val     =0.9271  best=0.9271  plateau=  0/50  collisions=7
+[photo] trial   61  done  54/500  state=completed  val     =0.9104  best=0.9271  plateau=  0/50  collisions=8
+[photo] trial   63  done  55/500  state=completed  val     =0.9063  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   64  done  56/500  state=completed  val     =0.8292  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   65  done  57/500  state=completed  val     =0.8875  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   66  done  58/500  state=pruned@5   best_int=0.2042  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   67  done  59/500  state=completed  val     =0.8979  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   68  done  60/500  state=completed  val     =0.8917  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   69  done  61/500  state=completed  val     =0.9104  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   70  done  62/500  state=completed  val     =0.9208  best=0.9271  plateau=  0/50  collisions=9
+[photo] trial   72  done  63/500  state=pruned@3   best_int=0.1333  best=0.9271  plateau=  0/50  collisions=10
+[photo] trial   73  done  64/500  state=completed  val     =0.9229  best=0.9271  plateau=  0/50  collisions=10
+[photo] trial   75  done  65/500  state=completed  val     =0.8979  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   76  done  66/500  state=completed  val     =0.7875  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   77  done  67/500  state=completed  val     =0.7375  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   78  done  68/500  state=pruned@3   best_int=0.1521  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   79  done  69/500  state=completed  val     =0.2979  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   80  done  70/500  state=completed  val     =0.8958  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   81  done  71/500  state=completed  val     =0.9250  best=0.9271  plateau=  0/50  collisions=11
+[photo] trial   83  done  72/500  state=completed  val     =0.8979  best=0.9271  plateau=  0/50  collisions=12
+[photo] trial   84  done  73/500  state=completed  val     =0.9146  best=0.9271  plateau=  0/50  collisions=12
+[photo] trial   86  done  74/500  state=pruned@5   best_int=0.3375  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   87  done  75/500  state=completed  val     =0.4667  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   88  done  76/500  state=completed  val     =0.9125  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   89  done  77/500  state=completed  val     =0.3042  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   90  done  78/500  state=completed  val     =0.9000  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   91  done  79/500  state=completed  val     =0.9000  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   92  done  80/500  state=completed  val     =0.9188  best=0.9271  plateau=  0/50  collisions=13
+[photo] trial   94  done  81/500  state=completed  val     =0.9146  best=0.9271  plateau=  0/50  collisions=14
+[photo] trial   96  done  82/500  state=completed  val     =0.8979  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial   97  done  83/500  state=completed  val     =0.8979  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial   98  done  84/500  state=completed  val     =0.8521  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial   99  done  85/500  state=completed  val     =0.8958  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial  100  done  86/500  state=pruned@5   best_int=0.1917  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial  101  done  87/500  state=pruned@5   best_int=0.3250  best=0.9271  plateau=  0/50  collisions=15
+[photo] trial  103  done  88/500  state=pruned@3   best_int=0.1625  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  104  done  89/500  state=pruned@3   best_int=0.1708  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  105  done  90/500  state=pruned@5   best_int=0.5938  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  106  done  91/500  state=completed  val     =0.8000  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  107  done  92/500  state=completed  val     =0.8938  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  108  done  93/500  state=pruned@3   best_int=0.1292  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  109  done  94/500  state=completed  val     =0.8896  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  110  done  95/500  state=completed  val     =0.8250  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  111  done  96/500  state=completed  val     =0.9063  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  112  done  97/500  state=completed  val     =0.8875  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  113  done  98/500  state=completed  val     =0.8771  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  114  done  99/500  state=completed  val     =0.8104  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  115  done 100/500  state=completed  val     =0.9083  best=0.9271  plateau=  0/50  collisions=16
+[photo] trial  116  done 101/500  state=completed  val     =0.8646  best=0.9271  plateau=  1/50  collisions=16
+[photo] trial  117  done 102/500  state=pruned@3   best_int=0.1458  best=0.9271  plateau=  1/50  collisions=16
+[photo] trial  118  done 103/500  state=completed  val     =0.8750  best=0.9271  plateau=  3/50  collisions=16
+[photo] trial  119  done 104/500  state=pruned@3   best_int=0.1500  best=0.9271  plateau=  3/50  collisions=16
+[photo] trial  120  done 105/500  state=pruned@3   best_int=0.1500  best=0.9271  plateau=  4/50  collisions=16
+[photo] trial  122  done 106/500  state=pruned@3   best_int=0.1271  best=0.9271  plateau=  5/50  collisions=17
+[photo] trial  123  done 107/500  state=completed  val     =0.8667  best=0.9271  plateau=  7/50  collisions=17
+[photo] trial  124  done 108/500  state=pruned@5   best_int=0.2854  best=0.9271  plateau=  7/50  collisions=17
+[photo] trial  125  done 109/500  state=completed  val     =0.8958  best=0.9271  plateau=  9/50  collisions=17
+[photo] trial  126  done 110/500  state=completed  val     =0.8875  best=0.9271  plateau= 10/50  collisions=17
+[photo] trial  127  done 111/500  state=completed  val     =0.9000  best=0.9271  plateau= 11/50  collisions=17
+[photo] trial  128  done 112/500  state=completed  val     =0.9083  best=0.9271  plateau= 12/50  collisions=17
+[photo] trial  129  done 113/500  state=completed  val     =0.8958  best=0.9271  plateau= 13/50  collisions=17
+[photo] trial  130  done 114/500  state=completed  val     =0.8833  best=0.9271  plateau= 14/50  collisions=17
+[photo] trial  131  done 115/500  state=completed  val     =0.8979  best=0.9271  plateau= 15/50  collisions=17
+[photo] trial  132  done 116/500  state=completed  val     =0.8688  best=0.9271  plateau= 16/50  collisions=17
+[photo] trial  133  done 117/500  state=completed  val     =0.8792  best=0.9271  plateau= 17/50  collisions=17
+[photo] trial  134  done 118/500  state=pruned@5   best_int=0.8021  best=0.9271  plateau= 17/50  collisions=17
+[photo] trial  135  done 119/500  state=completed  val     =0.9188  best=0.9271  plateau= 19/50  collisions=17
+[photo] trial  137  done 120/500  state=pruned@5   best_int=0.8292  best=0.9271  plateau= 19/50  collisions=18
+[photo] trial  138  done 121/500  state=completed  val     =0.9208  best=0.9271  plateau= 21/50  collisions=18
+[photo] trial  140  done 122/500  state=pruned@3   best_int=0.1542  best=0.9271  plateau= 21/50  collisions=19
+[photo] trial  141  done 123/500  state=pruned@3   best_int=0.1292  best=0.9271  plateau= 22/50  collisions=19
+[photo] trial  142  done 124/500  state=completed  val     =0.8521  best=0.9271  plateau= 24/50  collisions=19
+[photo] trial  143  done 125/500  state=pruned@5   best_int=0.8000  best=0.9271  plateau= 24/50  collisions=19
+[photo] trial  144  done 126/500  state=completed  val     =0.9146  best=0.9271  plateau= 26/50  collisions=19
+[photo] trial  146  done 127/500  state=pruned@3   best_int=0.1583  best=0.9271  plateau= 26/50  collisions=20
+[photo] trial  147  done 128/500  state=completed  val     =0.9063  best=0.9271  plateau= 28/50  collisions=20
+[photo] trial  148  done 129/500  state=pruned@5   best_int=0.4083  best=0.9271  plateau= 28/50  collisions=20
+[photo] trial  149  done 130/500  state=pruned@3   best_int=0.1292  best=0.9271  plateau= 29/50  collisions=20
+[photo] trial  150  done 131/500  state=completed  val     =0.9250  best=0.9271  plateau= 31/50  collisions=20
+[photo] trial  152  done 132/500  state=pruned@5   best_int=0.7333  best=0.9271  plateau= 31/50  collisions=21
+[photo] trial  153  done 133/500  state=pruned@5   best_int=0.2875  best=0.9271  plateau= 32/50  collisions=21
+[photo] trial  154  done 134/500  state=completed  val     =0.9104  best=0.9271  plateau= 34/50  collisions=21
+[photo] trial  155  done 135/500  state=pruned@3   best_int=0.2250  best=0.9271  plateau= 34/50  collisions=21
+[photo] trial  156  done 136/500  state=completed  val     =0.9167  best=0.9271  plateau= 36/50  collisions=21
+[photo] trial  158  done 137/500  state=completed  val     =0.9188  best=0.9271  plateau= 37/50  collisions=22
+[photo] trial  160  done 138/500  state=pruned@3   best_int=0.1500  best=0.9271  plateau= 37/50  collisions=23
+[photo] trial  161  done 139/500  state=pruned@3   best_int=0.2125  best=0.9271  plateau= 38/50  collisions=23
+[photo] trial  162  done 140/500  state=completed  val     =0.9146  best=0.9271  plateau= 40/50  collisions=23
+[photo] trial  164  done 141/500  state=completed  val     =0.9083  best=0.9271  plateau= 41/50  collisions=24
+[photo] trial  165  done 142/500  state=completed  val     =0.8792  best=0.9271  plateau= 42/50  collisions=24
+[photo] trial  166  done 143/500  state=pruned@3   best_int=0.1479  best=0.9271  plateau= 42/50  collisions=24
+[photo] trial  167  done 144/500  state=completed  val     =0.9083  best=0.9271  plateau= 44/50  collisions=24
+[photo] trial  168  done 145/500  state=pruned@3   best_int=0.1292  best=0.9271  plateau= 44/50  collisions=24
+[photo] trial  169  done 146/500  state=completed  val     =0.9208  best=0.9271  plateau= 46/50  collisions=24
+[photo] trial  171  done 147/500  state=pruned@3   best_int=0.2229  best=0.9271  plateau= 46/50  collisions=25
+[photo] trial  172  done 148/500  state=completed  val     =0.9208  best=0.9271  plateau= 48/50  collisions=25
+[photo] trial  173  done 149/500  state=pruned@5   best_int=0.6729  best=0.9271  plateau= 48/50  collisions=25
+[photo] trial  174  done 150/500  state=completed  val     =0.8667  best=0.9271  plateau= 50/50  collisions=25
+{
+  "dataset": "photo",
+  "n_trials": 150,
+  "n_completed": 118,
+  "n_pruned": 57,
+  "n_failed": 0,
+  "n_collisions": 25,
+  "stopped_by": "plateau",
+  "best_value": 0.9270834028720856,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "aggr": "mean",
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=29.8min ===
+
+  optuna_warn(
+[I 2026-06-10 15:37:00,150] Using an existing study with name 'photo' instead of creating a new one.
+[photo] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "photo",
+  "n_trials": 0,
+  "n_completed": 118,
+  "n_pruned": 57,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9270834028720856,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "aggr": "mean",
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===

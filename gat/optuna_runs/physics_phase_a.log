@@ -1,0 +1,349 @@
+
+  optuna_warn(
+[I 2026-05-29 10:59:42,513] A new study created in Journal with name: physics
+[physics] trial    0  done   1/500  state=completed  val     =0.9000  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    1  done   2/500  state=completed  val     =0.8900  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    2  done   3/500  state=completed  val     =0.8300  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    3  done   4/500  state=completed  val     =0.5667  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    4  done   5/500  state=completed  val     =0.8733  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    5  done   6/500  state=completed  val     =0.8733  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    6  done   7/500  state=completed  val     =0.3100  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    7  done   8/500  state=completed  val     =0.9000  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    8  done   9/500  state=completed  val     =0.8833  best=0.9000  plateau=  0/50  collisions=0
+[physics] trial    9  done  10/500  state=completed  val     =0.9033  best=0.9033  plateau=  0/50  collisions=0
+[physics] trial   10  done  11/500  state=completed  val     =0.2200  best=0.9033  plateau=  0/50  collisions=0
+[physics] trial   11  done  12/500  state=completed  val     =0.2833  best=0.9033  plateau=  0/50  collisions=0
+[physics] trial   12  done  13/500  state=completed  val     =0.7500  best=0.9033  plateau=  0/50  collisions=0
+[physics] trial   13  done  14/500  state=completed  val     =0.9100  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   14  done  15/500  state=completed  val     =0.1467  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   15  done  16/500  state=completed  val     =0.8567  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   16  done  17/500  state=completed  val     =0.8967  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   17  done  18/500  state=completed  val     =0.9100  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   18  done  19/500  state=completed  val     =0.8700  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   19  done  20/500  state=completed  val     =0.7833  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   20  done  21/500  state=completed  val     =0.8600  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   21  done  22/500  state=completed  val     =0.9100  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   22  done  23/500  state=completed  val     =0.5700  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   23  done  24/500  state=completed  val     =0.8867  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   24  done  25/500  state=completed  val     =0.2167  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   25  done  26/500  state=completed  val     =0.8700  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   26  done  27/500  state=completed  val     =0.3600  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   27  done  28/500  state=completed  val     =0.8933  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   28  done  29/500  state=completed  val     =0.8867  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   29  done  30/500  state=completed  val     =0.8567  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   30  done  31/500  state=completed  val     =0.8800  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   31  done  32/500  state=completed  val     =0.8567  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   32  done  33/500  state=completed  val     =0.8967  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   33  done  34/500  state=completed  val     =0.8633  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   34  done  35/500  state=completed  val     =0.1567  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   35  done  36/500  state=completed  val     =0.8600  best=0.9100  plateau=  0/50  collisions=0
+[physics] trial   36  done  37/500  state=completed  val     =0.9200  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   37  done  38/500  state=completed  val     =0.8633  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   38  done  39/500  state=completed  val     =0.8633  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   39  done  40/500  state=completed  val     =0.9067  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   40  done  41/500  state=completed  val     =0.9167  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   41  done  42/500  state=completed  val     =0.8300  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   42  done  43/500  state=completed  val     =0.8400  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   43  done  44/500  state=completed  val     =0.7633  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   44  done  45/500  state=completed  val     =0.9000  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   45  done  46/500  state=completed  val     =0.8800  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   46  done  47/500  state=completed  val     =0.8833  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   47  done  48/500  state=completed  val     =0.2167  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   48  done  49/500  state=completed  val     =0.8300  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   49  done  50/500  state=completed  val     =0.8733  best=0.9200  plateau=  0/50  collisions=0
+[physics] trial   55  done  51/500  state=completed  val     =0.8967  best=0.9200  plateau=  0/50  collisions=5
+[physics] trial   56  done  52/500  state=completed  val     =0.9033  best=0.9200  plateau=  0/50  collisions=5
+[physics] trial   57  done  53/500  state=completed  val     =0.9067  best=0.9200  plateau=  0/50  collisions=5
+[physics] trial   58  done  54/500  state=completed  val     =0.9067  best=0.9200  plateau=  0/50  collisions=5
+[physics] trial   59  done  55/500  state=completed  val     =0.9167  best=0.9200  plateau=  0/50  collisions=5
+[physics] trial   61  done  56/500  state=completed  val     =0.9100  best=0.9200  plateau=  0/50  collisions=6
+[physics] trial   63  done  57/500  state=completed  val     =0.9033  best=0.9200  plateau=  0/50  collisions=7
+[physics] trial   64  done  58/500  state=completed  val     =0.9233  best=0.9233  plateau=  0/50  collisions=7
+[physics] trial   66  done  59/500  state=completed  val     =0.9133  best=0.9233  plateau=  0/50  collisions=8
+[physics] trial   67  done  60/500  state=completed  val     =0.8967  best=0.9233  plateau=  0/50  collisions=8
+[physics] trial   68  done  61/500  state=pruned@3   best_int=0.7500  best=0.9233  plateau=  0/50  collisions=8
+[physics] trial   69  done  62/500  state=completed  val     =0.9200  best=0.9233  plateau=  0/50  collisions=8
+[physics] trial   71  done  63/500  state=completed  val     =0.8633  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   72  done  64/500  state=completed  val     =0.9000  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   73  done  65/500  state=pruned@3   best_int=0.3667  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   74  done  66/500  state=completed  val     =0.8967  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   75  done  67/500  state=completed  val     =0.9000  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   76  done  68/500  state=completed  val     =0.9133  best=0.9233  plateau=  0/50  collisions=9
+[physics] trial   78  done  69/500  state=completed  val     =0.9167  best=0.9233  plateau=  0/50  collisions=10
+[physics] trial   80  done  70/500  state=completed  val     =0.9100  best=0.9233  plateau=  0/50  collisions=11
+[physics] trial   81  done  71/500  state=completed  val     =0.9033  best=0.9233  plateau=  0/50  collisions=11
+[physics] trial   82  done  72/500  state=completed  val     =0.9000  best=0.9233  plateau=  0/50  collisions=11
+[physics] trial   83  done  73/500  state=completed  val     =0.9200  best=0.9233  plateau=  0/50  collisions=11
+[physics] trial   84  done  74/500  state=completed  val     =0.8700  best=0.9233  plateau=  0/50  collisions=11
+[physics] trial   85  done  75/500  state=completed  val     =0.9267  best=0.9267  plateau=  0/50  collisions=11
+[physics] trial   88  done  76/500  state=completed  val     =0.9067  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   89  done  77/500  state=completed  val     =0.9067  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   90  done  78/500  state=completed  val     =0.8767  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   91  done  79/500  state=pruned@3   best_int=0.7600  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   92  done  80/500  state=pruned@3   best_int=0.4400  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   93  done  81/500  state=pruned@6   best_int=0.8800  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   94  done  82/500  state=completed  val     =0.8967  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   95  done  83/500  state=completed  val     =0.9167  best=0.9267  plateau=  0/50  collisions=13
+[physics] trial   98  done  84/500  state=pruned@3   best_int=0.7933  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial   99  done  85/500  state=pruned@7   best_int=0.8867  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  100  done  86/500  state=pruned@3   best_int=0.8533  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  101  done  87/500  state=completed  val     =0.8733  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  102  done  88/500  state=pruned@3   best_int=0.2933  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  103  done  89/500  state=completed  val     =0.8933  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  104  done  90/500  state=completed  val     =0.9033  best=0.9267  plateau=  0/50  collisions=15
+[physics] trial  106  done  91/500  state=pruned@3   best_int=0.7600  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  107  done  92/500  state=completed  val     =0.8833  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  108  done  93/500  state=pruned@6   best_int=0.8800  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  109  done  94/500  state=completed  val     =0.9100  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  110  done  95/500  state=completed  val     =0.9000  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  111  done  96/500  state=pruned@3   best_int=0.5800  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  112  done  97/500  state=pruned@3   best_int=0.6267  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  113  done  98/500  state=completed  val     =0.9100  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  114  done  99/500  state=pruned@5   best_int=0.8733  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  115  done 100/500  state=completed  val     =0.8667  best=0.9267  plateau=  0/50  collisions=16
+[physics] trial  116  done 101/500  state=completed  val     =0.8633  best=0.9267  plateau=  1/50  collisions=16
+[physics] trial  117  done 102/500  state=pruned@7   best_int=0.8867  best=0.9267  plateau=  1/50  collisions=16
+[physics] trial  118  done 103/500  state=completed  val     =0.9067  best=0.9267  plateau=  3/50  collisions=16
+[physics] trial  119  done 104/500  state=completed  val     =0.9133  best=0.9267  plateau=  4/50  collisions=16
+[physics] trial  120  done 105/500  state=pruned@3   best_int=0.2933  best=0.9267  plateau=  4/50  collisions=16
+[physics] trial  122  done 106/500  state=pruned@3   best_int=0.4800  best=0.9267  plateau=  5/50  collisions=17
+[physics] trial  123  done 107/500  state=pruned@3   best_int=0.7167  best=0.9267  plateau=  6/50  collisions=17
+[physics] trial  124  done 108/500  state=completed  val     =0.9067  best=0.9267  plateau=  8/50  collisions=17
+[physics] trial  125  done 109/500  state=completed  val     =0.8967  best=0.9267  plateau=  9/50  collisions=17
+[physics] trial  126  done 110/500  state=completed  val     =0.8967  best=0.9267  plateau= 10/50  collisions=17
+[physics] trial  127  done 111/500  state=completed  val     =0.8967  best=0.9267  plateau= 11/50  collisions=17
+[physics] trial  128  done 112/500  state=pruned@3   best_int=0.8000  best=0.9267  plateau= 11/50  collisions=17
+[physics] trial  129  done 113/500  state=completed  val     =0.9167  best=0.9267  plateau= 13/50  collisions=17
+[physics] trial  131  done 114/500  state=pruned@6   best_int=0.8800  best=0.9267  plateau= 13/50  collisions=18
+[physics] trial  132  done 115/500  state=completed  val     =0.9000  best=0.9267  plateau= 15/50  collisions=18
+[physics] trial  133  done 116/500  state=pruned@9   best_int=0.8933  best=0.9267  plateau= 15/50  collisions=18
+[physics] trial  134  done 117/500  state=completed  val     =0.9100  best=0.9267  plateau= 17/50  collisions=18
+[physics] trial  135  done 118/500  state=pruned@3   best_int=0.2067  best=0.9267  plateau= 17/50  collisions=18
+[physics] trial  136  done 119/500  state=pruned@3   best_int=0.3333  best=0.9267  plateau= 18/50  collisions=18
+[physics] trial  137  done 120/500  state=pruned@3   best_int=0.7467  best=0.9267  plateau= 19/50  collisions=18
+[physics] trial  138  done 121/500  state=completed  val     =0.9000  best=0.9267  plateau= 21/50  collisions=18
+[physics] trial  139  done 122/500  state=pruned@5   best_int=0.8667  best=0.9267  plateau= 21/50  collisions=18
+[physics] trial  140  done 123/500  state=completed  val     =0.9133  best=0.9267  plateau= 23/50  collisions=18
+[physics] trial  142  done 124/500  state=completed  val     =0.8733  best=0.9267  plateau= 24/50  collisions=19
+[physics] trial  143  done 125/500  state=pruned@8   best_int=0.8933  best=0.9267  plateau= 24/50  collisions=19
+[physics] trial  144  done 126/500  state=completed  val     =0.8733  best=0.9267  plateau= 26/50  collisions=19
+[physics] trial  145  done 127/500  state=completed  val     =0.8833  best=0.9267  plateau= 27/50  collisions=19
+[physics] trial  146  done 128/500  state=completed  val     =0.9067  best=0.9267  plateau= 28/50  collisions=19
+[physics] trial  147  done 129/500  state=completed  val     =0.9200  best=0.9267  plateau= 29/50  collisions=19
+[physics] trial  149  done 130/500  state=pruned@3   best_int=0.6667  best=0.9267  plateau= 29/50  collisions=20
+[physics] trial  150  done 131/500  state=pruned@8   best_int=0.8933  best=0.9267  plateau= 30/50  collisions=20
+[physics] trial  151  done 132/500  state=completed  val     =0.9233  best=0.9267  plateau= 32/50  collisions=20
+[physics] trial  153  done 133/500  state=pruned@3   best_int=0.3933  best=0.9267  plateau= 32/50  collisions=21
+[physics] trial  154  done 134/500  state=pruned@3   best_int=0.5333  best=0.9267  plateau= 33/50  collisions=21
+[physics] trial  155  done 135/500  state=completed  val     =0.9033  best=0.9267  plateau= 35/50  collisions=21
+[physics] trial  156  done 136/500  state=completed  val     =0.9033  best=0.9267  plateau= 36/50  collisions=21
+[physics] trial  157  done 137/500  state=pruned@5   best_int=0.8800  best=0.9267  plateau= 36/50  collisions=21
+[physics] trial  158  done 138/500  state=pruned@3   best_int=0.4133  best=0.9267  plateau= 37/50  collisions=21
+[physics] trial  159  done 139/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 38/50  collisions=21
+[physics] trial  160  done 140/500  state=completed  val     =0.9167  best=0.9267  plateau= 40/50  collisions=21
+[physics] trial  162  done 141/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 40/50  collisions=22
+[physics] trial  163  done 142/500  state=pruned@8   best_int=0.8933  best=0.9267  plateau= 41/50  collisions=22
+[physics] trial  164  done 143/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 42/50  collisions=22
+[physics] trial  165  done 144/500  state=completed  val     =0.9100  best=0.9267  plateau= 44/50  collisions=22
+[physics] trial  166  done 145/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 44/50  collisions=22
+[physics] trial  167  done 146/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 45/50  collisions=22
+[physics] trial  168  done 147/500  state=pruned@6   best_int=0.8867  best=0.9267  plateau= 46/50  collisions=22
+[physics] trial  169  done 148/500  state=pruned@5   best_int=0.8800  best=0.9267  plateau= 47/50  collisions=22
+[physics] trial  170  done 149/500  state=pruned@3   best_int=0.4800  best=0.9267  plateau= 48/50  collisions=22
+[physics] trial  171  done 150/500  state=completed  val     =0.9067  best=0.9267  plateau= 50/50  collisions=22
+{
+  "dataset": "physics",
+  "n_trials": 150,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 22,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=482.4min ===
+
+  optuna_warn(
+[I 2026-05-31 00:50:31,320] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-01 01:30:46,390] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 03:50:59,811] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 14:37:26,223] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:03:41,982] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:32:52,817] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-03 05:31:03,221] Using an existing study with name 'physics' instead of creating a new one.
+[physics] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "physics",
+  "n_trials": 0,
+  "n_completed": 109,
+  "n_pruned": 63,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.9266666769981384,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 1,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===

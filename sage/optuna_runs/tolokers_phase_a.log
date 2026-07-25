@@ -1,0 +1,202 @@
+
+  optuna_warn(
+[I 2026-06-10 04:16:22,267] A new study created in Journal with name: tolokers
+[tolokers] trial    0  done   1/500  state=completed  val     =0.8368  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    1  done   2/500  state=completed  val     =0.8271  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    2  done   3/500  state=completed  val     =0.5349  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    3  done   4/500  state=completed  val     =0.7206  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    4  done   5/500  state=completed  val     =0.5579  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    5  done   6/500  state=completed  val     =0.8276  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    6  done   7/500  state=completed  val     =0.7752  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    7  done   8/500  state=completed  val     =0.7364  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    8  done   9/500  state=completed  val     =0.8059  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial    9  done  10/500  state=completed  val     =0.7254  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   10  done  11/500  state=completed  val     =0.7721  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   11  done  12/500  state=completed  val     =0.8305  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   12  done  13/500  state=completed  val     =0.5958  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   13  done  14/500  state=completed  val     =0.4907  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   14  done  15/500  state=completed  val     =0.5878  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   15  done  16/500  state=completed  val     =0.8119  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   16  done  17/500  state=completed  val     =0.7354  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   17  done  18/500  state=completed  val     =0.6934  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   18  done  19/500  state=completed  val     =0.8256  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   19  done  20/500  state=completed  val     =0.4875  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   20  done  21/500  state=completed  val     =0.5465  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   21  done  22/500  state=completed  val     =0.7504  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   22  done  23/500  state=completed  val     =0.7551  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   23  done  24/500  state=completed  val     =0.7794  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   24  done  25/500  state=completed  val     =0.8246  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   25  done  26/500  state=completed  val     =0.7352  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   26  done  27/500  state=completed  val     =0.5769  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   27  done  28/500  state=completed  val     =0.8208  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   28  done  29/500  state=completed  val     =0.7995  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   29  done  30/500  state=completed  val     =0.7489  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   30  done  31/500  state=completed  val     =0.7250  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   31  done  32/500  state=completed  val     =0.5123  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   32  done  33/500  state=completed  val     =0.7330  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   33  done  34/500  state=completed  val     =0.5256  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   34  done  35/500  state=completed  val     =0.6209  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   35  done  36/500  state=completed  val     =0.6825  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   36  done  37/500  state=completed  val     =0.8304  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   37  done  38/500  state=completed  val     =0.7864  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   38  done  39/500  state=completed  val     =0.8213  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   39  done  40/500  state=completed  val     =0.7134  best=0.8368  plateau=  0/50  collisions=0
+[tolokers] trial   40  done  41/500  state=completed  val     =0.8410  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   41  done  42/500  state=completed  val     =0.4343  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   42  done  43/500  state=completed  val     =0.4396  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   43  done  44/500  state=completed  val     =0.7786  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   44  done  45/500  state=completed  val     =0.8229  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   45  done  46/500  state=completed  val     =0.4078  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   46  done  47/500  state=completed  val     =0.8398  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   47  done  48/500  state=completed  val     =0.7993  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   48  done  49/500  state=completed  val     =0.7990  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   49  done  50/500  state=completed  val     =0.7770  best=0.8410  plateau=  0/50  collisions=0
+[tolokers] trial   55  done  51/500  state=completed  val     =0.8262  best=0.8410  plateau=  0/50  collisions=5
+[tolokers] trial   56  done  52/500  state=completed  val     =0.8004  best=0.8410  plateau=  0/50  collisions=5
+[tolokers] trial   57  done  53/500  state=completed  val     =0.7885  best=0.8410  plateau=  0/50  collisions=5
+[tolokers] trial   58  done  54/500  state=completed  val     =0.8296  best=0.8410  plateau=  0/50  collisions=5
+[tolokers] trial   60  done  55/500  state=completed  val     =0.8105  best=0.8410  plateau=  0/50  collisions=6
+[tolokers] trial   61  done  56/500  state=completed  val     =0.8295  best=0.8410  plateau=  0/50  collisions=6
+[tolokers] trial   63  done  57/500  state=completed  val     =0.8270  best=0.8410  plateau=  0/50  collisions=7
+[tolokers] trial   64  done  58/500  state=completed  val     =0.7994  best=0.8410  plateau=  0/50  collisions=7
+[tolokers] trial   65  done  59/500  state=pruned@5   best_int=0.6939  best=0.8410  plateau=  0/50  collisions=7
+[tolokers] trial   66  done  60/500  state=pruned@5   best_int=0.7185  best=0.8410  plateau=  0/50  collisions=7
+[tolokers] trial   67  done  61/500  state=completed  val     =0.8371  best=0.8410  plateau=  0/50  collisions=7
+[tolokers] trial   69  done  62/500  state=pruned@9   best_int=0.7779  best=0.8410  plateau=  0/50  collisions=8
+[tolokers] trial   70  done  63/500  state=pruned@3   best_int=0.5449  best=0.8410  plateau=  0/50  collisions=8
+[tolokers] trial   71  done  64/500  state=completed  val     =0.8244  best=0.8410  plateau=  0/50  collisions=8
+[tolokers] trial   72  done  65/500  state=completed  val     =0.8277  best=0.8410  plateau=  0/50  collisions=8
+[tolokers] trial   73  done  66/500  state=completed  val     =0.8396  best=0.8410  plateau=  0/50  collisions=8
+[tolokers] trial   75  done  67/500  state=completed  val     =0.8312  best=0.8410  plateau=  0/50  collisions=9
+[tolokers] trial   77  done  68/500  state=completed  val     =0.8244  best=0.8410  plateau=  0/50  collisions=10
+[tolokers] trial   78  done  69/500  state=pruned@3   best_int=0.5532  best=0.8410  plateau=  0/50  collisions=10
+[tolokers] trial   79  done  70/500  state=completed  val     =0.8372  best=0.8410  plateau=  0/50  collisions=10
+[tolokers] trial   81  done  71/500  state=pruned@3   best_int=0.6511  best=0.8410  plateau=  0/50  collisions=11
+[tolokers] trial   82  done  72/500  state=completed  val     =0.8004  best=0.8410  plateau=  0/50  collisions=11
+[tolokers] trial   83  done  73/500  state=completed  val     =0.8408  best=0.8410  plateau=  0/50  collisions=11
+[tolokers] trial   85  done  74/500  state=completed  val     =0.8124  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   86  done  75/500  state=pruned@5   best_int=0.7862  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   87  done  76/500  state=pruned@3   best_int=0.5270  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   88  done  77/500  state=completed  val     =0.8198  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   89  done  78/500  state=completed  val     =0.7936  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   90  done  79/500  state=pruned@5   best_int=0.7571  best=0.8410  plateau=  0/50  collisions=12
+[tolokers] trial   92  done  80/500  state=completed  val     =0.8263  best=0.8410  plateau=  0/50  collisions=13
+[tolokers] trial   93  done  81/500  state=completed  val     =0.8321  best=0.8410  plateau=  0/50  collisions=13
+[tolokers] trial   95  done  82/500  state=completed  val     =0.8235  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial   96  done  83/500  state=pruned@5   best_int=0.7913  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial   97  done  84/500  state=completed  val     =0.8123  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial   98  done  85/500  state=pruned@3   best_int=0.4331  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial   99  done  86/500  state=pruned@5   best_int=0.7812  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial  100  done  87/500  state=completed  val     =0.8045  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial  101  done  88/500  state=completed  val     =0.8373  best=0.8410  plateau=  0/50  collisions=14
+[tolokers] trial  103  done  89/500  state=completed  val     =0.8222  best=0.8410  plateau=  0/50  collisions=15
+[tolokers] trial  104  done  90/500  state=completed  val     =0.8361  best=0.8410  plateau=  0/50  collisions=15
+[tolokers] trial  106  done  91/500  state=completed  val     =0.8188  best=0.8410  plateau=  0/50  collisions=16
+[tolokers] trial  107  done  92/500  state=completed  val     =0.8350  best=0.8410  plateau=  0/50  collisions=16
+[tolokers] trial  108  done  93/500  state=completed  val     =0.8271  best=0.8410  plateau=  0/50  collisions=16
+[tolokers] trial  110  done  94/500  state=completed  val     =0.8220  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  111  done  95/500  state=pruned@3   best_int=0.4531  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  112  done  96/500  state=pruned@3   best_int=0.4215  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  113  done  97/500  state=pruned@3   best_int=0.5163  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  114  done  98/500  state=completed  val     =0.8381  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  115  done  99/500  state=completed  val     =0.8214  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  116  done 100/500  state=completed  val     =0.8149  best=0.8410  plateau=  0/50  collisions=17
+[tolokers] trial  118  done 101/500  state=pruned@3   best_int=0.5393  best=0.8410  plateau=  0/50  collisions=18
+[tolokers] trial  119  done 102/500  state=pruned@5   best_int=0.7919  best=0.8410  plateau=  1/50  collisions=18
+[tolokers] trial  120  done 103/500  state=completed  val     =0.8324  best=0.8410  plateau=  3/50  collisions=18
+[tolokers] trial  122  done 104/500  state=pruned@3   best_int=0.5000  best=0.8410  plateau=  3/50  collisions=19
+[tolokers] trial  123  done 105/500  state=completed  val     =0.8131  best=0.8410  plateau=  5/50  collisions=19
+[tolokers] trial  124  done 106/500  state=completed  val     =0.8318  best=0.8410  plateau=  6/50  collisions=19
+[tolokers] trial  125  done 107/500  state=pruned@3   best_int=0.5278  best=0.8410  plateau=  6/50  collisions=19
+[tolokers] trial  126  done 108/500  state=pruned@5   best_int=0.7811  best=0.8410  plateau=  7/50  collisions=19
+[tolokers] trial  127  done 109/500  state=completed  val     =0.8419  best=0.8419  plateau=  0/50  collisions=19
+[tolokers] trial  129  done 110/500  state=completed  val     =0.8406  best=0.8419  plateau=  1/50  collisions=20
+[tolokers] trial  131  done 111/500  state=completed  val     =0.8268  best=0.8419  plateau=  2/50  collisions=21
+[tolokers] trial  132  done 112/500  state=completed  val     =0.8357  best=0.8419  plateau=  3/50  collisions=21
+[tolokers] trial  134  done 113/500  state=pruned@5   best_int=0.7711  best=0.8419  plateau=  3/50  collisions=22
+[tolokers] trial  135  done 114/500  state=completed  val     =0.8149  best=0.8419  plateau=  5/50  collisions=22
+[tolokers] trial  136  done 115/500  state=completed  val     =0.8400  best=0.8419  plateau=  6/50  collisions=22
+[tolokers] trial  138  done 116/500  state=pruned@5   best_int=0.7837  best=0.8419  plateau=  6/50  collisions=23
+[tolokers] trial  139  done 117/500  state=completed  val     =0.8389  best=0.8419  plateau=  8/50  collisions=23
+[tolokers] trial  141  done 118/500  state=completed  val     =0.8373  best=0.8419  plateau=  9/50  collisions=24
+[tolokers] trial  143  done 119/500  state=completed  val     =0.8329  best=0.8419  plateau= 10/50  collisions=25
+[tolokers] trial  144  done 120/500  state=pruned@3   best_int=0.5355  best=0.8419  plateau= 10/50  collisions=25
+[tolokers] trial  145  done 121/500  state=pruned@5   best_int=0.7565  best=0.8419  plateau= 11/50  collisions=25
+[tolokers] trial  146  done 122/500  state=pruned@3   best_int=0.5290  best=0.8419  plateau= 12/50  collisions=25
+[tolokers] trial  147  done 123/500  state=completed  val     =0.8377  best=0.8419  plateau= 14/50  collisions=25
+[tolokers] trial  149  done 124/500  state=completed  val     =0.8277  best=0.8419  plateau= 15/50  collisions=26
+[tolokers] trial  150  done 125/500  state=completed  val     =0.8436  best=0.8436  plateau=  0/50  collisions=26
+[tolokers] trial  152  done 126/500  state=pruned@3   best_int=0.4963  best=0.8436  plateau=  0/50  collisions=27
+[tolokers] trial  153  done 127/500  state=completed  val     =0.8375  best=0.8436  plateau=  2/50  collisions=27
+[tolokers] trial  155  done 128/500  state=completed  val     =0.8219  best=0.8436  plateau=  3/50  collisions=28
+[tolokers] trial  156  done 129/500  state=pruned@5   best_int=0.7772  best=0.8436  plateau=  3/50  collisions=28
+[tolokers] trial  157  done 130/500  state=completed  val     =0.8259  best=0.8436  plateau=  5/50  collisions=28
+[tolokers] trial  158  done 131/500  state=pruned@5   best_int=0.7821  best=0.8436  plateau=  5/50  collisions=28
+[tolokers] trial  159  done 132/500  state=pruned@3   best_int=0.5822  best=0.8436  plateau=  6/50  collisions=28
+[tolokers] trial  160  done 133/500  state=pruned@3   best_int=0.5896  best=0.8436  plateau=  7/50  collisions=28
+[tolokers] trial  161  done 134/500  state=completed  val     =0.8241  best=0.8436  plateau=  9/50  collisions=28
+[tolokers] trial  162  done 135/500  state=pruned@3   best_int=0.4437  best=0.8436  plateau=  9/50  collisions=28
+[tolokers] trial  163  done 136/500  state=completed  val     =0.8382  best=0.8436  plateau= 11/50  collisions=28
+[tolokers] trial  165  done 137/500  state=pruned@5   best_int=0.8135  best=0.8436  plateau= 11/50  collisions=29
+[tolokers] trial  166  done 138/500  state=completed  val     =0.8422  best=0.8436  plateau= 13/50  collisions=29
+[tolokers] trial  168  done 139/500  state=completed  val     =0.8281  best=0.8436  plateau= 14/50  collisions=30
+[tolokers] trial  169  done 140/500  state=completed  val     =0.8280  best=0.8436  plateau= 15/50  collisions=30
+[tolokers] trial  170  done 141/500  state=completed  val     =0.8396  best=0.8436  plateau= 16/50  collisions=30
+[tolokers] trial  172  done 142/500  state=pruned@3   best_int=0.5273  best=0.8436  plateau= 16/50  collisions=31
+[tolokers] trial  173  done 143/500  state=pruned@3   best_int=0.5053  best=0.8436  plateau= 17/50  collisions=31
+[tolokers] trial  174  done 144/500  state=completed  val     =0.8320  best=0.8436  plateau= 19/50  collisions=31
+[tolokers] trial  175  done 145/500  state=pruned@3   best_int=0.5054  best=0.8436  plateau= 19/50  collisions=31
+[tolokers] trial  176  done 146/500  state=pruned@5   best_int=0.7878  best=0.8436  plateau= 20/50  collisions=31
+[tolokers] trial  177  done 147/500  state=pruned@3   best_int=0.7566  best=0.8436  plateau= 21/50  collisions=31
+[tolokers] trial  178  done 148/500  state=pruned@3   best_int=0.4975  best=0.8436  plateau= 22/50  collisions=31
+[tolokers] trial  179  done 149/500  state=pruned@3   best_int=0.4631  best=0.8436  plateau= 23/50  collisions=31
+[tolokers] trial  180  done 150/500  state=completed  val     =0.8356  best=0.8436  plateau= 25/50  collisions=31
+[tolokers] trial  181  done 151/500  state=pruned@3   best_int=0.7592  best=0.8436  plateau= 25/50  collisions=31
+[tolokers] trial  182  done 152/500  state=completed  val     =0.8221  best=0.8436  plateau= 27/50  collisions=31
+[tolokers] trial  183  done 153/500  state=pruned@5   best_int=0.8078  best=0.8436  plateau= 27/50  collisions=31
+[tolokers] trial  184  done 154/500  state=pruned@5   best_int=0.7933  best=0.8436  plateau= 28/50  collisions=31
+[tolokers] trial  185  done 155/500  state=pruned@5   best_int=0.8148  best=0.8436  plateau= 29/50  collisions=31
+[tolokers] trial  186  done 156/500  state=pruned@5   best_int=0.8111  best=0.8436  plateau= 30/50  collisions=31
+[tolokers] trial  187  done 157/500  state=completed  val     =0.8253  best=0.8436  plateau= 32/50  collisions=31
+[tolokers] trial  188  done 158/500  state=completed  val     =0.8365  best=0.8436  plateau= 33/50  collisions=31
+[tolokers] trial  189  done 159/500  state=pruned@3   best_int=0.4918  best=0.8436  plateau= 33/50  collisions=31
+[tolokers] trial  190  done 160/500  state=completed  val     =0.8428  best=0.8436  plateau= 35/50  collisions=31
+[tolokers] trial  192  done 161/500  state=completed  val     =0.8257  best=0.8436  plateau= 36/50  collisions=32
+
+  optuna_warn(
+[I 2026-06-10 15:37:39,964] Using an existing study with name 'tolokers' instead of creating a new one.
+[tolokers] trial  194  done 162/500  state=pruned@3   best_int=0.4344  best=0.8436  plateau= 36/50  collisions=32
+[tolokers] trial  195  done 163/500  state=pruned@5   best_int=0.8190  best=0.8436  plateau= 37/50  collisions=32
+[tolokers] trial  196  done 164/500  state=completed  val     =0.8212  best=0.8436  plateau= 39/50  collisions=32
+[tolokers] trial  197  done 165/500  state=pruned@5   best_int=0.8016  best=0.8436  plateau= 39/50  collisions=32
+[tolokers] trial  198  done 166/500  state=completed  val     =0.8318  best=0.8436  plateau= 41/50  collisions=32
+[tolokers] trial  199  done 167/500  state=pruned@5   best_int=0.8006  best=0.8436  plateau= 41/50  collisions=32
+[tolokers] trial  200  done 168/500  state=pruned@3   best_int=0.6841  best=0.8436  plateau= 42/50  collisions=32
+[tolokers] trial  201  done 169/500  state=completed  val     =0.8219  best=0.8436  plateau= 44/50  collisions=32
+[tolokers] trial  202  done 170/500  state=pruned@3   best_int=0.5215  best=0.8436  plateau= 44/50  collisions=32
+[tolokers] trial  203  done 171/500  state=completed  val     =0.8232  best=0.8436  plateau= 46/50  collisions=32
+[tolokers] trial  204  done 172/500  state=pruned@5   best_int=0.8072  best=0.8436  plateau= 46/50  collisions=32
+[tolokers] trial  205  done 173/500  state=completed  val     =0.8352  best=0.8436  plateau= 48/50  collisions=32
+[tolokers] trial  206  done 174/500  state=completed  val     =0.8356  best=0.8436  plateau= 49/50  collisions=32
+[tolokers] trial  207  done 175/500  state=completed  val     =0.8272  best=0.8436  plateau= 50/50  collisions=32
+{
+  "dataset": "tolokers",
+  "n_trials": 175,
+  "n_completed": 123,
+  "n_pruned": 84,
+  "n_failed": 0,
+  "n_collisions": 32,
+  "stopped_by": "plateau",
+  "best_value": 0.8436146062030471,
+  "best_params": {
+    "num_layers": 4,
+    "hidden_dim": 256,
+    "aggr": "max",
+    "dropout": 0.1,
+    "lr": 0.0001,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=21.8min ===

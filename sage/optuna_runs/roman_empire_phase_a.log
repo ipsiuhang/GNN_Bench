@@ -1,0 +1,199 @@
+
+  optuna_warn(
+[I 2026-06-09 18:16:05,087] A new study created in Journal with name: roman_empire
+[roman_empire] trial    0  done   1/500  state=completed  val     =0.8627  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    1  done   2/500  state=completed  val     =0.8083  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    2  done   3/500  state=completed  val     =0.0856  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    3  done   4/500  state=completed  val     =0.4182  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    4  done   5/500  state=completed  val     =0.1385  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    5  done   6/500  state=completed  val     =0.7842  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    6  done   7/500  state=completed  val     =0.5131  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    7  done   8/500  state=completed  val     =0.6154  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    8  done   9/500  state=completed  val     =0.7507  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial    9  done  10/500  state=completed  val     =0.5602  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   10  done  11/500  state=completed  val     =0.7408  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   11  done  12/500  state=completed  val     =0.8402  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   12  done  13/500  state=completed  val     =0.4635  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   13  done  14/500  state=completed  val     =0.2801  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   14  done  15/500  state=completed  val     =0.5760  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   15  done  16/500  state=completed  val     =0.8121  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   16  done  17/500  state=completed  val     =0.6735  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   17  done  18/500  state=completed  val     =0.4958  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   18  done  19/500  state=completed  val     =0.6400  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   19  done  20/500  state=completed  val     =0.7951  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   20  done  21/500  state=completed  val     =0.1297  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   21  done  22/500  state=completed  val     =0.4153  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   22  done  23/500  state=completed  val     =0.6166  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   23  done  24/500  state=completed  val     =0.6172  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   24  done  25/500  state=completed  val     =0.7920  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   25  done  26/500  state=completed  val     =0.6425  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   26  done  27/500  state=completed  val     =0.4883  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   27  done  28/500  state=completed  val     =0.8562  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   28  done  29/500  state=completed  val     =0.7041  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   29  done  30/500  state=completed  val     =0.7358  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   30  done  31/500  state=completed  val     =0.3238  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   31  done  32/500  state=completed  val     =0.1479  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   32  done  33/500  state=completed  val     =0.5686  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   33  done  34/500  state=completed  val     =0.3297  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   34  done  35/500  state=completed  val     =0.6133  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   35  done  36/500  state=completed  val     =0.1396  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   36  done  37/500  state=completed  val     =0.7932  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   37  done  38/500  state=completed  val     =0.6984  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   38  done  39/500  state=completed  val     =0.8013  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   39  done  40/500  state=completed  val     =0.2156  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   40  done  41/500  state=completed  val     =0.8021  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   41  done  42/500  state=completed  val     =0.7369  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   42  done  43/500  state=completed  val     =0.1396  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   43  done  44/500  state=completed  val     =0.7648  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   44  done  45/500  state=completed  val     =0.7744  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   45  done  46/500  state=completed  val     =0.2895  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   46  done  47/500  state=completed  val     =0.8484  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   47  done  48/500  state=completed  val     =0.7748  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   48  done  49/500  state=completed  val     =0.7041  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   49  done  50/500  state=completed  val     =0.7541  best=0.8627  plateau=  0/50  collisions=0
+[roman_empire] trial   55  done  51/500  state=completed  val     =0.8525  best=0.8627  plateau=  0/50  collisions=5
+[roman_empire] trial   57  done  52/500  state=pruned@5   best_int=0.5635  best=0.8627  plateau=  0/50  collisions=6
+[roman_empire] trial   58  done  53/500  state=completed  val     =0.7845  best=0.8627  plateau=  0/50  collisions=6
+[roman_empire] trial   59  done  54/500  state=completed  val     =0.8411  best=0.8627  plateau=  0/50  collisions=6
+[roman_empire] trial   61  done  55/500  state=completed  val     =0.8634  best=0.8634  plateau=  0/50  collisions=7
+[roman_empire] trial   63  done  56/500  state=completed  val     =0.8249  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   64  done  57/500  state=completed  val     =0.8254  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   65  done  58/500  state=completed  val     =0.8362  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   66  done  59/500  state=pruned@5   best_int=0.6381  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   67  done  60/500  state=pruned@5   best_int=0.6090  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   68  done  61/500  state=completed  val     =0.8308  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   69  done  62/500  state=completed  val     =0.7737  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   70  done  63/500  state=completed  val     =0.8319  best=0.8634  plateau=  0/50  collisions=8
+[roman_empire] trial   72  done  64/500  state=completed  val     =0.8744  best=0.8744  plateau=  0/50  collisions=9
+[roman_empire] trial   74  done  65/500  state=completed  val     =0.8459  best=0.8744  plateau=  0/50  collisions=10
+[roman_empire] trial   76  done  66/500  state=completed  val     =0.7601  best=0.8744  plateau=  0/50  collisions=11
+[roman_empire] trial   77  done  67/500  state=pruned@3   best_int=0.4660  best=0.8744  plateau=  0/50  collisions=11
+[roman_empire] trial   78  done  68/500  state=pruned@3   best_int=0.4734  best=0.8744  plateau=  0/50  collisions=11
+[roman_empire] trial   79  done  69/500  state=completed  val     =0.7769  best=0.8744  plateau=  0/50  collisions=11
+[roman_empire] trial   81  done  70/500  state=pruned@3   best_int=0.4590  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   82  done  71/500  state=completed  val     =0.8365  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   83  done  72/500  state=pruned@3   best_int=0.1382  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   84  done  73/500  state=completed  val     =0.8247  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   85  done  74/500  state=completed  val     =0.8279  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   86  done  75/500  state=completed  val     =0.7682  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   87  done  76/500  state=completed  val     =0.7680  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   88  done  77/500  state=completed  val     =0.8207  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   89  done  78/500  state=pruned@5   best_int=0.6203  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   90  done  79/500  state=pruned@5   best_int=0.6983  best=0.8744  plateau=  0/50  collisions=12
+[roman_empire] trial   92  done  80/500  state=completed  val     =0.8519  best=0.8744  plateau=  0/50  collisions=13
+[roman_empire] trial   94  done  81/500  state=completed  val     =0.7614  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial   95  done  82/500  state=completed  val     =0.8065  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial   96  done  83/500  state=pruned@3   best_int=0.2560  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial   97  done  84/500  state=completed  val     =0.7979  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial   98  done  85/500  state=completed  val     =0.8380  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial   99  done  86/500  state=pruned@5   best_int=0.7500  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial  100  done  87/500  state=pruned@5   best_int=0.5989  best=0.8744  plateau=  0/50  collisions=14
+[roman_empire] trial  102  done  88/500  state=pruned@5   best_int=0.7564  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  103  done  89/500  state=completed  val     =0.8175  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  104  done  90/500  state=completed  val     =0.8140  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  105  done  91/500  state=pruned@5   best_int=0.7530  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  106  done  92/500  state=pruned@5   best_int=0.7552  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  107  done  93/500  state=completed  val     =0.8067  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  108  done  94/500  state=pruned@3   best_int=0.1396  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  109  done  95/500  state=pruned@5   best_int=0.6041  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  110  done  96/500  state=pruned@5   best_int=0.7583  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  111  done  97/500  state=pruned@5   best_int=0.7559  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  112  done  98/500  state=pruned@3   best_int=0.1089  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  113  done  99/500  state=completed  val     =0.7664  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  114  done 100/500  state=completed  val     =0.7715  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  115  done 101/500  state=pruned@5   best_int=0.7429  best=0.8744  plateau=  0/50  collisions=15
+[roman_empire] trial  116  done 102/500  state=completed  val     =0.7702  best=0.8744  plateau=  2/50  collisions=15
+[roman_empire] trial  117  done 103/500  state=completed  val     =0.8132  best=0.8744  plateau=  3/50  collisions=15
+[roman_empire] trial  118  done 104/500  state=pruned@5   best_int=0.7403  best=0.8744  plateau=  3/50  collisions=15
+[roman_empire] trial  119  done 105/500  state=pruned@5   best_int=0.7301  best=0.8744  plateau=  4/50  collisions=15
+[roman_empire] trial  120  done 106/500  state=pruned@3   best_int=0.3545  best=0.8744  plateau=  5/50  collisions=15
+[roman_empire] trial  121  done 107/500  state=completed  val     =0.8621  best=0.8744  plateau=  7/50  collisions=15
+[roman_empire] trial  123  done 108/500  state=completed  val     =0.8338  best=0.8744  plateau=  8/50  collisions=16
+[roman_empire] trial  124  done 109/500  state=completed  val     =0.8644  best=0.8744  plateau=  9/50  collisions=16
+[roman_empire] trial  126  done 110/500  state=pruned@5   best_int=0.7481  best=0.8744  plateau=  9/50  collisions=17
+[roman_empire] trial  127  done 111/500  state=completed  val     =0.8307  best=0.8744  plateau= 11/50  collisions=17
+[roman_empire] trial  128  done 112/500  state=pruned@3   best_int=0.1396  best=0.8744  plateau= 11/50  collisions=17
+[roman_empire] trial  129  done 113/500  state=completed  val     =0.7889  best=0.8744  plateau= 13/50  collisions=17
+[roman_empire] trial  130  done 114/500  state=pruned@5   best_int=0.7357  best=0.8744  plateau= 13/50  collisions=17
+[roman_empire] trial  131  done 115/500  state=pruned@3   best_int=0.4371  best=0.8744  plateau= 14/50  collisions=17
+[roman_empire] trial  132  done 116/500  state=pruned@3   best_int=0.2530  best=0.8744  plateau= 15/50  collisions=17
+[roman_empire] trial  133  done 117/500  state=pruned@3   best_int=0.4953  best=0.8744  plateau= 16/50  collisions=17
+[roman_empire] trial  134  done 118/500  state=pruned@5   best_int=0.6874  best=0.8744  plateau= 17/50  collisions=17
+[roman_empire] trial  135  done 119/500  state=completed  val     =0.8149  best=0.8744  plateau= 19/50  collisions=17
+[roman_empire] trial  136  done 120/500  state=completed  val     =0.8269  best=0.8744  plateau= 20/50  collisions=17
+[roman_empire] trial  137  done 121/500  state=pruned@5   best_int=0.7631  best=0.8744  plateau= 20/50  collisions=17
+[roman_empire] trial  138  done 122/500  state=completed  val     =0.8296  best=0.8744  plateau= 22/50  collisions=17
+[roman_empire] trial  139  done 123/500  state=completed  val     =0.8001  best=0.8744  plateau= 23/50  collisions=17
+[roman_empire] trial  140  done 124/500  state=completed  val     =0.8604  best=0.8744  plateau= 24/50  collisions=17
+[roman_empire] trial  142  done 125/500  state=completed  val     =0.7830  best=0.8744  plateau= 25/50  collisions=18
+[roman_empire] trial  143  done 126/500  state=pruned@5   best_int=0.7416  best=0.8744  plateau= 25/50  collisions=18
+[roman_empire] trial  144  done 127/500  state=pruned@3   best_int=0.4252  best=0.8744  plateau= 26/50  collisions=18
+[roman_empire] trial  145  done 128/500  state=completed  val     =0.8319  best=0.8744  plateau= 28/50  collisions=18
+[roman_empire] trial  146  done 129/500  state=completed  val     =0.8583  best=0.8744  plateau= 29/50  collisions=18
+[roman_empire] trial  148  done 130/500  state=pruned@3   best_int=0.1986  best=0.8744  plateau= 29/50  collisions=19
+[roman_empire] trial  149  done 131/500  state=pruned@5   best_int=0.7020  best=0.8744  plateau= 30/50  collisions=19
+[roman_empire] trial  150  done 132/500  state=completed  val     =0.8295  best=0.8744  plateau= 32/50  collisions=19
+[roman_empire] trial  151  done 133/500  state=pruned@3   best_int=0.2713  best=0.8744  plateau= 32/50  collisions=19
+[roman_empire] trial  152  done 134/500  state=pruned@5   best_int=0.7701  best=0.8744  plateau= 33/50  collisions=19
+[roman_empire] trial  153  done 135/500  state=pruned@3   best_int=0.1396  best=0.8744  plateau= 34/50  collisions=19
+[roman_empire] trial  154  done 136/500  state=completed  val     =0.8182  best=0.8744  plateau= 36/50  collisions=19
+[roman_empire] trial  155  done 137/500  state=completed  val     =0.8326  best=0.8744  plateau= 37/50  collisions=19
+[roman_empire] trial  156  done 138/500  state=completed  val     =0.8380  best=0.8744  plateau= 38/50  collisions=19
+[roman_empire] trial  158  done 139/500  state=pruned@5   best_int=0.7444  best=0.8744  plateau= 38/50  collisions=20
+[roman_empire] trial  159  done 140/500  state=completed  val     =0.8708  best=0.8744  plateau= 40/50  collisions=20
+[roman_empire] trial  161  done 141/500  state=completed  val     =0.8497  best=0.8744  plateau= 41/50  collisions=21
+[roman_empire] trial  163  done 142/500  state=completed  val     =0.8389  best=0.8744  plateau= 42/50  collisions=22
+[roman_empire] trial  165  done 143/500  state=completed  val     =0.8673  best=0.8744  plateau= 43/50  collisions=23
+[roman_empire] trial  167  done 144/500  state=completed  val     =0.8583  best=0.8744  plateau= 44/50  collisions=24
+[roman_empire] trial  169  done 145/500  state=pruned@3   best_int=0.2440  best=0.8744  plateau= 44/50  collisions=25
+[roman_empire] trial  170  done 146/500  state=pruned@3   best_int=0.1443  best=0.8744  plateau= 45/50  collisions=25
+[roman_empire] trial  171  done 147/500  state=pruned@5   best_int=0.7693  best=0.8744  plateau= 46/50  collisions=25
+[roman_empire] trial  172  done 148/500  state=completed  val     =0.8727  best=0.8744  plateau= 48/50  collisions=25
+[roman_empire] trial  174  done 149/500  state=completed  val     =0.8593  best=0.8744  plateau= 49/50  collisions=26
+[roman_empire] trial  176  done 150/500  state=pruned@5   best_int=0.7889  best=0.8744  plateau= 49/50  collisions=27
+{
+  "dataset": "roman_empire",
+  "n_trials": 150,
+  "n_completed": 106,
+  "n_pruned": 71,
+  "n_failed": 0,
+  "n_collisions": 27,
+  "stopped_by": "plateau",
+  "best_value": 0.8744042217731476,
+  "best_params": {
+    "num_layers": 4,
+    "hidden_dim": 256,
+    "aggr": "max",
+    "dropout": 0.3,
+    "lr": 0.01,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=133.6min ===
+
+  optuna_warn(
+[I 2026-06-10 15:37:27,830] Using an existing study with name 'roman_empire' instead of creating a new one.
+[roman_empire] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "roman_empire",
+  "n_trials": 0,
+  "n_completed": 106,
+  "n_pruned": 71,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8744042217731476,
+  "best_params": {
+    "num_layers": 4,
+    "hidden_dim": 256,
+    "aggr": "max",
+    "dropout": 0.3,
+    "lr": 0.01,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===

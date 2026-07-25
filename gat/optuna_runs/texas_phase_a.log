@@ -1,0 +1,349 @@
+
+  optuna_warn(
+[I 2026-05-29 19:02:08,868] A new study created in Journal with name: texas
+[texas] trial    0  done   1/500  state=completed  val     =0.5678  best=0.5678  plateau=  0/50  collisions=0
+[texas] trial    1  done   2/500  state=completed  val     =0.5678  best=0.5678  plateau=  0/50  collisions=0
+[texas] trial    2  done   3/500  state=completed  val     =0.5763  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    3  done   4/500  state=completed  val     =0.5508  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    4  done   5/500  state=completed  val     =0.5508  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    5  done   6/500  state=completed  val     =0.5678  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    6  done   7/500  state=completed  val     =0.1864  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    7  done   8/500  state=completed  val     =0.5508  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    8  done   9/500  state=completed  val     =0.5678  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial    9  done  10/500  state=completed  val     =0.5678  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial   10  done  11/500  state=completed  val     =0.4068  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial   11  done  12/500  state=completed  val     =0.5508  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial   12  done  13/500  state=completed  val     =0.1441  best=0.5763  plateau=  0/50  collisions=0
+[texas] trial   13  done  14/500  state=completed  val     =0.5847  best=0.5847  plateau=  0/50  collisions=0
+[texas] trial   14  done  15/500  state=completed  val     =0.5508  best=0.5847  plateau=  0/50  collisions=0
+[texas] trial   15  done  16/500  state=completed  val     =0.5508  best=0.5847  plateau=  0/50  collisions=0
+[texas] trial   16  done  17/500  state=completed  val     =0.5932  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   17  done  18/500  state=completed  val     =0.5508  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   18  done  19/500  state=completed  val     =0.5763  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   19  done  20/500  state=completed  val     =0.1525  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   20  done  21/500  state=completed  val     =0.5678  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   21  done  22/500  state=completed  val     =0.5593  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   22  done  23/500  state=completed  val     =0.5508  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   23  done  24/500  state=completed  val     =0.5508  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   24  done  25/500  state=completed  val     =0.4746  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   25  done  26/500  state=completed  val     =0.5593  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   26  done  27/500  state=completed  val     =0.5339  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   27  done  28/500  state=completed  val     =0.5508  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   28  done  29/500  state=completed  val     =0.5508  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   29  done  30/500  state=completed  val     =0.5932  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   30  done  31/500  state=completed  val     =0.5593  best=0.5932  plateau=  0/50  collisions=0
+[texas] trial   31  done  32/500  state=completed  val     =0.6102  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   32  done  33/500  state=completed  val     =0.5593  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   33  done  34/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   34  done  35/500  state=completed  val     =0.4322  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   35  done  36/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   36  done  37/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   37  done  38/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   38  done  39/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   39  done  40/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   40  done  41/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   41  done  42/500  state=completed  val     =0.4153  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   42  done  43/500  state=completed  val     =0.4237  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   43  done  44/500  state=completed  val     =0.5169  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   44  done  45/500  state=completed  val     =0.5593  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   45  done  46/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   46  done  47/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   47  done  48/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   48  done  49/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   49  done  50/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=0
+[texas] trial   54  done  51/500  state=completed  val     =0.5593  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   55  done  52/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   56  done  53/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   57  done  54/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   58  done  55/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   59  done  56/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=4
+[texas] trial   61  done  57/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=5
+[texas] trial   63  done  58/500  state=completed  val     =0.5339  best=0.6102  plateau=  0/50  collisions=6
+[texas] trial   64  done  59/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=6
+[texas] trial   65  done  60/500  state=completed  val     =0.6017  best=0.6102  plateau=  0/50  collisions=6
+[texas] trial   67  done  61/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   68  done  62/500  state=completed  val     =0.5593  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   69  done  63/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   70  done  64/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   71  done  65/500  state=completed  val     =0.6017  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   72  done  66/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   73  done  67/500  state=completed  val     =0.6017  best=0.6102  plateau=  0/50  collisions=7
+[texas] trial   75  done  68/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=8
+[texas] trial   76  done  69/500  state=completed  val     =0.5932  best=0.6102  plateau=  0/50  collisions=8
+[texas] trial   78  done  70/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=9
+[texas] trial   79  done  71/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=9
+[texas] trial   80  done  72/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=9
+[texas] trial   81  done  73/500  state=completed  val     =0.5932  best=0.6102  plateau=  0/50  collisions=9
+[texas] trial   83  done  74/500  state=completed  val     =0.5593  best=0.6102  plateau=  0/50  collisions=10
+[texas] trial   84  done  75/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=10
+[texas] trial   85  done  76/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=10
+[texas] trial   86  done  77/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=10
+[texas] trial   87  done  78/500  state=pruned@7   best_int=0.5593  best=0.6102  plateau=  0/50  collisions=10
+[texas] trial   89  done  79/500  state=pruned@3   best_int=0.5254  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   90  done  80/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   91  done  81/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   92  done  82/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   93  done  83/500  state=completed  val     =0.5508  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   94  done  84/500  state=pruned@7   best_int=0.5593  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   95  done  85/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=11
+[texas] trial   97  done  86/500  state=pruned@3   best_int=0.5254  best=0.6102  plateau=  0/50  collisions=12
+[texas] trial   98  done  87/500  state=pruned@7   best_int=0.5593  best=0.6102  plateau=  0/50  collisions=12
+[texas] trial   99  done  88/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=12
+[texas] trial  100  done  89/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=12
+[texas] trial  102  done  90/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  103  done  91/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  104  done  92/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  105  done  93/500  state=completed  val     =0.5678  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  106  done  94/500  state=pruned@6   best_int=0.5508  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  107  done  95/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  108  done  96/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  109  done  97/500  state=completed  val     =0.5763  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  110  done  98/500  state=completed  val     =0.5847  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  111  done  99/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  112  done 100/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau=  0/50  collisions=13
+[texas] trial  113  done 101/500  state=completed  val     =0.5763  best=0.6102  plateau=  1/50  collisions=13
+[texas] trial  114  done 102/500  state=pruned@3   best_int=0.5254  best=0.6102  plateau=  1/50  collisions=13
+[texas] trial  115  done 103/500  state=completed  val     =0.6017  best=0.6102  plateau=  3/50  collisions=13
+[texas] trial  116  done 104/500  state=completed  val     =0.6017  best=0.6102  plateau=  4/50  collisions=13
+[texas] trial  119  done 105/500  state=completed  val     =0.5847  best=0.6102  plateau=  5/50  collisions=15
+[texas] trial  120  done 106/500  state=completed  val     =0.5763  best=0.6102  plateau=  6/50  collisions=15
+[texas] trial  121  done 107/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau=  6/50  collisions=15
+[texas] trial  122  done 108/500  state=completed  val     =0.5763  best=0.6102  plateau=  8/50  collisions=15
+[texas] trial  123  done 109/500  state=completed  val     =0.6102  best=0.6102  plateau=  9/50  collisions=15
+[texas] trial  125  done 110/500  state=completed  val     =0.5678  best=0.6102  plateau= 10/50  collisions=16
+[texas] trial  126  done 111/500  state=completed  val     =0.5932  best=0.6102  plateau= 11/50  collisions=16
+[texas] trial  128  done 112/500  state=completed  val     =0.5593  best=0.6102  plateau= 12/50  collisions=17
+[texas] trial  129  done 113/500  state=completed  val     =0.5763  best=0.6102  plateau= 13/50  collisions=17
+[texas] trial  130  done 114/500  state=completed  val     =0.5593  best=0.6102  plateau= 14/50  collisions=17
+[texas] trial  131  done 115/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 14/50  collisions=17
+[texas] trial  132  done 116/500  state=completed  val     =0.5678  best=0.6102  plateau= 16/50  collisions=17
+[texas] trial  133  done 117/500  state=pruned@5   best_int=0.5593  best=0.6102  plateau= 16/50  collisions=17
+[texas] trial  134  done 118/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 17/50  collisions=17
+[texas] trial  135  done 119/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau= 18/50  collisions=17
+[texas] trial  136  done 120/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 19/50  collisions=17
+[texas] trial  137  done 121/500  state=completed  val     =0.6102  best=0.6102  plateau= 21/50  collisions=17
+[texas] trial  139  done 122/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 21/50  collisions=18
+[texas] trial  140  done 123/500  state=completed  val     =0.5678  best=0.6102  plateau= 23/50  collisions=18
+[texas] trial  141  done 124/500  state=completed  val     =0.5847  best=0.6102  plateau= 24/50  collisions=18
+[texas] trial  142  done 125/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 24/50  collisions=18
+[texas] trial  143  done 126/500  state=completed  val     =0.5932  best=0.6102  plateau= 26/50  collisions=18
+[texas] trial  145  done 127/500  state=completed  val     =0.5678  best=0.6102  plateau= 27/50  collisions=19
+[texas] trial  146  done 128/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau= 27/50  collisions=19
+[texas] trial  147  done 129/500  state=completed  val     =0.5763  best=0.6102  plateau= 29/50  collisions=19
+[texas] trial  148  done 130/500  state=completed  val     =0.5678  best=0.6102  plateau= 30/50  collisions=19
+[texas] trial  149  done 131/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau= 30/50  collisions=19
+[texas] trial  150  done 132/500  state=completed  val     =0.5847  best=0.6102  plateau= 32/50  collisions=19
+[texas] trial  151  done 133/500  state=completed  val     =0.5763  best=0.6102  plateau= 33/50  collisions=19
+[texas] trial  152  done 134/500  state=completed  val     =0.5763  best=0.6102  plateau= 34/50  collisions=19
+[texas] trial  153  done 135/500  state=pruned@8   best_int=0.5763  best=0.6102  plateau= 34/50  collisions=19
+[texas] trial  154  done 136/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 35/50  collisions=19
+[texas] trial  155  done 137/500  state=completed  val     =0.5763  best=0.6102  plateau= 37/50  collisions=19
+[texas] trial  156  done 138/500  state=completed  val     =0.5593  best=0.6102  plateau= 38/50  collisions=19
+[texas] trial  157  done 139/500  state=completed  val     =0.5678  best=0.6102  plateau= 39/50  collisions=19
+[texas] trial  158  done 140/500  state=completed  val     =0.5847  best=0.6102  plateau= 40/50  collisions=19
+[texas] trial  159  done 141/500  state=completed  val     =0.5593  best=0.6102  plateau= 41/50  collisions=19
+[texas] trial  160  done 142/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 41/50  collisions=19
+[texas] trial  161  done 143/500  state=completed  val     =0.5847  best=0.6102  plateau= 43/50  collisions=19
+[texas] trial  162  done 144/500  state=completed  val     =0.5593  best=0.6102  plateau= 44/50  collisions=19
+[texas] trial  163  done 145/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 44/50  collisions=19
+[texas] trial  164  done 146/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 45/50  collisions=19
+[texas] trial  165  done 147/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 46/50  collisions=19
+[texas] trial  166  done 148/500  state=completed  val     =0.5847  best=0.6102  plateau= 48/50  collisions=19
+[texas] trial  167  done 149/500  state=pruned@5   best_int=0.5424  best=0.6102  plateau= 48/50  collisions=19
+[texas] trial  168  done 150/500  state=completed  val     =0.5847  best=0.6102  plateau= 50/50  collisions=19
+{
+  "dataset": "texas",
+  "n_trials": 150,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 19,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=12.9min ===
+
+  optuna_warn(
+[I 2026-05-31 00:50:34,528] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-01 01:30:49,423] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 03:51:02,781] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 14:37:29,212] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:03:44,941] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:32:55,837] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-03 05:31:06,192] Using an existing study with name 'texas' instead of creating a new one.
+[texas] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "texas",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 54,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.6101694703102112,
+  "best_params": {
+    "num_layers": 1,
+    "hidden_dim": 512,
+    "heads": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===

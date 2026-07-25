@@ -1,0 +1,302 @@
+
+  optuna_warn(
+[I 2026-06-01 12:43:24,118] A new study created in Journal with name: minesweeper
+[minesweeper] trial    0  done   1/500  state=completed  val     =0.7095  best=0.7095  plateau=  0/50  collisions=0
+[minesweeper] trial    1  done   2/500  state=completed  val     =0.6851  best=0.7095  plateau=  0/50  collisions=0
+[minesweeper] trial    2  done   3/500  state=completed  val     =0.6514  best=0.7095  plateau=  0/50  collisions=0
+[minesweeper] trial    3  done   4/500  state=completed  val     =0.7133  best=0.7133  plateau=  0/50  collisions=0
+[minesweeper] trial    4  done   5/500  state=completed  val     =0.7164  best=0.7164  plateau=  0/50  collisions=0
+[minesweeper] trial    5  done   6/500  state=completed  val     =0.8459  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial    6  done   7/500  state=completed  val     =0.5310  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial    7  done   8/500  state=completed  val     =0.7077  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial    8  done   9/500  state=completed  val     =0.7230  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial    9  done  10/500  state=completed  val     =0.8101  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   10  done  11/500  state=completed  val     =0.3515  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   11  done  12/500  state=completed  val     =0.5935  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   12  done  13/500  state=completed  val     =0.6535  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   13  done  14/500  state=completed  val     =0.8163  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   14  done  15/500  state=completed  val     =0.6361  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   15  done  16/500  state=completed  val     =0.7205  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   16  done  17/500  state=completed  val     =0.6914  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   17  done  18/500  state=completed  val     =0.7103  best=0.8459  plateau=  0/50  collisions=0
+[minesweeper] trial   18  done  19/500  state=completed  val     =0.8522  best=0.8522  plateau=  0/50  collisions=0
+[minesweeper] trial   19  done  20/500  state=completed  val     =0.7147  best=0.8522  plateau=  0/50  collisions=0
+[minesweeper] trial   20  done  21/500  state=completed  val     =0.8811  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   21  done  22/500  state=completed  val     =0.7592  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   22  done  23/500  state=completed  val     =0.6541  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   23  done  24/500  state=completed  val     =0.6928  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   24  done  25/500  state=completed  val     =0.3766  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   25  done  26/500  state=completed  val     =0.7373  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   26  done  27/500  state=completed  val     =0.6090  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   27  done  28/500  state=completed  val     =0.7030  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   28  done  29/500  state=completed  val     =0.7167  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   29  done  30/500  state=completed  val     =0.6879  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   30  done  31/500  state=completed  val     =0.8286  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   31  done  32/500  state=completed  val     =0.8493  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   32  done  33/500  state=completed  val     =0.6887  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   33  done  34/500  state=completed  val     =0.7140  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   34  done  35/500  state=completed  val     =0.5784  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   35  done  36/500  state=completed  val     =0.6970  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   36  done  37/500  state=completed  val     =0.7204  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   37  done  38/500  state=completed  val     =0.7154  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   38  done  39/500  state=completed  val     =0.8560  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   39  done  40/500  state=completed  val     =0.8332  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   40  done  41/500  state=completed  val     =0.8204  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   41  done  42/500  state=completed  val     =0.7133  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   42  done  43/500  state=completed  val     =0.7108  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   43  done  44/500  state=completed  val     =0.7134  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   44  done  45/500  state=completed  val     =0.6915  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   45  done  46/500  state=completed  val     =0.7144  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   46  done  47/500  state=completed  val     =0.7323  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   47  done  48/500  state=completed  val     =0.4858  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   48  done  49/500  state=completed  val     =0.6857  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   49  done  50/500  state=completed  val     =0.7735  best=0.8811  plateau=  0/50  collisions=0
+[minesweeper] trial   55  done  51/500  state=completed  val     =0.8362  best=0.8811  plateau=  0/50  collisions=5
+[minesweeper] trial   57  done  52/500  state=completed  val     =0.8529  best=0.8811  plateau=  0/50  collisions=6
+[minesweeper] trial   59  done  53/500  state=completed  val     =0.8524  best=0.8811  plateau=  0/50  collisions=7
+[minesweeper] trial   61  done  54/500  state=completed  val     =0.8624  best=0.8811  plateau=  0/50  collisions=8
+[minesweeper] trial   62  done  55/500  state=completed  val     =0.8454  best=0.8811  plateau=  0/50  collisions=8
+[minesweeper] trial   63  done  56/500  state=completed  val     =0.8588  best=0.8811  plateau=  0/50  collisions=8
+[minesweeper] trial   65  done  57/500  state=completed  val     =0.8713  best=0.8811  plateau=  0/50  collisions=9
+[minesweeper] trial   66  done  58/500  state=completed  val     =0.8771  best=0.8811  plateau=  0/50  collisions=9
+[minesweeper] trial   68  done  59/500  state=completed  val     =0.8730  best=0.8811  plateau=  0/50  collisions=10
+[minesweeper] trial   70  done  60/500  state=completed  val     =0.8719  best=0.8811  plateau=  0/50  collisions=11
+[minesweeper] trial   71  done  61/500  state=completed  val     =0.8715  best=0.8811  plateau=  0/50  collisions=11
+[minesweeper] trial   73  done  62/500  state=completed  val     =0.7956  best=0.8811  plateau=  0/50  collisions=12
+[minesweeper] trial   74  done  63/500  state=completed  val     =0.8695  best=0.8811  plateau=  0/50  collisions=12
+[minesweeper] trial   76  done  64/500  state=completed  val     =0.8486  best=0.8811  plateau=  0/50  collisions=13
+[minesweeper] trial   77  done  65/500  state=completed  val     =0.8653  best=0.8811  plateau=  0/50  collisions=13
+[minesweeper] trial   78  done  66/500  state=completed  val     =0.8692  best=0.8811  plateau=  0/50  collisions=13
+[minesweeper] trial   79  done  67/500  state=completed  val     =0.8866  best=0.8866  plateau=  0/50  collisions=13
+[minesweeper] trial   80  done  68/500  state=completed  val     =0.8835  best=0.8866  plateau=  0/50  collisions=13
+[minesweeper] trial   82  done  69/500  state=completed  val     =0.8701  best=0.8866  plateau=  0/50  collisions=14
+[minesweeper] trial   84  done  70/500  state=pruned@8   best_int=0.7164  best=0.8866  plateau=  0/50  collisions=15
+[minesweeper] trial   85  done  71/500  state=completed  val     =0.8332  best=0.8866  plateau=  0/50  collisions=15
+[minesweeper] trial   86  done  72/500  state=completed  val     =0.8421  best=0.8866  plateau=  0/50  collisions=15
+[minesweeper] trial   87  done  73/500  state=completed  val     =0.7280  best=0.8866  plateau=  0/50  collisions=15
+[minesweeper] trial   88  done  74/500  state=completed  val     =0.8579  best=0.8866  plateau=  0/50  collisions=15
+[minesweeper] trial   89  done  75/500  state=completed  val     =0.8890  best=0.8890  plateau=  0/50  collisions=15
+[minesweeper] trial   91  done  76/500  state=pruned@3   best_int=0.6522  best=0.8890  plateau=  0/50  collisions=16
+[minesweeper] trial   92  done  77/500  state=completed  val     =0.8714  best=0.8890  plateau=  0/50  collisions=16
+[minesweeper] trial   94  done  78/500  state=completed  val     =0.8933  best=0.8933  plateau=  0/50  collisions=17
+[minesweeper] trial   96  done  79/500  state=pruned@5   best_int=0.7152  best=0.8933  plateau=  0/50  collisions=18
+[minesweeper] trial   97  done  80/500  state=completed  val     =0.8784  best=0.8933  plateau=  0/50  collisions=18
+[minesweeper] trial   99  done  81/500  state=completed  val     =0.8613  best=0.8933  plateau=  0/50  collisions=19
+[minesweeper] trial  100  done  82/500  state=completed  val     =0.8795  best=0.8933  plateau=  0/50  collisions=19
+[minesweeper] trial  102  done  83/500  state=completed  val     =0.8585  best=0.8933  plateau=  0/50  collisions=20
+[minesweeper] trial  103  done  84/500  state=completed  val     =0.7982  best=0.8933  plateau=  0/50  collisions=20
+[minesweeper] trial  104  done  85/500  state=completed  val     =0.8978  best=0.8978  plateau=  0/50  collisions=20
+[minesweeper] trial  106  done  86/500  state=completed  val     =0.8737  best=0.8978  plateau=  0/50  collisions=21
+[minesweeper] trial  107  done  87/500  state=completed  val     =0.8504  best=0.8978  plateau=  0/50  collisions=21
+[minesweeper] trial  108  done  88/500  state=completed  val     =0.8468  best=0.8978  plateau=  0/50  collisions=21
+[minesweeper] trial  109  done  89/500  state=completed  val     =0.8584  best=0.8978  plateau=  0/50  collisions=21
+[minesweeper] trial  110  done  90/500  state=completed  val     =0.8602  best=0.8978  plateau=  0/50  collisions=21
+[minesweeper] trial  112  done  91/500  state=completed  val     =0.8337  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  113  done  92/500  state=pruned@5   best_int=0.7853  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  114  done  93/500  state=completed  val     =0.8112  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  115  done  94/500  state=pruned@3   best_int=0.5587  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  116  done  95/500  state=pruned@3   best_int=0.6949  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  117  done  96/500  state=completed  val     =0.8542  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  118  done  97/500  state=completed  val     =0.8910  best=0.8978  plateau=  0/50  collisions=22
+[minesweeper] trial  120  done  98/500  state=pruned@3   best_int=0.7035  best=0.8978  plateau=  0/50  collisions=23
+[minesweeper] trial  122  done  99/500  state=pruned@3   best_int=0.6587  best=0.8978  plateau=  0/50  collisions=24
+[minesweeper] trial  123  done 100/500  state=completed  val     =0.8469  best=0.8978  plateau=  0/50  collisions=24
+[minesweeper] trial  124  done 101/500  state=completed  val     =0.8752  best=0.8978  plateau=  1/50  collisions=24
+[minesweeper] trial  126  done 102/500  state=completed  val     =0.8689  best=0.8978  plateau=  2/50  collisions=25
+[minesweeper] trial  127  done 103/500  state=completed  val     =0.8987  best=0.8987  plateau=  0/50  collisions=25
+[minesweeper] trial  129  done 104/500  state=completed  val     =0.8371  best=0.8987  plateau=  1/50  collisions=26
+[minesweeper] trial  130  done 105/500  state=pruned@3   best_int=0.6309  best=0.8987  plateau=  1/50  collisions=26
+[minesweeper] trial  131  done 106/500  state=completed  val     =0.8566  best=0.8987  plateau=  3/50  collisions=26
+[minesweeper] trial  132  done 107/500  state=pruned@5   best_int=0.8117  best=0.8987  plateau=  3/50  collisions=26
+[minesweeper] trial  133  done 108/500  state=completed  val     =0.8608  best=0.8987  plateau=  5/50  collisions=26
+[minesweeper] trial  134  done 109/500  state=completed  val     =0.8554  best=0.8987  plateau=  6/50  collisions=26
+[minesweeper] trial  135  done 110/500  state=completed  val     =0.8645  best=0.8987  plateau=  7/50  collisions=26
+[minesweeper] trial  136  done 111/500  state=pruned@5   best_int=0.8039  best=0.8987  plateau=  7/50  collisions=26
+[minesweeper] trial  137  done 112/500  state=pruned@9   best_int=0.8333  best=0.8987  plateau=  8/50  collisions=26
+[minesweeper] trial  138  done 113/500  state=pruned@5   best_int=0.7307  best=0.8987  plateau=  9/50  collisions=26
+[minesweeper] trial  139  done 114/500  state=completed  val     =0.8500  best=0.8987  plateau= 11/50  collisions=26
+[minesweeper] trial  140  done 115/500  state=pruned@5   best_int=0.7860  best=0.8987  plateau= 11/50  collisions=26
+[minesweeper] trial  142  done 116/500  state=pruned@5   best_int=0.7279  best=0.8987  plateau= 12/50  collisions=27
+[minesweeper] trial  143  done 117/500  state=completed  val     =0.8421  best=0.8987  plateau= 14/50  collisions=27
+[minesweeper] trial  144  done 118/500  state=completed  val     =0.8798  best=0.8987  plateau= 15/50  collisions=27
+[minesweeper] trial  146  done 119/500  state=completed  val     =0.8364  best=0.8987  plateau= 16/50  collisions=28
+[minesweeper] trial  147  done 120/500  state=pruned@3   best_int=0.3708  best=0.8987  plateau= 16/50  collisions=28
+[minesweeper] trial  148  done 121/500  state=pruned@5   best_int=0.7440  best=0.8987  plateau= 17/50  collisions=28
+[minesweeper] trial  149  done 122/500  state=pruned@5   best_int=0.7892  best=0.8987  plateau= 18/50  collisions=28
+[minesweeper] trial  150  done 123/500  state=pruned@5   best_int=0.7281  best=0.8987  plateau= 19/50  collisions=28
+[minesweeper] trial  151  done 124/500  state=pruned@5   best_int=0.7249  best=0.8987  plateau= 20/50  collisions=28
+[minesweeper] trial  152  done 125/500  state=pruned@5   best_int=0.7167  best=0.8987  plateau= 21/50  collisions=28
+[minesweeper] trial  153  done 126/500  state=completed  val     =0.8872  best=0.8987  plateau= 23/50  collisions=28
+[minesweeper] trial  155  done 127/500  state=pruned@5   best_int=0.7317  best=0.8987  plateau= 23/50  collisions=29
+[minesweeper] trial  156  done 128/500  state=completed  val     =0.8546  best=0.8987  plateau= 25/50  collisions=29
+[minesweeper] trial  157  done 129/500  state=pruned@5   best_int=0.7238  best=0.8987  plateau= 25/50  collisions=29
+[minesweeper] trial  158  done 130/500  state=completed  val     =0.8937  best=0.8987  plateau= 27/50  collisions=29
+[minesweeper] trial  160  done 131/500  state=pruned@5   best_int=0.8351  best=0.8987  plateau= 27/50  collisions=30
+[minesweeper] trial  161  done 132/500  state=pruned@5   best_int=0.8328  best=0.8987  plateau= 28/50  collisions=30
+[minesweeper] trial  162  done 133/500  state=completed  val     =0.8826  best=0.8987  plateau= 30/50  collisions=30
+[minesweeper] trial  164  done 134/500  state=pruned@3   best_int=0.5054  best=0.8987  plateau= 30/50  collisions=31
+[minesweeper] trial  165  done 135/500  state=completed  val     =0.8428  best=0.8987  plateau= 32/50  collisions=31
+[minesweeper] trial  166  done 136/500  state=pruned@5   best_int=0.8295  best=0.8987  plateau= 32/50  collisions=31
+[minesweeper] trial  167  done 137/500  state=pruned@3   best_int=0.5987  best=0.8987  plateau= 33/50  collisions=31
+[minesweeper] trial  168  done 138/500  state=pruned@5   best_int=0.7854  best=0.8987  plateau= 34/50  collisions=31
+[minesweeper] trial  169  done 139/500  state=completed  val     =0.8841  best=0.8987  plateau= 36/50  collisions=31
+[minesweeper] trial  171  done 140/500  state=pruned@5   best_int=0.8052  best=0.8987  plateau= 36/50  collisions=32
+[minesweeper] trial  172  done 141/500  state=completed  val     =0.8506  best=0.8987  plateau= 38/50  collisions=32
+[minesweeper] trial  173  done 142/500  state=completed  val     =0.8668  best=0.8987  plateau= 39/50  collisions=32
+[minesweeper] trial  174  done 143/500  state=pruned@3   best_int=0.5125  best=0.8987  plateau= 39/50  collisions=32
+[minesweeper] trial  175  done 144/500  state=pruned@5   best_int=0.7220  best=0.8987  plateau= 40/50  collisions=32
+[minesweeper] trial  176  done 145/500  state=pruned@3   best_int=0.5385  best=0.8987  plateau= 41/50  collisions=32
+[minesweeper] trial  177  done 146/500  state=pruned@3   best_int=0.6840  best=0.8987  plateau= 42/50  collisions=32
+[minesweeper] trial  178  done 147/500  state=completed  val     =0.8693  best=0.8987  plateau= 44/50  collisions=32
+[minesweeper] trial  179  done 148/500  state=pruned@5   best_int=0.7280  best=0.8987  plateau= 44/50  collisions=32
+[minesweeper] trial  180  done 149/500  state=completed  val     =0.8625  best=0.8987  plateau= 46/50  collisions=32
+[minesweeper] trial  181  done 150/500  state=pruned@5   best_int=0.8389  best=0.8987  plateau= 46/50  collisions=32
+[minesweeper] trial  182  done 151/500  state=pruned@5   best_int=0.7534  best=0.8987  plateau= 47/50  collisions=32
+[minesweeper] trial  183  done 152/500  state=pruned@5   best_int=0.7339  best=0.8987  plateau= 48/50  collisions=32
+[minesweeper] trial  184  done 153/500  state=completed  val     =0.8897  best=0.8987  plateau= 50/50  collisions=32
+{
+  "dataset": "minesweeper",
+  "n_trials": 153,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 32,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=245.1min ===
+
+  optuna_warn(
+[I 2026-06-02 03:51:29,343] Using an existing study with name 'minesweeper' instead of creating a new one.
+[minesweeper] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "minesweeper",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 14:37:57,065] Using an existing study with name 'minesweeper' instead of creating a new one.
+[minesweeper] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "minesweeper",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 15:04:11,085] Using an existing study with name 'minesweeper' instead of creating a new one.
+[minesweeper] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "minesweeper",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:33:22,772] Using an existing study with name 'minesweeper' instead of creating a new one.
+[minesweeper] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "minesweeper",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-03 05:31:33,126] Using an existing study with name 'minesweeper' instead of creating a new one.
+[minesweeper] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "minesweeper",
+  "n_trials": 0,
+  "n_completed": 115,
+  "n_pruned": 70,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.8987265,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 64,
+    "heads": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 0.0001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===

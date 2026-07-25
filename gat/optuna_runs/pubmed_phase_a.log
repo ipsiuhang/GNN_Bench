@@ -1,0 +1,382 @@
+
+  optuna_warn(
+[I 2026-05-29 01:43:54,145] A new study created in Journal with name: pubmed
+[pubmed] trial    0  done   1/500  state=completed  val     =0.3880  best=0.3880  plateau=  0/50  collisions=0
+[pubmed] trial    1  done   2/500  state=completed  val     =0.4260  best=0.4260  plateau=  0/50  collisions=0
+[pubmed] trial    2  done   3/500  state=completed  val     =0.4160  best=0.4260  plateau=  0/50  collisions=0
+[pubmed] trial    3  done   4/500  state=completed  val     =0.3910  best=0.4260  plateau=  0/50  collisions=0
+[pubmed] trial    4  done   5/500  state=completed  val     =0.3960  best=0.4260  plateau=  0/50  collisions=0
+[pubmed] trial    5  done   6/500  state=completed  val     =0.7480  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial    6  done   7/500  state=completed  val     =0.3880  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial    7  done   8/500  state=completed  val     =0.7360  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial    8  done   9/500  state=completed  val     =0.4980  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial    9  done  10/500  state=completed  val     =0.7320  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   10  done  11/500  state=completed  val     =0.3930  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   11  done  12/500  state=completed  val     =0.4160  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   12  done  13/500  state=completed  val     =0.3880  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   13  done  14/500  state=completed  val     =0.7470  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   14  done  15/500  state=completed  val     =0.3880  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   15  done  16/500  state=completed  val     =0.3590  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   16  done  17/500  state=completed  val     =0.4330  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   17  done  18/500  state=completed  val     =0.7100  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   18  done  19/500  state=completed  val     =0.7440  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   19  done  20/500  state=completed  val     =0.3880  best=0.7480  plateau=  0/50  collisions=0
+[pubmed] trial   20  done  21/500  state=completed  val     =0.7630  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   21  done  22/500  state=completed  val     =0.7510  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   22  done  23/500  state=completed  val     =0.4160  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   23  done  24/500  state=completed  val     =0.3880  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   24  done  25/500  state=completed  val     =0.3910  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   25  done  26/500  state=completed  val     =0.7570  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   26  done  27/500  state=completed  val     =0.3880  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   27  done  28/500  state=completed  val     =0.7500  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   28  done  29/500  state=completed  val     =0.4160  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   29  done  30/500  state=completed  val     =0.4160  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   30  done  31/500  state=completed  val     =0.7240  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   31  done  32/500  state=completed  val     =0.5580  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   32  done  33/500  state=completed  val     =0.4170  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   33  done  34/500  state=completed  val     =0.3990  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   34  done  35/500  state=completed  val     =0.3880  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   35  done  36/500  state=completed  val     =0.3880  best=0.7630  plateau=  0/50  collisions=0
+[pubmed] trial   36  done  37/500  state=completed  val     =0.7790  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   37  done  38/500  state=completed  val     =0.3910  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   38  done  39/500  state=completed  val     =0.7540  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   39  done  40/500  state=completed  val     =0.7730  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   40  done  41/500  state=completed  val     =0.7060  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   41  done  42/500  state=completed  val     =0.3940  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   42  done  43/500  state=completed  val     =0.4710  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   43  done  44/500  state=completed  val     =0.3880  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   44  done  45/500  state=completed  val     =0.4050  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   45  done  46/500  state=completed  val     =0.3890  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   46  done  47/500  state=completed  val     =0.7420  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   47  done  48/500  state=completed  val     =0.4160  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   48  done  49/500  state=completed  val     =0.3880  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   49  done  50/500  state=completed  val     =0.3880  best=0.7790  plateau=  0/50  collisions=0
+[pubmed] trial   55  done  51/500  state=completed  val     =0.7620  best=0.7790  plateau=  0/50  collisions=5
+[pubmed] trial   57  done  52/500  state=completed  val     =0.7600  best=0.7790  plateau=  0/50  collisions=6
+[pubmed] trial   59  done  53/500  state=completed  val     =0.7600  best=0.7790  plateau=  0/50  collisions=7
+[pubmed] trial   61  done  54/500  state=completed  val     =0.7100  best=0.7790  plateau=  0/50  collisions=8
+[pubmed] trial   62  done  55/500  state=completed  val     =0.4200  best=0.7790  plateau=  0/50  collisions=8
+[pubmed] trial   63  done  56/500  state=completed  val     =0.7700  best=0.7790  plateau=  0/50  collisions=8
+[pubmed] trial   65  done  57/500  state=completed  val     =0.7760  best=0.7790  plateau=  0/50  collisions=9
+[pubmed] trial   67  done  58/500  state=completed  val     =0.7650  best=0.7790  plateau=  0/50  collisions=10
+[pubmed] trial   69  done  59/500  state=pruned@3   best_int=0.3880  best=0.7790  plateau=  0/50  collisions=11
+[pubmed] trial   70  done  60/500  state=completed  val     =0.7700  best=0.7790  plateau=  0/50  collisions=11
+[pubmed] trial   72  done  61/500  state=completed  val     =0.7430  best=0.7790  plateau=  0/50  collisions=12
+[pubmed] trial   73  done  62/500  state=completed  val     =0.7420  best=0.7790  plateau=  0/50  collisions=12
+[pubmed] trial   74  done  63/500  state=completed  val     =0.4810  best=0.7790  plateau=  0/50  collisions=12
+[pubmed] trial   75  done  64/500  state=completed  val     =0.7650  best=0.7790  plateau=  0/50  collisions=12
+[pubmed] trial   77  done  65/500  state=completed  val     =0.7720  best=0.7790  plateau=  0/50  collisions=13
+[pubmed] trial   79  done  66/500  state=completed  val     =0.7730  best=0.7790  plateau=  0/50  collisions=14
+[pubmed] trial   81  done  67/500  state=completed  val     =0.7540  best=0.7790  plateau=  0/50  collisions=15
+[pubmed] trial   82  done  68/500  state=pruned@5   best_int=0.4160  best=0.7790  plateau=  0/50  collisions=15
+[pubmed] trial   83  done  69/500  state=completed  val     =0.7610  best=0.7790  plateau=  0/50  collisions=15
+[pubmed] trial   84  done  70/500  state=completed  val     =0.7460  best=0.7790  plateau=  0/50  collisions=15
+[pubmed] trial   85  done  71/500  state=completed  val     =0.7740  best=0.7790  plateau=  0/50  collisions=15
+[pubmed] trial   87  done  72/500  state=completed  val     =0.7240  best=0.7790  plateau=  0/50  collisions=16
+[pubmed] trial   88  done  73/500  state=completed  val     =0.7660  best=0.7790  plateau=  0/50  collisions=16
+[pubmed] trial   90  done  74/500  state=pruned@5   best_int=0.5000  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   91  done  75/500  state=completed  val     =0.7400  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   92  done  76/500  state=pruned@5   best_int=0.4200  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   93  done  77/500  state=completed  val     =0.7400  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   94  done  78/500  state=completed  val     =0.7450  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   95  done  79/500  state=pruned@5   best_int=0.4160  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   96  done  80/500  state=pruned@5   best_int=0.4160  best=0.7790  plateau=  0/50  collisions=17
+[pubmed] trial   97  done  81/500  state=completed  val     =0.7830  best=0.7830  plateau=  0/50  collisions=17
+[pubmed] trial   99  done  82/500  state=pruned@5   best_int=0.4160  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  100  done  83/500  state=completed  val     =0.7510  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  101  done  84/500  state=completed  val     =0.7600  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  102  done  85/500  state=completed  val     =0.7540  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  103  done  86/500  state=completed  val     =0.7520  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  104  done  87/500  state=completed  val     =0.7700  best=0.7830  plateau=  0/50  collisions=18
+[pubmed] trial  106  done  88/500  state=completed  val     =0.7520  best=0.7830  plateau=  0/50  collisions=19
+[pubmed] trial  107  done  89/500  state=completed  val     =0.7340  best=0.7830  plateau=  0/50  collisions=19
+[pubmed] trial  108  done  90/500  state=completed  val     =0.7520  best=0.7830  plateau=  0/50  collisions=19
+[pubmed] trial  110  done  91/500  state=pruned@5   best_int=0.4480  best=0.7830  plateau=  0/50  collisions=20
+[pubmed] trial  111  done  92/500  state=completed  val     =0.7510  best=0.7830  plateau=  0/50  collisions=20
+[pubmed] trial  112  done  93/500  state=completed  val     =0.7600  best=0.7830  plateau=  0/50  collisions=20
+[pubmed] trial  113  done  94/500  state=completed  val     =0.7810  best=0.7830  plateau=  0/50  collisions=20
+[pubmed] trial  115  done  95/500  state=pruned@5   best_int=0.4160  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  116  done  96/500  state=completed  val     =0.7600  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  117  done  97/500  state=completed  val     =0.7520  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  118  done  98/500  state=completed  val     =0.7140  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  119  done  99/500  state=completed  val     =0.7650  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  120  done 100/500  state=pruned@6   best_int=0.7340  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  121  done 101/500  state=pruned@5   best_int=0.7080  best=0.7830  plateau=  0/50  collisions=21
+[pubmed] trial  122  done 102/500  state=pruned@5   best_int=0.4660  best=0.7830  plateau=  1/50  collisions=21
+[pubmed] trial  123  done 103/500  state=pruned@5   best_int=0.5280  best=0.7830  plateau=  2/50  collisions=21
+[pubmed] trial  124  done 104/500  state=completed  val     =0.7740  best=0.7830  plateau=  4/50  collisions=21
+[pubmed] trial  126  done 105/500  state=completed  val     =0.7630  best=0.7830  plateau=  5/50  collisions=22
+[pubmed] trial  127  done 106/500  state=completed  val     =0.7800  best=0.7830  plateau=  6/50  collisions=22
+[pubmed] trial  129  done 107/500  state=completed  val     =0.7830  best=0.7830  plateau=  7/50  collisions=23
+[pubmed] trial  131  done 108/500  state=completed  val     =0.7790  best=0.7830  plateau=  8/50  collisions=24
+[pubmed] trial  133  done 109/500  state=completed  val     =0.7630  best=0.7830  plateau=  9/50  collisions=25
+[pubmed] trial  134  done 110/500  state=pruned@5   best_int=0.6520  best=0.7830  plateau=  9/50  collisions=25
+[pubmed] trial  135  done 111/500  state=pruned@5   best_int=0.6520  best=0.7830  plateau= 10/50  collisions=25
+[pubmed] trial  136  done 112/500  state=completed  val     =0.7520  best=0.7830  plateau= 12/50  collisions=25
+[pubmed] trial  137  done 113/500  state=completed  val     =0.7690  best=0.7830  plateau= 13/50  collisions=25
+[pubmed] trial  138  done 114/500  state=pruned@5   best_int=0.6500  best=0.7830  plateau= 13/50  collisions=25
+[pubmed] trial  139  done 115/500  state=completed  val     =0.7490  best=0.7830  plateau= 15/50  collisions=25
+[pubmed] trial  140  done 116/500  state=completed  val     =0.7710  best=0.7830  plateau= 16/50  collisions=25
+[pubmed] trial  142  done 117/500  state=completed  val     =0.7480  best=0.7830  plateau= 17/50  collisions=26
+[pubmed] trial  143  done 118/500  state=pruned@5   best_int=0.7350  best=0.7830  plateau= 17/50  collisions=26
+[pubmed] trial  144  done 119/500  state=pruned@5   best_int=0.4160  best=0.7830  plateau= 18/50  collisions=26
+[pubmed] trial  145  done 120/500  state=completed  val     =0.7560  best=0.7830  plateau= 20/50  collisions=26
+[pubmed] trial  146  done 121/500  state=pruned@5   best_int=0.5000  best=0.7830  plateau= 20/50  collisions=26
+[pubmed] trial  147  done 122/500  state=pruned@5   best_int=0.5960  best=0.7830  plateau= 21/50  collisions=26
+[pubmed] trial  148  done 123/500  state=completed  val     =0.7630  best=0.7830  plateau= 23/50  collisions=26
+[pubmed] trial  149  done 124/500  state=pruned@5   best_int=0.7060  best=0.7830  plateau= 23/50  collisions=26
+[pubmed] trial  150  done 125/500  state=pruned@5   best_int=0.6020  best=0.7830  plateau= 24/50  collisions=26
+[pubmed] trial  151  done 126/500  state=completed  val     =0.7660  best=0.7830  plateau= 26/50  collisions=26
+[pubmed] trial  152  done 127/500  state=completed  val     =0.7570  best=0.7830  plateau= 27/50  collisions=26
+[pubmed] trial  153  done 128/500  state=pruned@5   best_int=0.7340  best=0.7830  plateau= 27/50  collisions=26
+[pubmed] trial  154  done 129/500  state=pruned@5   best_int=0.4160  best=0.7830  plateau= 28/50  collisions=26
+[pubmed] trial  155  done 130/500  state=completed  val     =0.7720  best=0.7830  plateau= 30/50  collisions=26
+[pubmed] trial  156  done 131/500  state=completed  val     =0.7430  best=0.7830  plateau= 31/50  collisions=26
+[pubmed] trial  158  done 132/500  state=pruned@5   best_int=0.7240  best=0.7830  plateau= 31/50  collisions=27
+[pubmed] trial  159  done 133/500  state=completed  val     =0.7840  best=0.7840  plateau=  0/50  collisions=27
+[pubmed] trial  161  done 134/500  state=completed  val     =0.7690  best=0.7840  plateau=  1/50  collisions=28
+[pubmed] trial  162  done 135/500  state=completed  val     =0.7580  best=0.7840  plateau=  2/50  collisions=28
+[pubmed] trial  163  done 136/500  state=completed  val     =0.7740  best=0.7840  plateau=  3/50  collisions=28
+[pubmed] trial  165  done 137/500  state=pruned@5   best_int=0.4160  best=0.7840  plateau=  3/50  collisions=29
+[pubmed] trial  166  done 138/500  state=pruned@5   best_int=0.7300  best=0.7840  plateau=  4/50  collisions=29
+[pubmed] trial  167  done 139/500  state=completed  val     =0.7520  best=0.7840  plateau=  6/50  collisions=29
+[pubmed] trial  168  done 140/500  state=completed  val     =0.7460  best=0.7840  plateau=  7/50  collisions=29
+[pubmed] trial  169  done 141/500  state=pruned@5   best_int=0.4160  best=0.7840  plateau=  7/50  collisions=29
+[pubmed] trial  170  done 142/500  state=completed  val     =0.7600  best=0.7840  plateau=  9/50  collisions=29
+[pubmed] trial  171  done 143/500  state=completed  val     =0.7680  best=0.7840  plateau= 10/50  collisions=29
+[pubmed] trial  172  done 144/500  state=pruned@5   best_int=0.7300  best=0.7840  plateau= 10/50  collisions=29
+[pubmed] trial  173  done 145/500  state=pruned@5   best_int=0.4160  best=0.7840  plateau= 11/50  collisions=29
+[pubmed] trial  174  done 146/500  state=pruned@5   best_int=0.7360  best=0.7840  plateau= 12/50  collisions=29
+[pubmed] trial  175  done 147/500  state=completed  val     =0.7640  best=0.7840  plateau= 14/50  collisions=29
+[pubmed] trial  176  done 148/500  state=completed  val     =0.7510  best=0.7840  plateau= 15/50  collisions=29
+[pubmed] trial  177  done 149/500  state=pruned@5   best_int=0.4160  best=0.7840  plateau= 15/50  collisions=29
+[pubmed] trial  178  done 150/500  state=completed  val     =0.7680  best=0.7840  plateau= 17/50  collisions=29
+[pubmed] trial  179  done 151/500  state=pruned@5   best_int=0.7460  best=0.7840  plateau= 17/50  collisions=29
+[pubmed] trial  180  done 152/500  state=pruned@5   best_int=0.5860  best=0.7840  plateau= 18/50  collisions=29
+[pubmed] trial  181  done 153/500  state=completed  val     =0.7350  best=0.7840  plateau= 20/50  collisions=29
+[pubmed] trial  182  done 154/500  state=pruned@5   best_int=0.7340  best=0.7840  plateau= 20/50  collisions=29
+[pubmed] trial  183  done 155/500  state=pruned@5   best_int=0.7060  best=0.7840  plateau= 21/50  collisions=29
+[pubmed] trial  184  done 156/500  state=pruned@5   best_int=0.7220  best=0.7840  plateau= 22/50  collisions=29
+[pubmed] trial  185  done 157/500  state=completed  val     =0.7700  best=0.7840  plateau= 24/50  collisions=29
+[pubmed] trial  186  done 158/500  state=completed  val     =0.7510  best=0.7840  plateau= 25/50  collisions=29
+[pubmed] trial  187  done 159/500  state=completed  val     =0.7810  best=0.7840  plateau= 26/50  collisions=29
+[pubmed] trial  189  done 160/500  state=completed  val     =0.7770  best=0.7840  plateau= 27/50  collisions=30
+[pubmed] trial  191  done 161/500  state=pruned@8   best_int=0.7500  best=0.7840  plateau= 27/50  collisions=31
+[pubmed] trial  192  done 162/500  state=completed  val     =0.7710  best=0.7840  plateau= 29/50  collisions=31
+[pubmed] trial  193  done 163/500  state=completed  val     =0.7730  best=0.7840  plateau= 30/50  collisions=31
+[pubmed] trial  196  done 164/500  state=pruned@5   best_int=0.6900  best=0.7840  plateau= 30/50  collisions=33
+[pubmed] trial  197  done 165/500  state=completed  val     =0.7520  best=0.7840  plateau= 32/50  collisions=33
+[pubmed] trial  198  done 166/500  state=completed  val     =0.7810  best=0.7840  plateau= 33/50  collisions=33
+[pubmed] trial  200  done 167/500  state=completed  val     =0.7580  best=0.7840  plateau= 34/50  collisions=34
+[pubmed] trial  201  done 168/500  state=completed  val     =0.7770  best=0.7840  plateau= 35/50  collisions=34
+[pubmed] trial  202  done 169/500  state=pruned@3   best_int=0.2950  best=0.7840  plateau= 35/50  collisions=34
+[pubmed] trial  203  done 170/500  state=completed  val     =0.7630  best=0.7840  plateau= 37/50  collisions=34
+[pubmed] trial  205  done 171/500  state=completed  val     =0.7700  best=0.7840  plateau= 38/50  collisions=35
+[pubmed] trial  206  done 172/500  state=pruned@3   best_int=0.3380  best=0.7840  plateau= 38/50  collisions=35
+[pubmed] trial  207  done 173/500  state=pruned@3   best_int=0.4160  best=0.7840  plateau= 39/50  collisions=35
+[pubmed] trial  208  done 174/500  state=pruned@3   best_int=0.4640  best=0.7840  plateau= 40/50  collisions=35
+[pubmed] trial  209  done 175/500  state=pruned@5   best_int=0.5540  best=0.7840  plateau= 41/50  collisions=35
+[pubmed] trial  210  done 176/500  state=completed  val     =0.7520  best=0.7840  plateau= 43/50  collisions=35
+[pubmed] trial  211  done 177/500  state=completed  val     =0.7660  best=0.7840  plateau= 44/50  collisions=35
+[pubmed] trial  212  done 178/500  state=pruned@3   best_int=0.4520  best=0.7840  plateau= 44/50  collisions=35
+[pubmed] trial  213  done 179/500  state=completed  val     =0.7690  best=0.7840  plateau= 46/50  collisions=35
+[pubmed] trial  214  done 180/500  state=completed  val     =0.7680  best=0.7840  plateau= 47/50  collisions=35
+[pubmed] trial  215  done 181/500  state=completed  val     =0.7410  best=0.7840  plateau= 48/50  collisions=35
+[pubmed] trial  216  done 182/500  state=completed  val     =0.7470  best=0.7840  plateau= 49/50  collisions=35
+[pubmed] trial  217  done 183/500  state=pruned@3   best_int=0.4160  best=0.7840  plateau= 49/50  collisions=35
+{
+  "dataset": "pubmed",
+  "n_trials": 183,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 35,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=55.3min ===
+
+  optuna_warn(
+[I 2026-05-31 00:50:18,270] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-01 01:30:33,918] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 03:50:47,150] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 14:37:13,876] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-02 15:03:30,191] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.0min ===
+
+  optuna_warn(
+[I 2026-06-02 15:32:40,728] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
+
+  optuna_warn(
+[I 2026-06-03 05:30:51,166] Using an existing study with name 'pubmed' instead of creating a new one.
+[pubmed] already completed (stopped_by=plateau); skipping.
+{
+  "dataset": "pubmed",
+  "n_trials": 0,
+  "n_completed": 137,
+  "n_pruned": 81,
+  "n_failed": 0,
+  "n_collisions": 0,
+  "stopped_by": "plateau",
+  "best_value": 0.784000039100647,
+  "best_params": {
+    "num_layers": 2,
+    "hidden_dim": 512,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  },
+  "has_nan": false,
+  "direction": "maximize"
+}
+=== END rc=0 elapsed=0.1min ===
