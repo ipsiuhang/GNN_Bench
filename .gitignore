@@ -1,0 +1,50 @@
+# Dataset cache (re-downloaded on first use)
+data/
+
+# Local test suite (not published with the benchmark code)
+tests/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Local lock / scratch / editor junk
+uv.lock
+_model_consistency.*
+**/optuna_runs__*/
+
+# Experiment outputs (Optuna journals, JSONL, Phase-B CSVs, tee logs)
+**/optuna_runs/
+
+# Python build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
