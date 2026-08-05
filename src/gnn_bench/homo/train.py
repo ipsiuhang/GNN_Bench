@@ -25,6 +25,7 @@ import torch
 import torch.nn as nn
 
 from gnn_bench.datasets.spec import DatasetSpec
+from gnn_bench.device import ensure_cuda_available
 from gnn_bench.metrics.loss import get_loss
 from gnn_bench.metrics.scorer import get_metric
 
@@ -54,9 +55,13 @@ def maybe_cap_cuda_memory(
     On Windows WDDM, exceeding VRAM can silently spill to system RAM
     (~10–25× slowdown). Matching the pre-refactor GAT/SAGE trainers and
     ``gnn_bench.hetero.train``.
+
+    Also fails fast when CUDA was requested but this PyTorch build is
+    CPU-only (common after bare ``uv pip install -e .`` from PyPI).
     """
     if device.type != "cuda":
         return
+    ensure_cuda_available()
     try:
         dev_idx = (
             device.index if device.index is not None

@@ -44,26 +44,81 @@ GNN_Bench/
 ## Requirements
 
 - Python `>=3.10`
-- CUDA-capable GPU + a matching PyTorch / PyG stack
+- CUDA-capable GPU + drivers for the default stack (CUDA **12.8** / `cu128`),
+  or a CPU-only machine if you pass `--device cpu`
 - Dependencies declared in [`pyproject.toml`](pyproject.toml):
   PyTorch `>=2.2`, PyTorch Geometric `>=2.4`, Optuna `>=4.0`,
   scikit-learn, NumPy, PyYAML
 
+**Important:** bare `uv pip install -e .` often installs **CPU-only**
+PyTorch from PyPI (`torch=...+cpu`). CUDA wheels come from
+[PyTorch’s wheel index](https://download.pytorch.org/whl/cu128), not from
+a PEP 621 pin alone. Use the two-step install below (or the helper script).
+
 ## Install
 
-From a clone of **this** repository (repo root), with CUDA PyTorch already
-available in the environment:
+### Default path (Windows / Linux, CUDA 12.8)
+
+From a clone of **this** repository (repo root):
 
 ```powershell
+git clone https://github.com/ipsiuhang/GNN_Bench.git
+cd GNN_Bench
+uv venv
+.\.venv\Scripts\Activate.ps1   # Linux/macOS: source .venv/bin/activate
+
+# 1) CUDA PyTorch FIRST (required for --device cuda)
+uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+
+# 2) then the package (won't replace CUDA torch if already satisfied)
 uv pip install -e .
+
+# 3) verify
+python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+# expect: ...+cu128  True
 ```
+
+One-shot helper (creates `.venv` if needed, installs torch then `-e .`):
+
+```powershell
+.\scripts\install_cuda.ps1
+# or: .\scripts\install_cuda.ps1 -CudaTag cu121
+```
+
+```bash
+./scripts/install_cuda.sh
+# or: ./scripts/install_cuda.sh cu121
+```
+
+### CPU-only fallback
+
+```powershell
+uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+uv pip install -e .
+# then always pass --device cpu on train/sweep CLIs
+```
+
+Plain `uv pip install -e .` without a prior CUDA torch install is also a
+CPU path — fine for laptops/CI, **not** for GPU runs.
+
+### CUDA tag overrides
+
+| Tag | When to use |
+|-----|-------------|
+| `cu128` (default) | Current default; matches stacks like `2.x+cu128` on recent NVIDIA drivers |
+| `cu124` / `cu121` | Older drivers if `cu128` wheels fail to run |
+| `cpu` | No GPU |
+
+Do **not** rely on bare `uv pip install -e .` for GPU work.
 
 Editable install is required so `import gnn_bench` and
 `python -m gcn.sweep_optuna` resolve. Forking or cloning alone is not
 enough — dependencies and package metadata come from the install step.
 
 `requirements.txt` mirrors the runtime pins for convenience; **pyproject.toml
-is the source of truth**.
+is the source of truth**. If `--device cuda` is used with a CPU-only torch
+build, trainers fail fast with an install hint (instead of opaque CUDA errors
+across Optuna trials).
 
 ## Quick start (library API)
 

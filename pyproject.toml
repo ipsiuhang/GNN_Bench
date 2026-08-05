@@ -7,6 +7,12 @@ name = "gnn_bench"
 version = "0.1.0"
 description = "Unified PyG node-classification benchmark: 18 homogeneous + 4 heterogeneous (HGB) datasets, metrics, and Optuna tuning."
 requires-python = ">=3.10"
+# NOTE: `torch>=2.2` from the default PyPI index is often CPU-only.
+# CUDA wheels come from PyTorch's index, not PyPI alone — install order:
+#   1) uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+#   2) uv pip install -e .
+# See README Install and scripts/install_cuda.ps1 / scripts/install_cuda.sh.
+# Do not expect optional-dependencies extras to select cu128 from PyPI.
 dependencies = [
     "torch>=2.2",
     "torch_geometric>=2.4",
@@ -18,6 +24,8 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=7.4"]
+# Documentation-only marker for the CPU path in docs; does not fetch wheels.
+cpu = []
 
 [tool.setuptools.packages.find]
 where = ["src"]

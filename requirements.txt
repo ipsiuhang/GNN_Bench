@@ -1,6 +1,13 @@
 # Runtime deps (source of truth: pyproject.toml).
-# Install: uv pip install -e .
-# Assumes a CUDA-capable PyTorch wheel is already installed.
+#
+# GPU: install torch from pytorch.org FIRST, then the package.
+#   uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+#   uv pip install -e .
+# Or one-shot: .\scripts\install_cuda.ps1   /   ./scripts/install_cuda.sh
+#
+# Bare `uv pip install -e .` often resolves CPU-only torch from PyPI.
+# CPU-only fallback: --index-url https://download.pytorch.org/whl/cpu  then -e .
+#   (or plain `uv pip install -e .` and run with --device cpu)
 torch>=2.2
 torch_geometric>=2.4
 scikit-learn>=1.3

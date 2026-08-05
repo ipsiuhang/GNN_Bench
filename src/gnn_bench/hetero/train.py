@@ -28,6 +28,7 @@ import torch.nn as nn
 from gnn_bench.datasets._loaders import HomoView, to_homogeneous
 from gnn_bench.datasets.loader import get_dataset
 from gnn_bench.datasets.spec import DatasetSpec
+from gnn_bench.device import ensure_cuda_available
 from gnn_bench.metrics.loss import get_loss
 from gnn_bench.metrics.scorer import _f1_scorer
 
@@ -84,7 +85,9 @@ def load_hetero_context(
     # ``torch.cuda.OutOfMemoryError`` that propagates to tune.py's except
     # branch, which records it as OOM and steers TPE away (PRUNED). Idempotent
     # across trials (PyTorch tracks the cap per process).
+    # Also fail fast on CPU-only torch when --device cuda was requested.
     if device.type == "cuda":
+        ensure_cuda_available()
         try:
             dev_idx = (device.index if device.index is not None
                        else torch.cuda.current_device())
